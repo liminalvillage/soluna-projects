@@ -1,0 +1,13 @@
+{
+ "id": "repousse-fourrage",
+ "name": "Hay pusher",
+ "what": "An old tractor tyre rolls along the trough and pushes the hay back to the animals.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Repousse_fourrage",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Repousse_fourrage",
+ "doubts": "only two had been built when the plan was written, and the bolt circle must fit your own hub. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

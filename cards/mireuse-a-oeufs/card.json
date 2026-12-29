@@ -1,0 +1,13 @@
+{
+ "id": "mireuse-a-oeufs",
+ "name": "Egg light box",
+ "what": "Light thirty eggs from below to find cracks, blood spots and old ones.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Mireuse-a-oeufs-PDG",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Mireuse-a-oeufs-PDG",
+ "doubts": "it runs on mains voltage under open egg holes and the plan shows no wiring, so have an electrician do it or use a low-voltage panel. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.1"
+}

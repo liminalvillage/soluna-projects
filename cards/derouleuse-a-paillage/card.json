@@ -1,0 +1,13 @@
+{
+ "id": "derouleuse-a-paillage",
+ "name": "Mulch film layer",
+ "what": "Lays mulch film over a garden bed behind a tractor and buries its edges.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Derouleuse-a-paillage-plastique",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Derouleuse-a-paillage-plastique",
+ "doubts": "with 35 kg of film its front beam keeps a margin of 2 on a bump, only in S355 steel, by computer estimate. Nothing was measured. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "2.7"
+}

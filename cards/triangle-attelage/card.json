@@ -1,0 +1,13 @@
+{
+ "id": "triangle-attelage",
+ "name": "Quick-hitch triangle",
+ "what": "Weld it on a tool and the tractor picks the tool up while you stay in the seat.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Triangle_d-attelage",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Triangle_d-attelage",
+ "doubts": "the plan gives no sizes for the inner plate, so ours are measured off its drawing. Buy the tractor's half, never build it. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "4.1"
+}

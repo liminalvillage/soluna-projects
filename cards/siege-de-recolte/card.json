@@ -1,0 +1,13 @@
+{
+ "id": "siege-de-recolte",
+ "name": "Harvest seat and cart",
+ "what": "A low seat on four wheels for picking and weeding, that turns into a small crate cart.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Siege-et-chariot-de-recolte-Feignasse",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Siege-et-chariot-de-recolte-Feignasse",
+ "doubts": "L'Atelier Paysan marks it as unfinished: it tips easily, so use it on flat ground only. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.3"
+}

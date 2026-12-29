@@ -1,0 +1,13 @@
+{
+ "id": "barre-micro",
+ "name": "Tool bar for a small tractor",
+ "what": "Hoe between the rows with a small tractor, and move or swap the tools without a spanner.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Barre-porte-outils-pour-micro-tracteur",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Barre-porte-outils-pour-micro-tracteur",
+ "doubts": "without its tine supports it tips over: put trestles under it. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

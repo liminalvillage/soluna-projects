@@ -1,0 +1,13 @@
+{
+ "id": "plantoir-a-poireaux",
+ "name": "Leek planter",
+ "what": "Four steel spikes on a frame that make a row of deep holes for leeks in one push.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Plantoir-a-poireaux",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Plantoir-a-poireaux",
+ "doubts": "its plan states no load limit. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "2.1"
+}

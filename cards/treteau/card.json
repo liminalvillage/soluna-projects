@@ -1,0 +1,13 @@
+{
+ "id": "treteau",
+ "name": "Folding trestle",
+ "what": "A light steel trestle for the workshop, welded from square tube, that folds flat.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Treteaux",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Treteaux",
+ "doubts": "its plan states no load limit. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

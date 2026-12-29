@@ -1,0 +1,13 @@
+{
+ "id": "butteuse-a-planche",
+ "name": "Disc bed ridger",
+ "what": "Shapes a raised bed of 1200 mm with six discs and weeds the paths with spring tines.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Butteuse-a-planche",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Butteuse-a-planche",
+ "doubts": "nothing gives way at a stump, only friction holds the arms, and welds and screws are not tested. Weigh your tractor's front axle. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "5.5"
+}

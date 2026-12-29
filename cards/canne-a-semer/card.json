@@ -1,0 +1,13 @@
+{
+ "id": "canne-a-semer",
+ "name": "Sowing cane",
+ "what": "Drop a few seeds in a hole without bending down.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Canne-a-semer",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Canne-a-semer",
+ "doubts": "hard soil bends the plate of the beak, by our estimate, and each seed size needs its own cylinder. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "0.3"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "mangeoire-palox",
+ "name": "Poultry feeder",
+ "what": "Turn a used water tank into a big feeder for up to 150 hens.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Mangeoire-Palox-PDG",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Mangeoire-Palox-PDG",
+ "doubts": "take only a tank that held food, and put a lid on against rain. The steps are for hens, not for people. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1"
+}

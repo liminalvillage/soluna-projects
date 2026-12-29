@@ -1,0 +1,13 @@
+{
+ "id": "brouette-demontable",
+ "name": "Take-apart barrow",
+ "what": "A harvest barrow whose backrest and handles come off without tools, so that it fits in a van.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Brouettes-a-une-roue",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue",
+ "doubts": "the plan states no load limit; its 10 mm axle may bend if you hit a bump with a heavy load. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "2.2"
+}

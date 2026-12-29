@@ -1,0 +1,13 @@
+{
+ "id": "canne-a-planter",
+ "name": "Planting cane",
+ "what": "Sow or plant through thick mulch while standing up, with a dose of fertiliser each time.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Canne_a_planter",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Canne_a_planter",
+ "doubts": "its makers were still improving it, and the plan gives no sizes for some plates, so ours are measured off its drawing. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.4"
+}

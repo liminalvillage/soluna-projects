@@ -1,0 +1,13 @@
+{
+ "id": "bascule",
+ "name": "Tilting hitch joint",
+ "what": "Let a tool follow the ground while the tractor climbs over the edge of a bed.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Bascule",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Bascule",
+ "doubts": "our limit is 350 kg, 80 cm behind the hitch. Nobody has built it yet: have the welds checked by someone qualified.",
+ "category": "food-and-agriculture",
+ "version": "4.1"
+}

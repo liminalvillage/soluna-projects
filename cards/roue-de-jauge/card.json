@@ -1,0 +1,13 @@
+{
+ "id": "roue-de-jauge",
+ "name": "Gauge wheel leg",
+ "what": "Set how deep a tool works by turning a crank: 5 mm a turn.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Roue-de-jauge-a-manivelle",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Roue-de-jauge-a-manivelle",
+ "doubts": "the clamp holds by friction and the crank has no end stop. About 60 kg a wheel. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

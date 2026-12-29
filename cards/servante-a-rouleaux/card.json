@@ -1,0 +1,13 @@
+{
+ "id": "servante-a-rouleaux",
+ "name": "Roller stand",
+ "what": "A folding stand with a roller that carries the far end of a long bar while you saw it.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Equipements-d-atelier",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Equipements-d-atelier",
+ "doubts": "the hole in the folding leg is the weak spot, so we allow only 15 kg on the roller, and only a hand-tightened screw holds the height. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

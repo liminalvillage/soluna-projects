@@ -1,0 +1,13 @@
+{
+ "id": "rouleau-marqueur",
+ "name": "Bed-marking roller",
+ "what": "Pull it along a bed and it prints an even grid, so that every plant gets its place.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Rouleau_perceur",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Rouleau_perceur",
+ "doubts": "the points that pierce plastic mulch are not included, because their plan has no sizes. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "4.1"
+}

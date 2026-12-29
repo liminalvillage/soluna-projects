@@ -1,0 +1,13 @@
+{
+ "id": "enrouleuse-de-baches",
+ "name": "Tarp winder",
+ "what": "Wind a ground tarp of up to 2.1 m wide onto a roll with a crank, and roll it out again.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Enrouleuse-de-baches",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Enrouleuse-de-baches",
+ "doubts": "the front rail has too little margin when you wheel a tarp of 40 kg, and the chain has no cover in the plan. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "3.1"
+}

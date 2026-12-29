@@ -1,0 +1,13 @@
+{
+ "id": "rouleau-pneu",
+ "name": "Tyre roller",
+ "what": "Press seed into the soil with old wheelbarrow tyres, right behind the seeder.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Rouleau-pneu",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Rouleau-pneu",
+ "doubts": "our limit is 125 kg of push from the seeder. The squeezed tyres push like a spring: fit the three rods before you open it. Nobody has built it yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "brouette-a-foin",
+ "name": "Hay barrow",
+ "what": "A light two-wheel barrow with a leaning front guard, for hay and straw.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Brouettes-a-deux-roues",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues",
+ "doubts": "the plan does not say which axle to use; ours would probably bend with 100 kg over a bump. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

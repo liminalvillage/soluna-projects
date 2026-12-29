@@ -1,0 +1,13 @@
+{
+ "id": "treteau-fixe",
+ "name": "Fixed trestle",
+ "what": "Carry a workpiece or a bench top on a pair of stiff stands, each cut from one steel tube.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Equipements-d-atelier",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Equipements-d-atelier",
+ "doubts": "it tips easily: a sideways push of about a fifth of the load is enough. The plan states no load, so 100 kg on one trestle is our own estimate. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

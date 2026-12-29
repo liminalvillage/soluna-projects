@@ -1,0 +1,13 @@
+{
+ "id": "tariere-gouge",
+ "name": "Soil gouge",
+ "what": "An opened steel tube that brings up a core of soil, to see what lies under the bed.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Tariere-Gouge",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Tariere-Gouge",
+ "doubts": "turned hard in dry ground, its open tube would probably twist. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.1"
+}

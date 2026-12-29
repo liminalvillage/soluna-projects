@@ -1,0 +1,13 @@
+{
+ "id": "rouleau-fakir",
+ "name": "Fakir roller",
+ "what": "Break the clods of a bed with 45 steel teeth, then firm it with a mesh roller, behind a tractor.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Rouleau-Fakir",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Rouleau-Fakir",
+ "doubts": "it hangs 125 kg of sharp steel behind a tractor: have the hitch checked by someone qualified. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "4.0"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "rouleau-faca-beton",
+ "name": "Concrete-filled vineyard roller",
+ "what": "Lays green manure down between vine rows; each concrete wheel follows the ground by itself.",
+ "by": "L'Atelier Paysan, after Christophe Sabatier",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Rouleau-FACA-Beton-viticulture",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Rouleau-FACA-Beton-viticulture",
+ "doubts": "it weighs about 630 kg, and lifted over a hard bump the hitch plates fall short of our margin. Not built from this model yet.",
+ "version": "1.5",
+ "category": "food-and-agriculture"
+}

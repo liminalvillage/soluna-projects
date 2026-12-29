@@ -1,0 +1,13 @@
+{
+ "id": "canne-a-planter-guyane",
+ "name": "Guyana planting cane",
+ "what": "Plant seedling plugs standing up, each with its dose of fertiliser.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Canne-a-planter-modele-Guyane",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Canne-a-planter-modele-Guyane",
+ "doubts": "if the beak sticks and you force the lever, its small tab bends, by our estimate from about 13 kg. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.2.4"
+}

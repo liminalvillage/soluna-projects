@@ -1,0 +1,13 @@
+{
+ "id": "desserte-roulante",
+ "name": "Rolling egg trolley",
+ "what": "Bring ten trays of eggs home on one bicycle wheel, with a work top to fill them.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Desserte-Roulante-PDG",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Desserte-Roulante-PDG",
+ "doubts": "the handles are thin: by our estimate one starts to bend at about 25 kg, and nothing in the plan keeps them from sliding out. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.2"
+}

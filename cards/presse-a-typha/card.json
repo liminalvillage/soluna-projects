@@ -1,0 +1,13 @@
+{
+ "id": "presse-a-typha",
+ "name": "Reed and clay block press",
+ "what": "A hand press that squeezes chopped reed and clay into light blocks for walls.",
+ "by": "L'Atelier Paysan and CRAterre",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Presse-a-Typha",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Presse-a-Typha",
+ "doubts": "a prototype that still has to be tested: the lever is weak, and without floor anchors we estimate that it tips. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "2.2"
+}

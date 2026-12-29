@@ -1,0 +1,13 @@
+{
+ "id": "landau-de-recolte",
+ "name": "Harvest cart",
+ "what": "Roll crates between two beds and pick with both hands. Your hip pushes the cart.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Landau_de_recolte",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Landau_de_recolte",
+ "doubts": "only a screw holds each handle at its height, and there is no brake. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "0.1"
+}

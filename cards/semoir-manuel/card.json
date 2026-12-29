@@ -1,0 +1,13 @@
+{
+ "id": "semoir-manuel",
+ "name": "Manual seeder",
+ "what": "Sow a row at walking pace: the front wheel turns a roller that drops the seeds.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Semoir-manuel",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Semoir-manuel",
+ "doubts": "pushing the handle sideways can bend the small plate that holds it, by our estimate from about 13 kg, and the chain is open. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "0.4"
+}

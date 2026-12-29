@@ -1,0 +1,13 @@
+{
+ "id": "fourche-a-becher",
+ "name": "Broadfork",
+ "what": "A wide fork with two handles that loosens a garden bed without turning it over.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Fourche-a-becher",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Fourche-a-becher",
+ "doubts": "levering with a single tine would probably bend it. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "5.0"
+}

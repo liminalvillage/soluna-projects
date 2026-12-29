@@ -1,0 +1,13 @@
+{
+ "id": "semoir-engrais-verts",
+ "name": "Green manure seeder",
+ "what": "Sow a cover crop in one pass: level the bed, cover the seed and press it in, behind a tractor.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Semoir_maraicher_a_engrais_verts",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Semoir_maraicher_a_engrais_verts",
+ "doubts": "no hopper in the plan. It hangs 260 kg behind a tractor: have hitch, chains and hydraulics checked first. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.2"
+}

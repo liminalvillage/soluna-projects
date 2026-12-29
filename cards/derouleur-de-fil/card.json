@@ -1,0 +1,13 @@
+{
+ "id": "derouleur-de-fil",
+ "name": "Fence wire unroller",
+ "what": "Unroll a 50 kg coil of fence wire from a reel that one person can carry.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Derouleur-de-fil",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Derouleur-de-fil",
+ "doubts": "it has no brake, and fence wire whips when you cut a tie. The arms are not steps. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "0"
+}

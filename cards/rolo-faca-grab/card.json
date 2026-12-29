@@ -1,0 +1,13 @@
+{
+ "id": "rolo-faca-grab",
+ "name": "Wide crimping roller",
+ "what": "Rolls tall green manure flat and crushes its stems, 2.26 m wide, for a tractor.",
+ "by": "L'Atelier Paysan and GRAB",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Rolo-FACA-GRAB",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Rolo-FACA-GRAB",
+ "doubts": "the joint at the hitch is too weak for bumps while the roller is lifted: it can bend and drop the roller. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

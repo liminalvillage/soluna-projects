@@ -1,0 +1,13 @@
+{
+ "id": "brosse-a-ble",
+ "name": "Grain brush",
+ "what": "Brushes the dust off grain before the mill, 200 to 600 kg an hour.",
+ "by": "L'Atelier Paysan and ADEAR Rhône-Alpes",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Brosse-a-ble",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Brosse-a-ble",
+ "doubts": "grain dust can explode, an arm can reach the brushes, and a hard jam is too much for the shaft in plain steel (margin 1.1, computer estimate). Not built from this model yet.",
+ "version": "6.3",
+ "category": "food-and-agriculture"
+}

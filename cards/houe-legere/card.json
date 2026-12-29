@@ -1,0 +1,13 @@
+{
+ "id": "houe-legere",
+ "name": "Light wheel hoe",
+ "what": "You push it between the rows and its swinging blade cuts the weeds under the surface.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Houes-maraicheres",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Houes-maraicheres",
+ "doubts": "the plan gives no sizes for two small plates of the weeder, so ours are measured off its drawing. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "8.7"
+}

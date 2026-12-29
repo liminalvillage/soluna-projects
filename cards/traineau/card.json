@@ -1,0 +1,13 @@
+{
+ "id": "traineau",
+ "name": "Horse-drawn sledge",
+ "what": "Carry crates, fencing posts or firewood across a field behind a horse.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Traineau-Traction-Animale",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Traineau-Traction-Animale",
+ "doubts": "our own limit is 150 kg, tied down, and nobody rides on it. Keep off ice and steep ground. Nobody has built it from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.1"
+}

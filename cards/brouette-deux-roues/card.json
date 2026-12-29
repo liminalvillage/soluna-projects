@@ -1,0 +1,13 @@
+{
+ "id": "brouette-deux-roues",
+ "name": "Two-wheel barrow",
+ "what": "A steady barrow with a wide mesh tray, for crates and garden waste.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Brouettes-a-deux-roues",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues",
+ "doubts": "the plan states no load limit; the handle welds carry all the lifting. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.1"
+}

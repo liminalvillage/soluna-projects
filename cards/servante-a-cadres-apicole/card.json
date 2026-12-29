@@ -1,0 +1,13 @@
+{
+ "id": "servante-a-cadres-apicole",
+ "name": "Beehive frame trolley",
+ "what": "Roll honey frames from the hives to the extractor instead of lifting the boxes.",
+ "by": "L'Atelier Paysan",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Servante-a-cadres-apicole",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Servante-a-cadres-apicole",
+ "doubts": "a module dropped on one foot bends the leg at its top weld, by our estimate. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "0.2"
+}

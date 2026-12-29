@@ -1,0 +1,13 @@
+{
+ "id": "brouette-roue-centrale",
+ "name": "Centre-wheel barrow",
+ "what": "A barrow around one big motocross wheel, which carries nearly all of the load.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Brouettes-a-une-roue",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue",
+ "doubts": "the plan states no load limit; it can tip if one side is loaded more. Not built from this model yet.",
+ "version": "24 May 2024",
+ "category": "food-and-agriculture"
+}

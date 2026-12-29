@@ -1,0 +1,13 @@
+{
+ "id": "train-de-cueille",
+ "name": "Picking wagon",
+ "what": "A low orchard wagon for one crate of fruit. Several couple into a train behind a small tractor.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/train-de-cueille",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/train-de-cueille",
+ "doubts": "the original page allows 1 tonne on each wagon, but we estimate only 100 kg in a train with hard bumps, or 240 kg on one wagon alone. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

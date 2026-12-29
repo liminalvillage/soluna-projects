@@ -1,0 +1,13 @@
+{
+ "id": "derouleuse-de-botte",
+ "name": "Bale unroller",
+ "what": "Pick up a round straw bale with a tractor and unroll it over the soil as mulch.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Derouleuse-de-botte",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Derouleuse-de-botte",
+ "doubts": "our own limit is 200 kg. The three locking pins are our own addition. A rolling bale can kill. Not built yet.",
+ "category": "food-and-agriculture",
+ "version": "0.1"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "demonte-palette",
+ "name": "Pallet breaker",
+ "what": "A steel fork with a long handle that lifts the boards off old pallets, so the wood can be used again.",
+ "by": "L'Atelier Paysan",
+ "stage": "proven",
+ "plan": "https://www.latelierpaysan.org/Demonte-palette",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Demonte-palette",
+ "doubts": "pulling hard with only one of its two tines would probably bend it. Not built from this model yet.",
+ "category": "food-and-agriculture",
+ "version": "1.0"
+}

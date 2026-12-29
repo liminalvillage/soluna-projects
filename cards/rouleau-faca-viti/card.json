@@ -9,5 +9,91 @@
  "source": "https://www.latelierpaysan.org/Rouleau-FACA-viti-a-lames-ondulees",
  "doubts": "soft plants only, walking pace. Parked, the frame can fall over: stand and chain. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "2.2"
+ "version": "2.2",
+ "needs": [
+  "a tractor with a three-point hitch",
+  "green manure between the vines"
+ ],
+ "gives": [
+  "a mulch of green manure"
+ ],
+ "build": {
+  "cost": {
+   "amount": 931,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1500 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 35,
+   "estimate": true,
+   "note": "5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-FACA-viti-a-lames-ondulees"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 0.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-FACA-viti-a-lames-ondulees"
+  },
+  "size": {
+   "length": 1.55,
+   "width": 0.57,
+   "height": 0.99,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 180,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Rouleau-FACA-viti-a-lames-ondulees"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with bits of 5, 8.5, 13, 20 and 22 mm",
+   "Laser cutting service: the plan has the outlines",
+   "Two strong trestles with V-blocks, so that the drum can turn while you weld",
+   "Strong clamps and a big square",
+   "Heavy vice, to bend the stand pin",
+   "Hoist or engine crane: the roller alone weighs about 120 kg",
+   "Two wheel chocks",
+   "Two short chains with a hook, for parking",
+   "Linch pins for both lower links, and a 19 mm top link pin with its clip",
+   "Torque wrench",
+   "Four lifting straps",
+   "Pallet truck and a strong pallet",
+   "Thick gloves and safety shoes",
+   "Eye and ear protection",
+   "Front weights for your tractor, if it needs them",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 square tube 50 × 50 × 5 mm, 4 m. Two of 1520, one each of 510, 250 and 100 mm.",
+   "S235 flat bar 60 × 15 mm, 1.2 m. Two of 350 and two of 220 mm.",
+   "S235 flat bar 60 × 10 mm, 1.7 m. Two each of 250, 220, 200 and 80 mm, and one of 40 mm.",
+   "S235 flat bar 50 × 10 mm, 1.4 m. One of 400, two each of 250, 140 and 50 mm.",
+   "1 × S235 square tube 35 × 35 × 3 mm, 350 mm",
+   "1 × S235 round tube 323.9 × 6 mm, 1500 mm",
+   "1 × Bright round bar 25 mm, 1550 mm",
+   "2 × End cap, cut by laser from 8 mm S235 steel",
+   "24 × Wavy blade, cut by laser from 6 mm S355 steel",
+   "2 × Pillow block bearing for a 25 mm shaft (UCP205)",
+   "4 × M12 × 45 bolt, class 8.8",
+   "4 × M12 washer",
+   "4 × M12 lock nut",
+   "2 × Screw-in hitch pin 22 mm, 100 mm long, for a 15 mm plate, with nut",
+   "2 × The nut that comes with it",
+   "1 × Bright round bar 12 mm, 110 mm",
+   "1 × Spring clip 4 mm",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

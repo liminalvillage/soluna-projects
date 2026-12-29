@@ -9,5 +9,111 @@
  "source": "https://www.latelierpaysan.org/Rouleau-cranteur",
  "doubts": "a prototype of 1340 kg: strong tractor, hoist and a qualified welder needed. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a tractor with a three-point hitch",
+  "tall green manure"
+ ],
+ "gives": [
+  "a mulch of green manure"
+ ],
+ "build": {
+  "cost": {
+   "amount": 4077,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 42,
+   "estimate": true,
+   "note": "6 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-cranteur"
+  },
+  "skill": {
+   "level": "hard",
+   "note": "Difficulty 3.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-cranteur"
+  },
+  "size": {
+   "length": 3.19,
+   "width": 1.41,
+   "height": 0.92,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 1348,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Rouleau-cranteur"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Hoist or bridge crane for 1.5 tonnes, with tested slings",
+   "Strong band saw",
+   "Pillar drill with 10, 13, 14, 15 and 18 mm bits, and a 3.5 mm one",
+   "Laser cutting service: the plan has the outlines",
+   "A lathe, or a machine shop, for the bushes and the sleeve",
+   "Welder for thick steel, 250 A or more",
+   "Two trestles that carry 1 tonne each, bolted to the floor or too wide to tip, with capped V-blocks or bearings for the shaft, and a third stand",
+   "Four solid stands for under the frame, 270 mm high, and blocks to make them 310 mm",
+   "Two wide slings for 1 tonne each, with edge sleeves, and four slings for the frame",
+   "Two straps to hold the roller still",
+   "Strong clamps, a big square and a 5 m tape",
+   "The welding jig for the blade holders, from the plan",
+   "Torque wrench, 19 and 27 mm sockets",
+   "Medium threadlocker",
+   "Wheel chocks",
+   "Thick gloves, safety shoes, eye and ear protection",
+   "Welding fumes: extraction or a mask with air",
+   "Fire extinguisher",
+   "Front weights for your tractor, if it needs them"
+  ],
+  "parts": [
+   "S235 rectangular tube 150 × 100 × 8 mm, 6.6 m. Two of 3130 mm. Two of 112 mm, each cut in two along its length.",
+   "S235 square tube 100 × 100 × 8 mm, 5.4 m. Two of 702, four of 536 and two of 800 mm.",
+   "S235 flat bar 200 × 20 mm, 2.1 m. Two of 1020 mm.",
+   "S235 flat bar 80 × 10 mm, 0.9 m. Four of 210 mm.",
+   "S235 flat bar 40 × 15 mm, 1 m. Eight of 112 mm.",
+   "S235 square tube 50 × 50 × 4 mm, 2.3 m. Four of 550 mm.",
+   "S235 flat bar 100 × 8 mm, 0.45 m. Four of 100 mm.",
+   "36 × S355 steel flat bar 100 × 8 mm, 1000 mm: ask the dealer to cut it",
+   "36 × S235 angle 80 × 60 × 7 mm, 950 mm",
+   "1 × S235 round tube 508 × 6.3 mm, 3000 mm, about 235 kg",
+   "2 × Bright round bar 60 mm, 1495 mm: the plan names no steel, ask for one that welds well, such as S355",
+   "1 × Turned sleeve 100 / 60 mm, 300 mm, bore H7",
+   "2 × Turned bush with a shoulder, 120 / 80 / 60 mm, bore H7",
+   "4 × Half of a turned bush 70 / 50 mm, 90 mm long: order two whole ones",
+   "4 × Laser cut plate, 20 mm: low hitch",
+   "4 × Laser cut plate, 20 mm: top hitch",
+   "2 × Laser cut disc, 15 mm, 491 mm across",
+   "4 × Laser cut plate, 12 mm: weight holder",
+   "8 × Laser cut plate, 10 mm: side of the weight holder",
+   "4 × Laser cut plate, 10 mm: flank of the hitch",
+   "4 × Laser cut plate, 10 mm: flank with an ear",
+   "4 × Laser cut plate, 5 mm: latch",
+   "4 × Steel bar 40 × 30 mm, 150 mm",
+   "4 × Bright round bar 20 mm, 55 mm",
+   "2 × Bright round bar 25 mm, 140 mm, and 10 mm, 150 mm for its handle. Better: a bought hardened category 2 pin",
+   "4 × Bright round bar 12 mm, 200 mm",
+   "2 × Flange bearing with a square foot, bore 60 mm (UCF212)",
+   "8 × M18 × 65 bolt, class 8.8",
+   "8 × M18 washer",
+   "8 × M18 lock nut",
+   "108 × M12 × 30 bolt, class 8.8",
+   "108 × Plain M12 weld nut without coating, class 8",
+   "6 × Linch pin 8 mm",
+   "4 × Spring clip 2 mm",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

@@ -9,5 +9,85 @@
  "source": "https://www.latelierpaysan.org/Rouleau-Croskicage-372",
  "doubts": "it hangs 185 kg behind a tractor: have the hitch checked by someone qualified, and lift it before you turn. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "4.0"
+ "version": "4.0",
+ "needs": [
+  "a tractor with a three-point hitch"
+ ],
+ "gives": [
+  "broken clods",
+  "a level bed"
+ ],
+ "build": {
+  "cost": {
+   "amount": 781,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1200 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 24.5,
+   "estimate": true,
+   "note": "3.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-Croskicage-372"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-Croskicage-372"
+  },
+  "size": {
+   "length": 1.52,
+   "width": 0.69,
+   "height": 1.1,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 185,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Rouleau-Croskicage-372"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with 5, 13 and 17 mm bits",
+   "Laser cutting service for the discs and the inner plate",
+   "A bought tractor-side triangle, as the jig",
+   "A stand of 70 × 70 mm square tube, to hold a disc while you weld (L'Atelier Paysan has a drawing of it on the tool's page)",
+   "Two 24 mm and two 19 mm spanners",
+   "A hoist or front loader with slings: it weighs 185 kg",
+   "Four strong blocks and four wheel chocks",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 steel flat bar 80 × 15 mm, 3 m. 1390 mm, two of 400 and two of 365 mm, those with one end at 33 degrees.",
+   "S235 steel flat bar 60 × 10 mm, 0.8 m. Four of 75 mm, two of 150, and one of 150 with both ends at 33 degrees.",
+   "UPN 80 channel, 1.5 m. 740 mm each, both ends at 33 degrees.",
+   "S235 steel square tube 50 × 50 × 5 mm, 1.5 m. Two of 548 mm and two of 150.",
+   "Round bar 20 mm, S235, 18.5 m in all. 150 mm each. Take bars of 6 m. Cut a bundle only in a band saw, clamped tight. In a chop saw cut one bar at a time, or loose bars can spin out.",
+   "1 × Inner plate, steel 8 mm. Not the drawn shape: copy one that fits your latch",
+   "2 × Drawn round bar 25 mm, steel S355, 1410 mm",
+   "15 × Laser-cut disc, steel 10 mm, 280 mm across, hole 25.5, eight round notches for 20 mm bars",
+   "2 × Drawn round bar 14 mm, steel S355, 169 mm",
+   "2 × R-shaped clip pin 4 × 70 mm",
+   "4 × Pillow block bearing for a 25 mm shaft, holes 105 mm apart (UCP205)",
+   "4 × Shaft collar 25 × 40 × 16 mm",
+   "2 × M16 × 100 bolt, class 8.8",
+   "2 × M16 lock nut",
+   "2 × Washer 16 mm, 30 mm across",
+   "8 × M12 × 90 bolt, class 8.8",
+   "8 × M12 lock nut",
+   "8 × Washer 12 mm, 30 mm across",
+   "2 × M16 nut, black, to weld",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

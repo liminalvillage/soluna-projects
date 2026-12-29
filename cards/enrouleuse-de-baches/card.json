@@ -9,5 +9,79 @@
  "source": "https://www.latelierpaysan.org/Enrouleuse-de-baches",
  "doubts": "the front rail has too little margin when you wheel a tarp of 40 kg, and the chain has no cover in the plan. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "3.1"
+ "version": "3.1",
+ "needs": [
+  "a person at the crank",
+  "a ground tarp up to 2.1 m wide"
+ ],
+ "gives": [
+  "a tarp on a tight roll, ready to use again"
+ ],
+ "build": {
+  "cost": {
+   "amount": 293,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 2100 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Enrouleuse-de-baches"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Enrouleuse-de-baches"
+  },
+  "size": {
+   "length": 3.06,
+   "width": 0.81,
+   "height": 1.22,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 24,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Enrouleuse-de-baches"
+  },
+  "tools": [
+   "Metal band saw or chop saw that cuts at an angle",
+   "Pillar drill with 5, 10.5, 11, 13 and 20.5 mm bits",
+   "Welder, angle grinder, long clamps, a flat table of 2.5 m, square, tape, files, spanners",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 each × A1, A2 Rails: square tube 30 x 2, 1680, 1682 mm",
+   "1 each × A3 Rising rail, A4 front post, B1 prop: same, 812, 349, 900 mm",
+   "1, 2, 1, 2 × A17 Sleeve, A31 socket, C2 drive square, M2 crank block and slide: same, 100, 75, 50, 50 mm",
+   "2 × A21 Long post: square tube 25 x 2, 1158 mm",
+   "1, 2, 2 × A25 Hanging post, A26 top bar, A27 link: same, 529, 495, 108 mm",
+   "2, 1, 1 × A6, A22 Cross tubes, A7 diagonal: same, 440, 445, 560 mm",
+   "2, 2, 1 × A8, A28, A29 Braces: same, ends at 45 degrees, 325, 185, 177 mm",
+   "2 each × A12, A13 Axle struts: same, ends at 45 degrees, 164, 139 mm",
+   "1 each × BA1, BA3 Front stand, B2 prop slide: same, 850, 614, 450 mm",
+   "1 each × N4 Crank arm, A32 crank holder, C3 drive core, N2 boss: same, 250, 50, 50, 25 mm",
+   "1, 3, 2, 1, 4 × A5 Long plate, BA2 foot, A33 prop plate, A15, A16 small plates: flat bar 30 x 5, 600, 100, 65, 50, 30 mm",
+   "6 × E3 Cone fin: same, two from one piece, 52 x 30 mm",
+   "2 × A24 Post foot: flat bar 25 x 5, 30 mm",
+   "1, 2 × A14 Cradle, A11 axle seat: channel 50 x 25 x 5, 90, 30 mm",
+   "1 each × A9 Axle, C1 and N1 shafts: drawn round tube 20 x 3, 810, 275, 250 mm",
+   "1 each × E1 Roll, M4 loose grip: round tube 30 x 2, 2500, 230 mm",
+   "1, 3 × M1 Crank handle, screw handles: round tube 20 x 2, 263, 100 mm",
+   "2 × Pull handles: round tube 25 x 2, 500 mm",
+   "1 × H1 Loose cone: round tube 35 x 2, 115 mm",
+   "1 × E2 Roll square: square tube 35 x 2, 100 mm",
+   "two wheels 400 mm with a 20 mm bore and two clip pins for the axle",
+   "four UCP204 bearings, 06B-1 sprockets with 16 and 20 teeth to weld",
+   "a 06B-1 chain of 1097 mm with a quick link",
+   "eight M12 x 70 bolts with washers and lock nuts",
+   "three black M12 nuts and M12 x 30 bolts",
+   "five black 20 mm washers",
+   "four clip pins 10 x 50"
+  ]
+ }
 }

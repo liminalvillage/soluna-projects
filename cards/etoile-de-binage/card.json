@@ -9,5 +9,67 @@
  "source": "https://www.latelierpaysan.org/Etoiles-de-binage-pour-cultures-annuelles-petit-diametre",
  "doubts": "our estimate says that a stone can bend a prong, and the plan gives neither the arm's clamp nor most sizes of the star and disc. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "4"
+ "version": "4",
+ "needs": [
+  "a tractor or a frame that pulls it"
+ ],
+ "gives": [
+  "weeded rows between the plants"
+ ],
+ "build": {
+  "size": {
+   "length": 0.39,
+   "width": 0.37,
+   "height": 0.53,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Band saw, or a jigsaw with a coarse blade, for the belt",
+   "Laser or plasma cutter for the disc, or a workshop that has one",
+   "Metal band saw",
+   "Pillar drill with bits of 9 and 10 mm",
+   "Hole saw 35 mm",
+   "Heavy vice and a piece of tube, to bend the prongs",
+   "Metal lathe, or have the bush turned",
+   "Angle grinder",
+   "Square, scriber and protractor",
+   "Reamer or round file 16 mm",
+   "Spanners 13 and 18 mm",
+   "Grease is not needed: the plastic bearings run dry",
+   "Gloves against cuts, but never at the drill, the hole saw or the lathe",
+   "Eye and ear protection, a dust mask of class FFP2 or better",
+   "Fire extinguisher, and nothing that burns nearby. No welding near the rubber"
+  ],
+  "parts": [
+   "1 × Old conveyor belt, 15 mm thick, a piece of 400 × 400 mm. With a textile core, never with steel cords",
+   "1 × S235 steel plate 5 mm, 300 × 300 mm",
+   "1 × Round steel 30 mm, 50 mm long, bored to 16 mm, or a turned bush of that size",
+   "S235 flat bar 30 × 10 mm, 0.3 m. One of 61 mm on its long side. The other end is cut at 20 degrees.",
+   "S235 square tube 30 × 30 × 3 mm, 0.6 m. One of 450 mm. The plan gives no length: hold it on your tool bar first.",
+   "1 × Fitted bolt M12 × 80 with a ground shank of 13 mm, class 8.8, bare: no zinc",
+   "2 × Plastic bearing with flange, 13 inside, 16 outside, 8 long (igus iglidur)",
+   "1 × Notched disc 50 mm, plain hole, bare steel",
+   "1 × Notched disc 50 mm, tapped M8, bare steel",
+   "4 × Hex bolt M8 × 35, zinc-plated",
+   "1 × Hex bolt M8 × 50, class 8.8, threaded all along, zinc-plated",
+   "4 × Wide washer for M8, 30 mm across",
+   "4 × Self-locking nut M8",
+   "1 × Spring washer M8",
+   "2 × Washer for M12, 24 mm across. The plan has one, the second is ours",
+   "1 × Nut M12, zinc-plated",
+   "1 × Self-locking nut M12",
+   "1 × Self-locking nut M8, class 8, for inside the arm (we advise it, not in the plan)",
+   "8 × Covers for the prongs, such as a slit garden hose (we advise them, not in the plan)",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

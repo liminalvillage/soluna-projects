@@ -9,5 +9,59 @@
  "source": "https://www.latelierpaysan.org/Equipements-d-atelier",
  "doubts": "its clamp bar is weak: by our estimate it takes 1 mm steel sheet only up to 280 mm wide, and the plan states no limit. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.2"
+ "version": "1.2",
+ "needs": [
+  "one person",
+  "thin steel sheet"
+ ],
+ "gives": [
+  "folded sheet metal"
+ ],
+ "build": {
+  "size": {
+   "length": 1.61,
+   "width": 1.26,
+   "height": 0.91,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw",
+   "Pillar drill with bits of 11, 13 and 16.5 mm",
+   "Angle grinder with its guard, a thin cutting disc and a flap disc",
+   "Four or more welding clamps",
+   "Square and steel ruler",
+   "Feeler gauge, or drill bits to measure the gap",
+   "Two spanners of 18 mm",
+   "A bare M12 bolt, to weld the nuts",
+   "Gloves against cuts, but never at the drill",
+   "Welding helmet, face shield, safety glasses, ear protection, boots with steel toes",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 square tube 45 × 45 × 4 mm, 3 m. Two of 800 mm for A1, one of 900 mm for C1, and three of 100 mm: two for A3, one for C3.",
+   "S235 square tube 50 × 50 × 2 mm, 1 m. Two of 400 mm.",
+   "S235 square tube 35 × 35 × 4 mm, 1.2 m. Two of 150 mm, and one of 800 mm for the lever. The lever is ours. First try in the shop that this tube slides in the 45 mm tube: a weld seam inside can stop it.",
+   "S235 flat bar 40 × 10 mm, 1.6 m. Two of 750 mm. They must be straight: look along them.",
+   "Drawn round steel bar 16 mm (S235JRC+C), 0.25 m. Two of 75 mm.",
+   "4 × Hex bolt M12 × 80, class 8.8",
+   "4 × Nut M12",
+   "2 × Hex bolt M12 × 30, class 8.8, threaded all along",
+   "2 × Nut M12, bare steel without zinc, to weld",
+   "1 × Clip pin 10 mm, 60 mm of free length, for the lever (ours)",
+   "1 × Plastic cap for 35 mm square tube, for the end of the lever (ours)",
+   "4 × G-clamps that open 200 mm or more, to hold the bender on the trestles",
+   "2 × Trestles, 120 cm long or more, 10 kg or more each, as high as your hip",
+   "2 × Wooden battens, 60 × 60 mm, 400 mm long",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

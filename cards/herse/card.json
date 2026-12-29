@@ -9,5 +9,72 @@
  "source": "https://www.latelierpaysan.org/Herse",
  "doubts": "not for clay, clogs with coarse plant remains. Try the hitch latch before you paint. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "2.1"
+ "version": "2.1",
+ "needs": [
+  "a tractor with a three-point hitch"
+ ],
+ "gives": [
+  "a level, crumbly bed"
+ ],
+ "build": {
+  "cost": {
+   "amount": 603,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1200 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "size": {
+   "length": 1.5,
+   "width": 0.74,
+   "height": 1.21,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 90,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with a 5 mm and a 15 mm bit",
+   "Laser cutting service, or a grinder, for the plates",
+   "Strong clamps and a big square",
+   "A tractor-side triangle of the same size, as the jig",
+   "Two strong trestles",
+   "Spanners of 17 and 22 mm, and a torque wrench",
+   "A strong helper or a hoist: the whole tool weighs about 90 kg",
+   "Thick gloves and safety shoes",
+   "Eye and ear protection",
+   "Front weights for your tractor, if it needs them",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "UPN 80 × 45 channel, S235 steel, 1.5 m. Two of 740 mm from tip to tip, both ends at 33 degrees, the two slanted cuts parallel.",
+   "S235 square tube 40 × 40 × 4 mm, 2.45 m. Two of 1200 mm.",
+   "S235 square tube 70 × 70 × 4 mm, 0.5 m. Two of 231 mm on the long side, one end at 33 degrees.",
+   "S235 flat bar 80 × 10 mm, 3 m. One of 1200, two of 400, two of 380 and two of 60 mm.",
+   "S235 flat bar 80 × 12 mm, 0.75 m. Two of 370 mm.",
+   "S235 flat bar 50 × 20 mm, 1.7 m. Four of 420 mm.",
+   "1 × S235 flat bar 60 × 10 mm, 150 mm",
+   "1 × Inner plate of the triangle, 8 mm. Better buy it, or the whole triangle, from L'Atelier Paysan: the tractor's latch locks in its window and the plan gives no sizes",
+   "1 × S235 steel plate 5 mm, 800 × 200 mm: right deflector",
+   "1 × S235 steel plate 5 mm, 800 × 200 mm: left deflector",
+   "21 × Levelling spring tine for a harrow, 300 mm below the tube",
+   "21 × Harrow tine clamp for a 40 × 40 mm tube, M10",
+   "21 × Large M10 washer, 27 mm across",
+   "21 × M10 lock nut",
+   "12 × M14 × 60 bolt, class 8.8",
+   "12 × M14 lock nut",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

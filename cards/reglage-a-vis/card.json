@@ -9,5 +9,65 @@
  "source": "https://www.latelierpaysan.org/Vibroplanche-reglage-a-vis",
  "doubts": "as in the plan it is for light machines only, by our estimate up to about 70 kg on the roller. Our stronger version, the main weld and the spring are untried. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "4.2"
+ "version": "4.2",
+ "needs": [
+  "a bed cultivator"
+ ],
+ "gives": [
+  "an exact working depth"
+ ],
+ "build": {
+  "size": {
+   "length": 0.91,
+   "width": 0.14,
+   "height": 0.89,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw",
+   "Pillar drill with 5, 8 and 14 mm bits",
+   "Hole saw or annular cutter of 30 mm for the big hole, and a half-round file to open it to 30.5. A step drill does not go well through 10 mm",
+   "Bit of 21 mm, only if the pin of your roller arm is 20 mm",
+   "Angle grinder with a grinding disc and a flap disc",
+   "Vice, clamps and a hammer",
+   "Square and tape measure",
+   "Pin punch 5 mm",
+   "Two adjustable spanners that open to 36 mm",
+   "Two strong stands, to prop the cultivator",
+   "Gloves for welding and carrying. Never while sawing or drilling: the machine drags them in",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "1 × CHOOSE FIRST. A, as the plan: light machines only, by our estimate up to about 70 kg on the roller. Buy the list below without the lines marked B",
+   "1 × Or B, stronger, our advice: base 20 mm thick AND cheeks 120 mm long AND the thicker crank. Buy the lines marked B too, and leave out the 12 mm bar",
+   "1 × B: flat bar 50 × 20 mm, S235, 0.2 m, for the base A22, one of 80 mm",
+   "1 × B: drawn round bar 14 mm, S235, 0.5 m, for the crank, one of 320 mm",
+   "1 × B: steel tube 20 × 3 mm, 140 mm, the sleeve of the grip, and two washers M14 without zinc",
+   "Flat bar 50 × 10 mm, S235, 0.5 m. A: one of 80 mm, two of 100. B: two of 120, and the one of 80 comes from the bar of 50 × 20. Half a metre is enough for both.",
+   "Flat bar 50 × 15 mm, S235, 0.3 m. One of 200 mm.",
+   "1 × Only if the pin of your roller arm is 20 mm: flat bar 50 × 20 mm, 0.3 m, for the lug, instead of 50 × 15",
+   "Round tube 50 × 5 mm, S235, 0.5 m. One of 330 mm. Black steel, without zinc.",
+   "Drawn round bar 30 mm, S235, 0.3 m. Two of 50 mm.",
+   "Drawn round bar 12 mm, S235, 0.3 m. A: one of about 220 mm. B: not this bar, but 14 mm, one of 320 mm.",
+   "1 × Weld-on bush 50 × 25.5 mm, 70 long, weldable steel. One gives L2 and M1",
+   "Trapezoidal threaded rod Tr 24 × 5, right-hand, 1 m. One of 500 mm. File the cut end until a nut runs on by hand.",
+   "1 × Hexagon nut Tr 24 × 5, 36 high, of a steel that can be welded (S355 or C15), not free-cutting steel",
+   "1 × The same nut, for the tube",
+   "1 × Compression spring, wire 8 mm, 32 mm inside, 150 mm long",
+   "2 × Washer M24, 50 across, 4 thick, without zinc",
+   "2 × Slotted spring pin 5 × 36",
+   "1 × Spray against weld spatter",
+   "1 × Grease",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

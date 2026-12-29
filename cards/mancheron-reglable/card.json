@@ -9,5 +9,79 @@
  "source": "https://www.latelierpaysan.org/Mancheron-reglable",
  "doubts": "make plate A4 15 mm thick, with longer bolts: at the plan's 8 mm about 12 kg of push starts to bend it, and a stumble can fold it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "5"
+ "version": "5",
+ "needs": [
+  "a horse-drawn plough",
+  "a horse in harness"
+ ],
+ "gives": [
+  "a plough steered from the side"
+ ],
+ "build": {
+  "size": {
+   "length": 0.96,
+   "width": 0.75,
+   "height": 0.65,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw",
+   "Pillar drill with bits of 3, 6.5, 10.5, 13 and 15 mm, and a 21 mm flat-bottomed counterbore",
+   "Laser cutting service for A4",
+   "Angle grinder with its guard, a thin cutting disc and a flap disc",
+   "Heavy vice, a hammer of 1.5 kg and a piece of U-shaped steel beam (UPN 80 or wider)",
+   "Die M6 with its holder",
+   "Half-round file",
+   "Welding clamps, square, protractor, steel ruler",
+   "Two spanners each of 18 and 21 mm, one of 10 mm, and a torque wrench",
+   "A luggage scale up to 30 kg, and a strap",
+   "A straight round bar of 14 mm, 300 mm long, to line up the holes",
+   "Gloves against cuts, but never at the drill",
+   "Welding helmet, face shield, safety glasses, ear protection, boots with steel toes",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 flat bar 30 × 8 mm, 2 m. A1: 300 mm, to be bent and then cut to 168. A3: 100. B1: two of 350. B3: two of 41. E3: two of 100. D2: two of 120. The rest is for the stop of the arm.",
+   "S235 round tube 33.7 × 4 mm (sold as 34 mm), 1.3 m. C2: 520 mm, both ends at 45 degrees. C1: two of 200. E1: 260.",
+   "S235 round tube 42.4 × 3.2 mm (sold as 42 mm), 0.4 m. B2: 200 mm. E2: 100. Take the 34 mm tube to the shop: it must slide in this one.",
+   "1 × S235 square tube 40 × 40 × 4 mm, 140 mm",
+   "1 × Laser-cut plate A4, 15 mm thick, 100 × 150 mm, S235. The plan and our drawing have 8 mm: about 12 kg of push starts to bend that",
+   "1 × S235 flat bar 120 × 20 mm, 90 mm, for D1, with stepped holes, as we advise. The plan and our drawing have 10 mm",
+   "Drawn round steel bar 14 mm (S235JRC+C), 0.3 m. The finger: 80 mm. The trigger: 50 mm.",
+   "1 × Round steel bar 6 mm, 310 mm, for the pull rod",
+   "1 × Round steel bar 6 mm, 60 mm, for the staple",
+   "4 × Hex bolt M12 × 120, class 8.8, threaded over the whole length (ISO 4017 / DIN 933), bare steel. Or threaded rod M12, class 8.8, with two nuts locked against each other. A common bolt has only 30 mm of thread: on a beam lower than 82 mm the nut jams before it clamps",
+   "2 × Hex bolt M12 × 35, class 8.8, threaded all along, bare steel, for A4 of 15 mm on the plan's D1. With our 20 mm D1 take M12 × 45. Our drawing shows 30, for A4 of 8 mm",
+   "2 × Hex bolt M12 × 30, class 8.8, threaded all along",
+   "2 × Hex bolt M12 × 40, class 8.8",
+   "8 × Nut M12",
+   "2 × Self-locking nut M12",
+   "1 × Hex bolt M10 × 60, class 8.8",
+   "1 × Self-locking nut M10",
+   "2 × Washer M10, 20 mm across",
+   "3 × Nut M12, bare steel without zinc, to weld",
+   "2 × Washer M12, 24 mm across",
+   "1 × Hex bolt M14 × 80, class 8.8",
+   "1 × Self-locking nut M14",
+   "2 × Washer M14, 28 mm across",
+   "1 × Compression spring: wire 2 mm, 15 mm inside, 55 mm long, 11 turns",
+   "1 × Washer 14 mm inside, 30 mm outside, 2 mm thick",
+   "1 × Slotted spring pin 3 × 24",
+   "2 × Nut M6",
+   "8 × Steel chain, wire 4 mm, 7 mm wide and 16 mm long inside: 8 links, about 13 cm. Take 30 cm",
+   "1 × Quick link 5 mm, 10 mm or more wide inside",
+   "2 × Round plastic plug for tube 34 × 4 mm",
+   "1 × Handlebar tape for bicycles, a pair of rolls",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

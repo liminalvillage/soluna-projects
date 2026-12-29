@@ -9,5 +9,65 @@
  "source": "https://www.latelierpaysan.org/Equipements-d-atelier",
  "doubts": "the hole in the folding leg is the weak spot, so we allow only 15 kg on the roller, and only a hand-tightened screw holds the height. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a long bar to saw"
+ ],
+ "gives": [
+  "a bar held level"
+ ],
+ "build": {
+  "cost": {
+   "amount": 100,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "size": {
+   "length": 0.74,
+   "width": 0.5,
+   "height": 1.0,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw that cuts at an angle",
+   "Pillar drill with bits of 4, 10, 12.5 and 14 mm",
+   "Angle grinder",
+   "Square, scriber and protractor",
+   "Flat file and round file",
+   "Centre punch and hammer",
+   "Clamps, and a flat floor or table",
+   "Two 16 mm spanners",
+   "Paint marker",
+   "Gloves, but never at the drill",
+   "Eye and ear protection",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 square tube 40 × 40 × 4 mm, 2.7 m. A: 700 mm, one end at 70 degrees. C: 760 mm, ends at 60 and 50 degrees. D: two of 500 mm, square. The lengths are on the long side. Both cuts of C lean toward each other: the other side is shorter.",
+   "S235 square tube 30 × 30 × 4 mm, 1.3 m. B: 700 mm on the long side, one end at 70 degrees. F: 310 mm in the plan and in our drawing. Better: the length of your roller tube and 2 mm more, so 302 mm for a roller of 300. With 310 the roller can slide 10 mm, and one end of its axle can drop out of its plate. E: four of 20 mm. Saw the four short feet off a long piece: never hold a short piece by hand. First push the 30 tube into the 40 tube in the shop: it must slide. File the weld seam inside if it catches.",
+   "S235 flat bar 30 × 8 mm, 0.5 m. Four of 80 mm.",
+   "S235 round bar 10 mm, 0.3 m. One of 150 mm.",
+   "1 × Conveyor roller 48 mm, 300 mm long, ball bearings, sprung 12 mm axle: the roller",
+   "1 × The same roller: its axle, 324 mm from tip to tip",
+   "2 × Nut M14, bare steel, to weld",
+   "1 × Hex bolt M14 × 40, threaded all along, bare steel",
+   "1 × Hex bolt M10 × 80, class 8.8",
+   "1 × Self-locking nut M10",
+   "1 × Plain nut M10, only for welding the plates",
+   "2 × Strips of sheet steel 0.5 mm, 30 × 30 mm, for play at the pivot (ours)",
+   "4 × Plastic caps for 40 mm square tube (ours)",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

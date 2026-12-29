@@ -9,5 +9,83 @@
  "source": "https://www.latelierpaysan.org/Lit_de_travail",
  "doubts": "sitting on the edge of the bench can bend the one pin under it, by our estimate, and the chains are open. It carries a person, so have someone qualified check it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "weeded and planted beds"
+ ],
+ "build": {
+  "cost": {
+   "amount": 443,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1000 mm version with the foam bench; used bicycle parts come on top",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 35,
+   "estimate": true,
+   "note": "5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Lit_de_travail"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Lit_de_travail"
+  },
+  "size": {
+   "length": 2.63,
+   "width": 1.52,
+   "height": 1.01,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw that cuts at an angle",
+   "Pillar drill with 4, 5, 6, 8, 10, 11, 13, 16, 20 and 22 mm bits, and an M8 tap",
+   "Laser cutting service for the two chainring crosses, or make them from flat bar",
+   "Welder, angle grinder, heavy vice, clamps, square",
+   "Two 19 mm, two 13 mm and two 10 mm spanners, chain tool, rivet gun, staple gun, grease gun",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × A1 Side rail: rectangular tube 50 x 30 x 2, 1500 mm",
+   "1 each × A2 Front beam, A3 arch beam, A4 foot bar: same, 1269, 1086, 648 mm",
+   "2 each × A5 Riser, A6 outer rail, A7 arch leg, A8 bridge: same, 585, 380, 300, 175 mm",
+   "1 each × B1 Track rod, B2 top bar: square tube 30 x 2, 1420, 1160 mm",
+   "2 each × B3 Leaning tube, B4 inner post, B5 swing leg, B6 outer post: same, 723.5, 455, 405, 360 mm",
+   "4 × B7 Fork leg: same, 345 mm",
+   "1 each × B8 Brake lever, B9 crate arm, B10 and B14 tiller: same, 300, 300, 200, 100 mm",
+   "2 each × B11 Fork crown, B12 post bridge, B13 brake post: same, 180, 175, 150 mm",
+   "2 each × B15 Swing sleeve, B16 tiller socket, B17 crate sleeve, B18 headrest slider: same, 80, 60, 50, 40 mm",
+   "2 × C1 Bench rail: square tube 25 x 2, 1000 mm",
+   "3 × C5 Bench cross and middle tube: same, 250 mm",
+   "1, 2, 1 × C2, C7, C10 Crate cross: same, 650, 212.5, 70 mm",
+   "1 each × C3, C4 Crate upright and lower arm: same, 550, 400 mm",
+   "1 each × C6, C8 Tiller: same, 245, 200 mm",
+   "2 × C9 Shaft square: same, 80 mm",
+   "5 × D Sliders and guides: rectangular tube 60 x 40 x 2, 100 mm",
+   "8 × E5 Axle plate: flat 40 x 5, 80 mm",
+   "1 each × E1, E2, E4, E6 Headrest plate and clamp, brake stop and blade: same, 305, 230, 91, 75 mm",
+   "2, 4 × E3 Steering arm, E7 crate end: same, 140, 50 mm",
+   "2, 1 × F1, F2 Angles: angle 30 x 30 x 3, 130, 50 mm",
+   "2 each × G1 Steering tube, G4 arm hub, G5 chainring hub: drawn round tube 30 x 5, 130, 50, 45 mm",
+   "1 each × G2, G3, G6 Sockets and collar: same, 60, 55, 30 mm",
+   "1 × H1 Pedal shaft: drawn round bar 20 mm, 1350 mm",
+   "2 × H2 Fork stem: same, 257 mm",
+   "1 each × H3, H4, H5, H6 Crate pin, grip, bench pin, cross pin: same, 150, 120, 100, 93 mm",
+   "2 × J Arch pin: round bar 12 mm, 118 mm",
+   "2 × K Chainring cross: steel sheet 3 mm, laser cut",
+   "1 each × L, M Board and foam: plywood 12 mm, firm foam 150 mm, 400 x 400 mm",
+   "four 26 inch wheels with tyres (two of them with a cassette)",
+   "two chainrings with 34 teeth",
+   "two derailleurs",
+   "two or three chains",
+   "a car headrest",
+   "two pillow block bearings and two thrust bearings for 20 mm",
+   "two grease nipples, spring pins, clip pins",
+   "a lashing strap of 1.1 m, coated fabric, and the screws on pages 11 and 12 of the booklet"
+  ]
+ }
 }

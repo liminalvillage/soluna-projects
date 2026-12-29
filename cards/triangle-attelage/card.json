@@ -9,5 +9,59 @@
  "source": "https://www.latelierpaysan.org/Triangle_d-attelage",
  "doubts": "the plan gives no sizes for the inner plate, so ours are measured off its drawing. Buy the tractor's half, never build it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "4.1"
+ "version": "4.1",
+ "needs": [
+  "the other half on the tractor",
+  "a tool to weld it on"
+ ],
+ "gives": [
+  "a tool you hitch from the seat"
+ ],
+ "build": {
+  "cost": {
+   "amount": 63,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the half on the tool",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 3.5,
+   "estimate": true,
+   "note": "0.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Triangle_d-attelage"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Triangle_d-attelage"
+  },
+  "size": {
+   "length": 0.85,
+   "width": 0.09,
+   "height": 0.6,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 16,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Triangle_d-attelage"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Angle grinder with a cutting disc",
+   "Pillar drill with a 12 mm bit, or have the plate cut by laser",
+   "Welder",
+   "Heavy clamps, square, tape measure, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × A1 Leg: UPN 80 x 45, S235, 740 mm from tip to tip, both ends at 33°, cuts parallel",
+   "1 × A2 Leg, notched: UPN 80 x 45, S235, as A1, then the tip cut away: 31 mm along the slanted edge, 28 mm along the long edge",
+   "1 × A3 Inner plate: plate 8 mm, S235, about 317 x 213 mm, window 50 x 50, two slots 12 x 24 (measured off the drawing)",
+   "1 × A4 Front cap: flat 60 x 10, S235, 150 mm, both ends at 33°",
+   "1 × J Tractor's triangle: bought, 60 mm square tube, with latch"
+  ]
+ }
 }

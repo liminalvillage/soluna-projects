@@ -9,5 +9,58 @@
  "source": "https://www.latelierpaysan.org/Treteaux",
  "doubts": "its plan states no load limit. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a workpiece or a board"
+ ],
+ "gives": [
+  "a stand to work on, that folds flat"
+ ],
+ "build": {
+  "cost": {
+   "amount": 34,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: one trestle",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 3.5,
+   "estimate": true,
+   "note": "0.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Treteaux"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Treteaux"
+  },
+  "size": {
+   "length": 0.62,
+   "width": 0.52,
+   "height": 0.98,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw that tilts to 15°",
+   "Drill press, or a hand drill, with 5 and 10 mm bits",
+   "MIG or stick welder",
+   "Angle grinder with a flap disc, and a file",
+   "Vise, four welding clamps, centre punch, tape measure, square, two 17 mm spanners",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × Long leg: square tube 25 x 2, 988 mm, both ends 15°, parallel",
+   "2 × Short leg: square tube 25 x 2, 968 mm, both ends 15°, parallel",
+   "1 × Top bar: square tube 25 x 2, 600 mm",
+   "1 × Inner crossbar: square tube 25 x 2, 494 mm",
+   "1 × Outer crossbar: flat 25 x 5, 590 mm",
+   "4 × Foot plate: flat 25 x 3, 30 mm",
+   "2 × Chain eyelet: angle 25 x 25 x 3, 5 mm",
+   "12 links of plain steel chain (4 mm wire, 40 mm links)",
+   "2 M10 x 70 bolts",
+   "2 self-locking M10 nuts",
+   "6 M10 washers"
+  ]
+ }
 }

@@ -9,5 +9,99 @@
  "source": "https://www.latelierpaysan.org/Semoir_maraicher_a_engrais_verts",
  "doubts": "no hopper in the plan. It hangs 260 kg behind a tractor: have hitch, chains and hydraulics checked first. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.2"
+ "version": "1.2",
+ "needs": [
+  "a tractor with a three-point hitch",
+  "hydraulic power",
+  "cover crop seed"
+ ],
+ "gives": [
+  "a sown cover crop"
+ ],
+ "build": {
+  "cost": {
+   "amount": 1562,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1200 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 28,
+   "estimate": true,
+   "note": "4 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Semoir_maraicher_a_engrais_verts"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Semoir_maraicher_a_engrais_verts"
+  },
+  "size": {
+   "length": 1.61,
+   "width": 1.42,
+   "height": 0.98,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 240,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Semoir_maraicher_a_engrais_verts"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with 13, 15, 17 and 21 mm bits",
+   "Laser cutting service for the discs, the blades and the inner plate",
+   "A bought tractor-side triangle, as the jig",
+   "Heavy vice and clamps, to twist the blades",
+   "Two each of 19, 22, 24 and 30 mm spanners",
+   "A hoist or front loader with slings: it weighs about 250 kg without the hopper",
+   "Six strong blocks and six wheel chocks",
+   "Fire extinguisher",
+   "From a hydraulics shop: hoses made to length, a flow limiter, a breather, couplings that fit your tractor, and a hose-burst valve that screws straight into the port at the rod end of the ram",
+   "Two marked, rated chains (grade 80), 0.5 m each, with rated shackles and four weld-on eyes",
+   "One more rated chain with a shackle, about 1 m, to hold the rear roller up"
+  ],
+  "parts": [
+   "S235 steel square tube 60 × 60 × 5 mm, 8 m. 1345, 1220, two of 1100, 800, 500, two of 280 with one end at 56.7 degrees, and six of 180 mm. Take lengths of 6 m and plan the cuts.",
+   "S235 steel flat bar 60 × 15 mm, 3.2 m. 750, two of 380, two of 320 and six of 150 mm.",
+   "S235 steel flat bar 50 × 15 mm, 2.5 m. Two of 580, two of 150 with both ends at 45 degrees, two of 125, two of 70, and eight triangles of 50 × 50 mm.",
+   "S235 steel angle 50 × 50 × 5 mm, 1.7 m. 800 mm each.",
+   "UPN 80 channel, 1.5 m. 740 mm each, both ends at 33 degrees.",
+   "S235 steel square tube 40 × 40 × 4 mm, 2.4 m. Two of 1140 mm.",
+   "S235 steel flat bar 50 × 10 mm, 0.7 m. Two of 230 mm, and one of 120 with both ends at 33 degrees.",
+   "S235 steel flat bar 30 × 15 mm, 1.5 m. 340 mm each.",
+   "4 × Threaded rod M14, plain steel, 100 mm",
+   "1 × Inner plate, steel 5 mm, with the window of one that fits your latch",
+   "3 × Drawn round bar 25 mm, steel S355, 1400 mm",
+   "8 × Laser-cut disc, steel 6 mm, 300 mm across, hole 25.2",
+   "4 × Laser-cut disc, steel 6 mm, 250 mm across, hole 25.2, eight slots 10 × 25 mm",
+   "8 × Laser-cut wavy blade, steel 8 mm, 50 mm wide, 1256 mm (the plan has the outline)",
+   "96 × Expanded metal, uncoated, 115 × 40 mm, strand 5.6 × 4.5 mm: two sheets of 1200 × 1000 mm, the long side of the diamonds along the roller. The model draws each as 48 strands",
+   "13 × Harrow tine 265 mm",
+   "13 × Tine clamp for a 40 × 40 mm frame",
+   "6 × Pillow block bearing for a 25 mm shaft, holes 105 mm apart (UCP205)",
+   "1 × Hydraulic ram 25 × 40, stroke 300, 470 mm between eyes when closed, with an inner stop tube of 40 mm so that it opens to 730 mm at most. The rod comes with it",
+   "1 × Its rod",
+   "12 × M12 × 55 bolt, class 8.8",
+   "12 × M12 lock nut",
+   "12 × Washer 12 mm, 30 mm across",
+   "4 × M14 × 60 bolt, class 8.8",
+   "12 × M14 lock nut",
+   "2 × M16 × 100 bolt, class 8.8",
+   "2 × M16 lock nut",
+   "2 × M20 × 120 bolt, class 8.8",
+   "2 × M20 lock nut",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

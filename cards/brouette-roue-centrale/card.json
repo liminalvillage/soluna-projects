@@ -9,5 +9,60 @@
  "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue",
  "doubts": "the plan states no load limit; it can tip if one side is loaded more. Not built from this model yet.",
  "version": "24 May 2024",
- "category": "food-and-agriculture"
+ "category": "food-and-agriculture",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "moved harvest crates"
+ ],
+ "build": {
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue"
+  },
+  "size": {
+   "length": 1.77,
+   "width": 0.97,
+   "height": 0.85,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 16,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 15 mm and 5 mm bits",
+   "Welder",
+   "Angle grinder with a cutting disc and a flap disc, and a round file",
+   "Heavy vice, hammer, clamps, tape measure, square, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × A1 End tube: square tube 25 x 2, S235, 950 mm",
+   "4 × A2 Short tube: square tube 25 x 2, S235, 360 mm",
+   "4 × A3 Long tube: square tube 25 x 2, S235, 1170 mm",
+   "2 × A4 Axle plate: flat 40 x 5, S235, 65 mm",
+   "2 × A5 Handle post: square tube 30 x 2, S235, 550 mm",
+   "2 × A6 Handle: round tube 25 x 2, S235, 520 mm",
+   "1 × A7 Cross tube: round tube 25 x 2, S235, 670 mm, ends hollowed",
+   "4 × A8 Rail: round bar 10, 1277 mm, ends bent down 70 mm",
+   "4 × A9 Rail support: round bar 10, 60 mm",
+   "2 × A10 Leg: square tube 25 x 2, S235, 180 mm, adjust to your height",
+   "1 × B1 Axle: drawn round bar 15 with an M18 nut as head, 162 mm",
+   "1 each × C1, C2 Spacers: round tube 20 x 2, 28 and 18 mm, or what your hub needs",
+   "1 × B3 Wheel: used 17 inch motocross front wheel, about 570 mm",
+   "1 × Pin: 4 x 70"
+  ]
+ }
 }

@@ -9,5 +9,71 @@
  "source": "https://www.latelierpaysan.org/Canne-a-planter-modele-Guyane",
  "doubts": "if the beak sticks and you force the lever, its small tab bends, by our estimate from about 13 kg. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.2.4"
+ "version": "1.2.4",
+ "needs": [
+  "one person",
+  "seedling plugs",
+  "fertiliser"
+ ],
+ "gives": [
+  "planted seedlings, each with its fertiliser"
+ ],
+ "build": {
+  "cost": {
+   "amount": 106,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 50 mm version; the 60 mm one is 93",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 24.5,
+   "estimate": true,
+   "note": "3.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Canne-a-planter-modele-Guyane"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Canne-a-planter-modele-Guyane"
+  },
+  "size": {
+   "length": 0.35,
+   "width": 0.11,
+   "height": 0.96,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 4.2, 5, 6, 8, 10 and 11 mm bits, and an M5 tap",
+   "Laser cutting service for the plates (the plan has the outlines)",
+   "Welder, angle grinder, heavy vice, hammer",
+   "Heat gun, for the PVC pipe",
+   "Two 8 mm, two 13 mm and two 17 mm spanners, file, threadlocker",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × A Tube: square tube 50 x 2, 790 mm, fitted to your height",
+   "1 × B Beak: square tube 60 x 2, 171 mm for both halves",
+   "1 × C Chute: square tube 60 x 2, 86 mm",
+   "2 × D Handle: round tube 26.9 x 2.5, 150 mm",
+   "1 × E Lever: round tube 25 x 2, 150 mm",
+   "1 × F Tank ring: round tube 101.6 x 2, 50 mm",
+   "2 × G Lever lug: flat 20 x 5, 55 mm",
+   "2 × H Spring lug: flat 20 x 5, 12 mm",
+   "2 × I Handle plate: steel sheet 3 mm, laser cut",
+   "2, 1, 1 × J Pivot plate, K tank floor, M cover: steel sheet 2 mm, laser cut",
+   "4 × L Dosing star: steel sheet 5 mm, laser cut",
+   "4 × P Pivot pin: drawn round bar 10 mm, 7 mm",
+   "1 × Q Turning bar: drawn round bar 10 mm, 80 mm",
+   "1 × R Pipe: PVC drain pipe 100 mm, 300 mm",
+   "1 × S Dosing rod: threaded rod M10, 700 mm",
+   "1 × U Lever rod: threaded rod M5, 1407 mm",
+   "1 × V1 Long nut: M10, 20 mm",
+   "6 + 4 × V2 Nuts and washers: M10 (one nut black, to weld)",
+   "4 + 4 × V3 Cap nut and nut: M5",
+   "1 × V4 Bolt and lock nut: M8 x 35",
+   "1 × W Tension spring: 14 x 1.8 mm, 80 mm"
+  ]
+ }
 }

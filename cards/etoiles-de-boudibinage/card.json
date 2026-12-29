@@ -9,5 +9,73 @@
  "source": "https://www.latelierpaysan.org/Etoiles-de-boudibinage",
  "doubts": "nobody has measured the drag on the star, and its welds and screws are not tested. Lift it before you reverse or turn. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "2.1"
+ "version": "2.1",
+ "needs": [
+  "a tractor with a tool frame"
+ ],
+ "gives": [
+  "weeded rows of vines and fruit trees"
+ ],
+ "build": {
+  "hours": {
+   "amount": 52.5,
+   "estimate": true,
+   "note": "7.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Etoiles-de-boudibinage"
+  },
+  "skill": {
+   "level": "hard",
+   "note": "Difficulty 3 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Etoiles-de-boudibinage"
+  },
+  "size": {
+   "length": 0.86,
+   "width": 0.74,
+   "height": 0.78,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw that cuts at 20 degrees",
+   "Pillar drill with bits of 5, 6.8, 10.2, 14, 15, 16, 21 and 24 mm",
+   "Taps M8, M12 and M16",
+   "Angle grinder with its guard, thin cutting discs and flap discs",
+   "Welder of 150 A or more, and a trained welder for the pivot and the axle",
+   "Welding clamps, a square, a flat table",
+   "Two 14 mm rods, 200 mm long, to line up the holes",
+   "Vice, hammer, file, wire brush",
+   "Spanners of 18, 21, 24 and 30 mm, a hex key, a hook spanner for the slotted nut",
+   "Torque wrench up to 300 Nm",
+   "Bearing press, or a tube that pushes on the outer ring only",
+   "Grease gun",
+   "Hoist and strap for 100 kg, and trestles",
+   "Welding helmet, leather gloves, face shield, safety glasses, ear protection, boots with steel toes"
+  ],
+  "parts": [
+   "S235 drawn flat bar 60 × 25 mm, 0.3 m. 250 mm.",
+   "S235 drawn square bar 50 × 50 mm, 0.25 m. 180 mm.",
+   "S235 drawn round bar 40 mm, 0.4 m. 315 mm, square cuts. It carries the whole arm: no bar with rust pits or old welds.",
+   "S235 steel channel 50 × 25 × 5 mm, 1 m. 170 mm C4, 130 mm D5, 80 mm B2, 70 mm C5 and 70 mm D4.",
+   "S235 steel angle 120 × 120 × 15 mm, 0.3 m. 120 mm. It weighs 27 kg per metre: support both ends.",
+   "S235 steel flat bar 50 × 15 mm, 0.4 m. 120 mm for G1. For P3 cut a slice of 15 mm off the end of the long bar, never off a short piece.",
+   "S235 drawn flat bar 30 × 15 mm, 0.3 m. 180 mm.",
+   "S235 drawn flat bar 30 × 10 mm, 1.2 m. 91 mm over the points. Set the saw to 20 degrees and leave it there: both ends slant the same way.",
+   "S235 drawn round bar 14 mm, 0.6 m. One of 140 mm and three of 85 mm.",
+   "S235 round bar 12 mm, 0.2 m. 70 mm.",
+   "Threaded rod M14, bare steel, 0.3 m. 150 mm. Ours: the plan says 125, but then the nut that holds the spring sits on the last thread.",
+   "1 × S235 plates 5, 10 and 15 mm, cut by laser from the plan's shapes. L'Atelier Paysan sells them as a kit",
+   "1 × One nut M16, bare steel without zinc, for the eye R2",
+   "1 × Dish soap, grease, thread-locking liquid",
+   "1 × Fire blanket or extinguisher for welding",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

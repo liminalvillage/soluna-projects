@@ -9,5 +9,71 @@
  "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues",
  "doubts": "the plan states no load limit; the handle welds carry all the lifting. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.1"
+ "version": "1.1",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "moved crates and garden waste"
+ ],
+ "build": {
+  "cost": {
+   "amount": 328,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues"
+  },
+  "size": {
+   "length": 1.81,
+   "width": 1.08,
+   "height": 0.89,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 25,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 20 mm and 5 mm bits",
+   "Welder",
+   "Angle grinder with a cutting disc and a flap disc, and a round file",
+   "Heavy vice, hammer, clamps, tape measure, square, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × A1 End tube: square tube 25 x 2, S235, 850 mm",
+   "3 × A2 Long tube: square tube 25 x 2, S235, 1200 mm",
+   "4 × A3 Short tube: square tube 25 x 2, S235, 387.5 mm",
+   "2 × A4 Wheel post: square tube 25 x 2, S235, 220 mm",
+   "2 × A5 Handle post: square tube 25 x 2, S235, 470 mm",
+   "2 × A6 Leg: square tube 25 x 2, S235, 298.5 mm",
+   "8 × A7 Brace: flat 30 x 3, S235, 160 mm, both ends at 45 degrees",
+   "2 × A8 Foot plate: flat 30 x 3, S235, 94.6 mm, bent",
+   "2 × A9 Handle: round tube 25 x 2, S235, 550 mm",
+   "1 × A10 Cross tube: round tube 25 x 2, S235, 595 mm, ends hollowed",
+   "2 × A11 Side rail: round bar 10, 1301 mm, ends bent down 65 mm",
+   "1 × A12 Front rail: round bar 10, 899 mm, ends bent down 65 mm",
+   "3 × A13 Rail support: round bar 10, 55 mm",
+   "2 × A14 Axle: round tube 20 x 3, 146 mm",
+   "1 × A15 Mesh: galvanised, 40 mm openings, 4 mm wire, 1250 x 850 mm",
+   "2 × C Spacer: round tube 25 x 2, 25 mm",
+   "2 × B1 Wheel: 400 mm, 20 mm bore",
+   "2 each × Pins and washers: pins 4 x 70, washers with a 20 mm hole"
+  ]
+ }
 }

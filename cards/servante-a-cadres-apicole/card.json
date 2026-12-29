@@ -9,5 +9,64 @@
  "source": "https://www.latelierpaysan.org/Servante-a-cadres-apicole",
  "doubts": "a module dropped on one foot bends the leg at its top weld, by our estimate. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "0.2"
+ "version": "0.2",
+ "needs": [
+  "one person",
+  "full honey frames"
+ ],
+ "gives": [
+  "frames brought to the extractor"
+ ],
+ "build": {
+  "cost": {
+   "amount": 55,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the narrow version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Servante-a-cadres-apicole"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Servante-a-cadres-apicole"
+  },
+  "size": {
+   "length": 0.61,
+   "width": 0.49,
+   "height": 0.84,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 5,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Servante-a-cadres-apicole"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 4.5, 8.5, 11 and 12 mm bits",
+   "Welder",
+   "Angle grinder with a flap disc",
+   "Clamps, square, tape measure, two 13 mm spanners, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "6 × A Side tube: square tube 20 x 2, S235, 490 mm",
+   "10 × B Rail or bar: square tube 20 x 2, S235, 480 mm",
+   "8 × C Leg: square tube 20 x 2, S235, 340 mm",
+   "4 × D Castor tab: square tube 20 x 2, S235, 60 mm",
+   "4 × E Foot: angle bar 20 x 20 x 2, S235, 406 mm",
+   "8 × F Peg: round bar 10 mm, 50 mm",
+   "4 × R Swivel castor: 125 mm wheel, plate holes 80 x 60 mm, two with a brake",
+   "16 × V, N Bolt and lock nut: M8 x 35",
+   "8 × W Washer: 10 mm, 22 mm across",
+   "8 × P Clip pin: 4.5 mm"
+  ]
+ }
 }

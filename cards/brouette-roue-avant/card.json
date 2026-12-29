@@ -9,5 +9,69 @@
  "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue",
  "doubts": "the plan states no load limit; its 10 mm axle may bend if you hit a bump with a heavy load. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "2.2"
+ "version": "2.2",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "moved harvest crates, two at a time"
+ ],
+ "build": {
+  "cost": {
+   "amount": 122,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 800 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue"
+  },
+  "size": {
+   "length": 1.67,
+   "width": 0.63,
+   "height": 0.81,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 16,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-une-roue"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with an 11 mm bit",
+   "Welder",
+   "Angle grinder with a cutting disc and a flap disc",
+   "Vice, hammer, clamps, tape measure, square, spirit level, two spanners, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × B1 Back tube: square tube 25 x 2, S235, 565 mm",
+   "2 × B2 Inner tube: square tube 25 x 2, S235, 775 mm",
+   "2 × B3 Side tube: square tube 25 x 2, S235, 925 mm",
+   "2 × B4 Leg: square tube 25 x 2, S235, 185 mm",
+   "12 × B5 Brace: flat 40 x 3, S235, 100 mm, both ends at 45°",
+   "2 × B6 Foot: flat 40 x 3, S235, 23 mm",
+   "2 × B7 Wheel arm: square tube 25 x 2, S235, 213 mm",
+   "2 × B8 Axle plate: flat 40 x 5, S235, 70 mm",
+   "2 × B9 Cross tube: square tube 25 x 2, S235, 615 mm",
+   "3 × B10 Upright: square tube 25 x 2, S235, 600 mm",
+   "2 × B12 Handle post: square tube 25 x 2, S235, 478 mm",
+   "2 × B13 Handle: round tube 30 x 2, S235, 273 mm",
+   "2 × B14 Rail, optional: round bar 10, 911 mm, one end bent down 83 mm",
+   "1 × C1 Axle: smooth bar 10, ends threaded M10, 170 mm",
+   "2 × C2 Spacer: round tube 16 x 2.8, 20 mm, or what your hub needs",
+   "1 × C3 Wheel: 370 mm, hub 100 mm wide"
+  ]
+ }
 }

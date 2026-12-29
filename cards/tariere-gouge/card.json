@@ -9,5 +9,49 @@
  "source": "https://www.latelierpaysan.org/Tariere-Gouge",
  "doubts": "turned hard in dry ground, its open tube would probably twist. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.1"
+ "version": "1.1",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "a core of soil to look at"
+ ],
+ "build": {
+  "hours": {
+   "amount": 14,
+   "estimate": true,
+   "note": "2 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Tariere-Gouge"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Tariere-Gouge"
+  },
+  "size": {
+   "length": 0.32,
+   "width": 0.03,
+   "height": 0.8,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 3,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Tariere-Gouge"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a thin disc and a flap disc",
+   "Round file and flat file",
+   "Heavy vice, clamps, tape measure, square, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × A1 Gouge: round tube 30 x 3, 785 mm",
+   "1 × A2 Handle: round tube 30 x 3, 300 mm",
+   "1 × A3 Foot bar: round tube 30 x 3, 165 mm"
+  ]
+ }
 }

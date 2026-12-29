@@ -9,5 +9,117 @@
  "source": "https://www.latelierpaysan.org/Porte-outil_sandwich",
  "doubts": "a trial plan: no stop at level, nothing holds the raised bar if a hose bursts, and we estimate only 35 kg for the soil tool, not the page's 150. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "0.2"
+ "version": "0.2",
+ "needs": [
+  "a tractor with a three-point hitch",
+  "hydraulic power",
+  "soil tools"
+ ],
+ "gives": [
+  "worked soil close beside the trees"
+ ],
+ "build": {
+  "cost": {
+   "amount": 2012,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 35,
+   "estimate": true,
+   "note": "5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Porte-outil_sandwich"
+  },
+  "skill": {
+   "level": "hard",
+   "note": "Difficulty 3.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Porte-outil_sandwich"
+  },
+  "size": {
+   "length": 3.49,
+   "width": 1.19,
+   "height": 1.21,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 600,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Porte-outil_sandwich"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw",
+   "Pillar drill with bits up to 26 mm, and a 40 mm hole cutter",
+   "M8 tap and a 6.8 mm bit",
+   "Angle grinder with its guard",
+   "Laser cutting service for the plates",
+   "Welder for 8 to 15 mm steel, and somebody who is trained for it",
+   "Strong clamps, a big square and a 3 m straight edge",
+   "Hoist or crane arm for 200 kg",
+   "Four strong trestles",
+   "A tractor-side triangle, as the jig",
+   "Grease gun",
+   "Welding helmet, gloves, face shield, ear protection, boots with steel toes",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 square tube 100 × 100 × 8 mm, 6 m. Two of 1200 mm, two of 860, one of 800, one of 500. First try that an 80 mm tube slides through: a weld seam inside can stop it.",
+   "S235 square tube 80 × 80 × 6 mm, 6 m. Two of 2160 mm, two of 520, one of 500.",
+   "S235 flat bar 60 × 15 mm, 6 m, first bar. Two of 1270 mm, four of 650, four of 180.",
+   "S235 flat bar 60 × 15 mm, 5 m, second bar. Two of 782 mm, two of 270, two of 190, two of 186, two of 143, two of 100, two of 80, two of 63.",
+   "UPN 80 × 45 channel, S235, 3 m. Four of 740 mm from tip to tip, both ends at 33 degrees.",
+   "S235 angle bar 60 × 60 × 6 mm, 1 m. One of 900 mm.",
+   "S235 channel 60 × 30 × 6 mm, 0.75 m. Three of 220 mm.",
+   "S235 round tube 57 × 8 mm, 0.75 m. Three of 220 mm. The hole must let a 40 mm bar turn.",
+   "Drawn round bar 40 mm, S355, 0.75 m. One of 710 mm.",
+   "Drawn round bar 25 mm, S355, 1 m. Four of 140 mm, one of 200.",
+   "S235 square tube 60 × 60 × 5 mm, 0.35 m. One of 300 mm.",
+   "S235 square tube 45 × 45 × 4 mm, 0.65 m. One of 600 mm.",
+   "2 × S235 flat bar 50 × 20 mm, 70 mm long",
+   "1 × S355 flat bar 50 × 30 mm, 90 mm long",
+   "6 × Small corner, 30 × 30 × 15 mm, cut from the rest of the 60 × 15 flat bar",
+   "2 × S235 flat bar 30 × 5 mm, 60 mm long",
+   "2 × The same flat bar, 30 mm long (ours)",
+   "2 × S235 flat bar 60 × 10 mm, 150 mm long",
+   "1 × Drawn round bar 16 mm, 321 mm long",
+   "1 × Drawn round bar 12 mm, 120 mm long",
+   "2 × Round tube 40 × 7 mm, 15 mm long (ours)",
+   "2 × Flange D10, laser-cut, 10 mm",
+   "1 × Web D9, laser-cut, 10 mm",
+   "6 × Side plate D7, laser-cut, 10 mm, 120 × 118 mm",
+   "2 × Inner plate of the triangle, 8 mm. Better buy it from L'Atelier Paysan: the tractor's latch locks in its window",
+   "2 × Double-acting hydraulic cylinder, 600 mm stroke, 800 mm from pin to pin when closed: the body",
+   "2 × The rod of the same cylinder",
+   "4 × Clip pin 10 mm",
+   "3 × Grease nipple M8",
+   "1 × Steel depth wheel 310 mm, 100 wide, hub 52 mm inside",
+   "2 × Ball bearing 6205-2RS",
+   "1 × Washer 24, to weld",
+   "1 × Washer 16, to weld",
+   "1 × Split pin 5 × 30",
+   "1 × R-shaped spring clip 4 mm",
+   "1 × Hex bolt M14 × 30",
+   "1 × Nut M14 without zinc, to weld",
+   "4 × Hydraulic hoses for the tractor's pressure, with quick couplings, cut and pressed by a hydraulics shop",
+   "1 × Double load-holding valve (double pilot-operated check valve), screwed straight onto both ports of the fold cylinder (ours)",
+   "2 × Hydraulic tap (ball valve) for the tractor's pressure, one in each hose of the fold cylinder (ours)",
+   "2 × Steel block, 84 mm thick, 30 mm high and 60 mm wide, to weld: stops for the bar just below level (ours)",
+   "1 × Stop collar for the rod of the fold cylinder, made to measure by the hydraulics shop (ours)",
+   "1 × Metal plate with the load limit, and two M16 bolts of class 8.8 with lock nuts (ours)",
+   "1 × Pressure limiting valve, for both cylinders (ours)",
+   "1 × Transport chain 8 mm with two shackles, 1.5 m (ours)",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

@@ -9,5 +9,58 @@
  "source": "https://www.latelierpaysan.org/Equipements-d-atelier",
  "doubts": "it tips over easily, so it needs a sandbag on each foot, and the thin rings on the lower bar bend under a foot. The sizes of the bought frame are our guess from photos. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a certified welding curtain"
+ ],
+ "gives": [
+  "shade from the welding arc for others"
+ ],
+ "build": {
+  "size": {
+   "length": 2.41,
+   "width": 0.46,
+   "height": 2.04,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw that cuts at 45 and 60 degrees",
+   "Pillar drill with 3.2, 6.5 and 9 mm bits",
+   "Angle grinder with a flap disc",
+   "Vice and clamps",
+   "Square, protractor and tape measure",
+   "Blind rivet pliers",
+   "Two 13 mm spanners",
+   "Your own welding mask, eye and ear protection",
+   "Gloves for welding and carrying. Never while sawing or drilling: the machine drags them in",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 square tube 30 × 30 × 2 mm, 2 m. Four of 250, six of 100 and two rings of 30 (plan: 10). We advise 30, ours, not drawn: the slice of 10 is weak. Black steel, without zinc. Saw the rings first, while the tube is long enough to hold.",
+   "S235 flat bar 30 × 3 mm, 1 m. Eight of 65 mm.",
+   "S235 square tube 25 × 25 × 2 mm, 0.3 m. Two of 80 mm.",
+   "S235 round tube 20 × 2 mm, 0.5 m. Two of 150 mm. The spigot must slide into the 25 tube and into the uprights: try it in the shop.",
+   "2 × Upright of the bought frame: galvanised round tube 25 × 2 mm, 1900 mm",
+   "1 × Top bar of the bought frame: the same tube, 2200 mm",
+   "1 × Bottom bar of the bought frame: the same tube, 2200 mm",
+   "1 × Red welding curtain marked EN ISO 25980, 2000 × 1800 mm, with a wide hem at top and bottom",
+   "2 × Hexagon bolt M8 × 50",
+   "2 × Lock nut M8",
+   "8 × Blind rivet 3 × 8, steel",
+   "2 × Tube linch pin 6 × 42 with a bow",
+   "4 × Rubber cap or thick tape for the toe of a leg, ours, not drawn",
+   "2 × Elastic cord with a hook, about 30 cm. The photo shows one on a foot, the plan does not list it",
+   "2 × Saddle bag with 10 kg of dry sand, of cloth that does not burn easily",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

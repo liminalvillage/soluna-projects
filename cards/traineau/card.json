@@ -9,5 +9,81 @@
  "source": "https://www.latelierpaysan.org/Traineau-Traction-Animale",
  "doubts": "our own limit is 150 kg, tied down, and nobody rides on it. Keep off ice and steep ground. Nobody has built it from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.1"
+ "version": "1.1",
+ "needs": [
+  "a horse in harness",
+  "a driver"
+ ],
+ "gives": [
+  "moved crates, posts or firewood"
+ ],
+ "build": {
+  "cost": {
+   "amount": 98,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: without the floor boards",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 24.5,
+   "estimate": true,
+   "note": "3.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Traineau-Traction-Animale"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Traineau-Traction-Animale"
+  },
+  "size": {
+   "length": 1.8,
+   "width": 0.98,
+   "height": 0.79,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 100,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Traineau-Traction-Animale"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Tube roller or tube bender for 40 mm tube, radius about 19 cm",
+   "Pillar drill with an 8 mm bit",
+   "Heavy vice and a big hammer",
+   "Strong clamps and a big square",
+   "Four rounded plastic plugs for square tube 30 × 30 × 2 mm, for the tops of the stakes",
+   "Swingletree, two chains, a quick release that opens under load, and shackles, each rated for 500 kg or more",
+   "Four lashing straps",
+   "Eye and ear protection, for grinding and sawing",
+   "60 coach bolts M8 × 50 with washers and lock nuts, for the floor",
+   "13 mm spanner",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "2 × S235 round tube 40 × 2 mm, 2 m",
+   "2 × S235 flat bar 30 × 3 mm, 1844 mm",
+   "2 × S235 angle 40 × 40 × 4 mm, 1680 mm",
+   "S235 angle 30 × 30 × 3 mm, 6 m. Six of 892 mm. What is left makes one brace of 375 mm.",
+   "2 × S235 angle 30 × 30 × 3 mm, 375 mm: one from the rest of the 6 m, one more to buy",
+   "S235 flat bar 30 × 8 mm, 2.5 m. Sixteen of 150 mm, measured from tip to tip.",
+   "S235 square tube 40 × 40 × 4 mm, 0.42 m. Four of 100 mm.",
+   "S235 square tube 30 × 30 × 2 mm, 3.1 m. Four of 750 mm.",
+   "2 × S235 round bar 10 mm, 140 mm",
+   "2 × Screw quick link 8 mm that opens over a 10 mm bar, with its working load stamped on it, 500 kg or more",
+   "4 × Plastic cap that fits your runner tube",
+   "5 × Spruce plank 170 × 27 mm, 1600 mm",
+   "Welding rods or wire for mild steel",
+   "Zinc-free metal primer and paint"
+  ]
+ }
 }

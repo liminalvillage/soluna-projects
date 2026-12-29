@@ -9,5 +9,76 @@
  "source": "https://www.latelierpaysan.org/Presse-a-Typha",
  "doubts": "a prototype that still has to be tested: the lever is weak, and without floor anchors we estimate that it tips. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "2.2"
+ "version": "2.2",
+ "needs": [
+  "two people",
+  "chopped reed",
+  "clay"
+ ],
+ "gives": [
+  "light blocks for walls"
+ ],
+ "build": {
+  "size": {
+   "length": 3.65,
+   "width": 1.84,
+   "height": 2.25,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with bits of 4.5, 13, 15, 16, 16.5, 17 and 18 mm",
+   "Metal band saw that also cuts at 45 and 30 degrees",
+   "Angle grinder with its guard",
+   "Hammer drill with a 12 mm bit for concrete, as the anchors ask",
+   "Torque wrench",
+   "Level, and thin steel to put under the feet",
+   "Strips of steel 1 mm thick, as spacers while you weld",
+   "Spanners of 18, 21 and 24 mm",
+   "Dust mask FFP2, gloves, face shield, ear protection, boots with steel toes",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 square tube 35 × 35 × 4 mm, 6 m. Four of 1700 mm, four of 1000, four of 750, two of 778, two of 640, one of 600, two of 500, two of 420 with slanted ends, four of 277, two of 250, four of 215, one of 160 and four of 100. A bar of 6 m weighs 22 kg: carry it with two people.",
+   "S235 square tube 45 × 45 × 4 mm, 6 m. Three of 1400 mm, one of 650, one of 640, one of 400, one of 300, one of 200, two of 100 and one of 30. First try in the shop that a 35 mm tube slides into this one. A weld seam inside can stop it.",
+   "S235 square tube 50 × 50 × 2 mm, 1 m. One of 250 mm. The 45 mm tube must slide in it with little play.",
+   "S235 angle bar 35 × 35 × 4 mm, 6 m. Two of 920 mm, two of 850, two of 848, six of 640, eight of 630, one of 570, ten of 430, one of 424, two of 295, two of 195, four of 60 and two of 40. The 295 and 195 mm ones get 45 degree ends.",
+   "S235 flat bar 40 × 10 mm, 4 m. Two of 650 mm, one of 596, two of 450 and two of 400. The two of 400 mm carry the whole pull of the lever. Choose steel without marks for them.",
+   "S235 flat bar 25 × 4 mm, 4.5 m. Two of 596 mm and seven of 388.",
+   "Drawn round steel bar 16 mm, 0.5 m. One of 100 mm and one of 75.",
+   "1 × S235 steel sheet 5 mm, cut to 1350 × 500 mm by the shop",
+   "1 × The same sheet 1350 × 500 × 5 mm, for the lower table",
+   "1 × S235 steel sheet 5 mm, 970 × 500 mm",
+   "2 × Side plate, cut by laser from 5 mm steel",
+   "1 × Tie plate 150 × 120 × 5 mm",
+   "1 × S235 steel sheet 3 mm, 596 × 396 mm, for the pressing plate",
+   "1 × Mould, cut by laser from 3 mm steel and bent, flat size about 2006 × 206 mm",
+   "1 × Hex bolt M16 × 180, class 8.8, for the pivot (the plan says 160: too short)",
+   "2 × Hex bolt M16 × 160, class 8.8",
+   "3 × Nut M16 (one of them self-locking, for the pivot)",
+   "6 × Washer 17 / 40 × 3",
+   "4 × Hex bolt M14 × 100, class 8.8",
+   "4 × Nut M14",
+   "5 × Hex bolt M12 × 80, class 8.8 (one is the lock pin)",
+   "5 × Hex bolt M12 × 60, class 8.8",
+   "2 × Hex bolt M12 × 30, class 8.8",
+   "11 × Nut M12 (one of them self-locking, for the plate)",
+   "20 × Washer 14 / 30 × 2, or 13 / 24",
+   "2 × Hairpin clip 4 mm, for a 16 mm bar",
+   "4 × Expansion anchor M12 × 100 for concrete, with nut and washer (ours)",
+   "1 × Wooden prop, about 1.9 m, to hold the lever up while you build (ours)",
+   "1 × Strong cord, 1 m, to tie the lock pin to the post (ours)",
+   "12 × Plastic caps for 35 and 45 mm square tube, for all open ends",
+   "1 × Luggage scale to 50 kg, to try the pull",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

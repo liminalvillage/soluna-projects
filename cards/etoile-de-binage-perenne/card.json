@@ -9,5 +9,69 @@
  "source": "https://www.latelierpaysan.org/Etoiles-de-binage-pour-culture-perenne-gros-diametre",
  "doubts": "the plan shows no arm, so you must make or buy one that gives way in time. The welds, the rubber and hard knocks were not tested. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.1"
+ "version": "1.1",
+ "needs": [
+  "a tractor with a tool frame"
+ ],
+ "gives": [
+  "weeded ground between vine stems"
+ ],
+ "build": {
+  "size": {
+   "length": 0.75,
+   "width": 0.75,
+   "height": 0.25,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 24,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Laser or plasma cutter, or a workshop that has one",
+   "Metal lathe, or have the shaft and the hub turned",
+   "Band saw, or a jigsaw with a coarse blade, for the belt",
+   "Pillar drill with a 12.5 mm bit",
+   "Angle grinder",
+   "Six or more clamps, and two flat boards",
+   "Bearing press, or a tube and a hammer",
+   "Circlip pliers",
+   "Two spanners 18 or 19 mm",
+   "Square and scriber",
+   "Luggage scale, 50 kg or more",
+   "Gloves against cuts, but never at the drill or the lathe",
+   "Eye and ear protection, a dust mask of class FFP2 or FFP3",
+   "Mask against solvent fumes, for the glue",
+   "Fire extinguisher. No welding near the rubber or the glue",
+   "A strong strap, to pull on the hub when you test the arm"
+  ],
+  "parts": [
+   "1 × Laser-cut plate K1, S235 steel 6 mm, 350 mm across",
+   "1 × Laser-cut plate V1, S235 steel 6 mm, 310 mm across",
+   "S235 flat bar 30 × 10 mm, 2 m. Twelve of 150 mm on the long side. One end is cut at 70 degrees, the other square.",
+   "24 × Old conveyor belt, 17 mm thick, about 1 m². With a textile core, never with steel cords. 24 pieces of 265 × 110 mm",
+   "1 × Round steel, 45 mm, 120 mm long, for the shaft. S235 or S355 only, never C45 or free-cutting steel, which can crack when welded. The plan names no steel",
+   "1 × Thick steel tube S470M, about 82 mm outside and 50 inside, 110 mm long, for the hub",
+   "1 × Ball bearing 6206-2RS1, 30 × 62 × 16 mm",
+   "1 × Ball bearing 6305-2RS1, 25 × 62 × 17 mm",
+   "2 × Shim ring 25 × 35 × 1 mm. Ours, not in the plan",
+   "1 × Circlip for a shaft of 25 mm",
+   "1 × Push-in cap for a bore of 62 mm. Ours, the plan gives no size",
+   "12 × Hex bolt M12 × 70, class 8.8, zinc-plated",
+   "12 × Self-locking nut M12",
+   "Contact glue for rubber on rubber, with its cleaner",
+   "1 × An arm that gives way, and a clamp for your tool bar: make or buy, not in the plan",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

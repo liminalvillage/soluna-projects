@@ -1,0 +1,19 @@
+name: List the cards
+on:
+  push:
+    branches: [main]
+    paths: ["cards/**"]
+permissions:
+  contents: write
+concurrency: index
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/index.py
+      - run: |
+          git add cards/index.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update the list of cards"
+          git push

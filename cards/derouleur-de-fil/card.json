@@ -9,5 +9,81 @@
  "source": "https://www.latelierpaysan.org/Derouleur-de-fil",
  "doubts": "it has no brake, and fence wire whips when you cut a tie. The arms are not steps. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "0"
+ "version": "0",
+ "needs": [
+  "one person",
+  "a coil of fence wire, up to 50 kg"
+ ],
+ "gives": [
+  "laid-out fence wire"
+ ],
+ "build": {
+  "cost": {
+   "amount": 27,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 14,
+   "estimate": true,
+   "note": "2 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Derouleur-de-fil"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Derouleur-de-fil"
+  },
+  "size": {
+   "length": 1.0,
+   "width": 0.95,
+   "height": 0.2,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 9,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Derouleur-de-fil"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw",
+   "Pillar drill with a 13 mm bit",
+   "Angle grinder",
+   "Vice and clamps",
+   "Hammer",
+   "Protractor, or the drawing of a five-armed star",
+   "Grease",
+   "Mushroom safety cap for a 16 mm bar, and five end caps for 30 mm square tube: both are ours, and you need them",
+   "Five steel shims of 5 mm",
+   "A plain M12 bolt without coating, for welding the nuts",
+   "Gloves, eye and ear protection",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "Drawn round steel bar 16 mm, 0.8 m. One of 800 mm. Ask for drawn bar, S235JRC+C: it is stiffer against bending than rolled bar.",
+   "S235 round tube 30 × 2 mm, 0.4 m. One of 400 mm.",
+   "S235 round tube 35 × 2 mm, 0.2 m. One of 200 mm. It must turn freely on the axle tube: try it in the shop. File the weld seam inside if it catches.",
+   "S235 square tube 30 × 30 × 2 mm, 2.6 m. Five of 500 mm.",
+   "S235 square tube 35 × 35 × 2 mm, 0.6 m. Five of 100 mm. They must slide on the arms: try it in the shop.",
+   "S235 round bar 8 mm, 1.6 m. Five of 300 mm.",
+   "2 × Steel ring 16 mm inside, 26 mm outside, 3 mm thick, without zinc",
+   "1 × Plain washer for M30, without zinc",
+   "2 × Plain washer for M36, without zinc",
+   "5 × M12 nut without coating, to weld",
+   "5 × Wing screw M12 × 25",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

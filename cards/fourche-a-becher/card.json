@@ -9,5 +9,59 @@
  "source": "https://www.latelierpaysan.org/Fourche-a-becher",
  "doubts": "levering with a single tine would probably bend it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "5.0"
+ "version": "5.0",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "loosened soil, not turned over"
+ ],
+ "build": {
+  "cost": {
+   "amount": 77,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 500 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 14,
+   "estimate": true,
+   "note": "2 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Fourche-a-becher"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Fourche-a-becher"
+  },
+  "size": {
+   "length": 0.64,
+   "width": 0.38,
+   "height": 1.43,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 6,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Fourche-a-becher"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 14.5 mm and 4 mm bits",
+   "Welder",
+   "Angle grinder with a thin disc and a flap disc, and a round file",
+   "Heavy vice, hammer, clamps, tape measure, square, screwdriver, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × A1 Crossbar: square tube 35 x 2, S235, 560 mm",
+   "2 × A2 Socket: round tube 50 x 2, S235, 95 mm",
+   "5 × A3 Tine: drawn round bar 14, E355, 300 mm",
+   "1 × A4 Foot rest (optional in the plan): flat 35 x 5, S235, 532 mm",
+   "2 × A5 Handle: beech, 40 mm round, about 1210 mm, worked out from the total height",
+   "2 × Screw: wood screw 3 x 25"
+  ]
+ }
 }

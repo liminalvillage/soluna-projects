@@ -9,5 +9,65 @@
  "source": "https://www.latelierpaysan.org/Landau_de_recolte",
  "doubts": "only a screw holds each handle at its height, and there is no brake. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "0.1"
+ "version": "0.1",
+ "needs": [
+  "one person",
+  "harvest crates"
+ ],
+ "gives": [
+  "picked crops"
+ ],
+ "build": {
+  "cost": {
+   "amount": 160,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Landau_de_recolte"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Landau_de_recolte"
+  },
+  "size": {
+   "length": 1.6,
+   "width": 0.46,
+   "height": 0.93,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 17,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Landau_de_recolte"
+  },
+  "tools": [
+   "Metal band saw or chop saw that cuts at an angle",
+   "Pillar drill with 5 and 10 mm bits",
+   "Welder, angle grinder, long clamps, a flat table of 1.3 m, square, tape, files",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 each × A1 Long side, A2 end: angle 25 x 25 x 3, mitred, 1230, 420 mm outside",
+   "2 × A3 Rail: square tube 25 x 2, 1230 mm",
+   "4 × A4 Post: same, 385 mm",
+   "2 each × B2 Handle tube, B1 push bar: square tube 30 x 2, 685, 400 mm",
+   "2 × A5 Axle: drawn round bar 20 mm, 460 mm",
+   "2 × A20 Handle sleeve: square tube 35 x 2, 60 mm",
+   "4 × A23 Side plate: flat bar 30 x 5, cut at 20 degrees, 60 mm",
+   "2 × C2 Screw bar: round bar 8 mm, 60 mm",
+   "four pneumatic wheels 260 x 85 with a 20 mm bore",
+   "four black 20 mm washers",
+   "four split pins 5 x 30",
+   "two black M8 nuts",
+   "two black M8 x 20 bolts"
+  ]
+ }
 }

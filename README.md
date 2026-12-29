@@ -8,11 +8,13 @@ The repository holds the cards only, not the code of the game.
 
 ## What is here
 
-65 farm tools and workshop aids, rebuilt in 3D with building steps and a booklet from the plans of [L'Atelier Paysan](https://www.latelierpaysan.org/) and the groups named on each card.
+69 farm tools and workshop aids, rebuilt in 3D with building steps and a booklet from the plans of [L'Atelier Paysan](https://www.latelierpaysan.org/) and the groups named on each card.
 
 - These are **adaptations**. The original makers have not made, checked or approved them. Each card links the original plan; if the two differ, follow the original.
 - **Nobody has built any of them from these models yet.** They were tested only on a computer. Read the `doubts` on each card, and have someone qualified check a design and its welds before use.
-- Their licence is [CC BY-NC-SA 3.0 FR](https://creativecommons.org/licenses/by-nc-sa/3.0/fr/): name the makers, no commercial use, and share changes under the same licence.
+- The licence of these 69 is [CC BY-NC-SA 3.0 FR](https://creativecommons.org/licenses/by-nc-sa/3.0/fr/): name the makers, no commercial use, and share changes under the same licence.
+
+And [FarmBot Genesis v1.8](cards/farmbot/), a machine that sows, waters and weeds a raised bed, with 48 building steps made from FarmBot's own open CAD files (CC0). It is an independent adaptation too: FarmBot has not made, checked or approved it, and nobody has built one from this guide yet.
 
 ## A card
 
@@ -20,12 +22,12 @@ A card is a folder `cards/<id>/`. The id uses only small letters, digits and `-`
 
 | File | What it is |
 |---|---|
-| `card.json` | The facts: name, maker, licence, links. Always needed. |
+| `card.json` | The facts: name, maker, licence, links, what it takes to build. Always needed. |
 | `scene.json` | The 3D model with animated build steps, or |
-| `model.glb` | a plain 3D model: glTF binary, in metres, uncompressed, with its textures inside |
+| `model.glb` | a plain 3D model: glTF binary, in metres, uncompressed, with its textures inside. One of the two is needed. |
 | `booklet.pdf` | The building instructions |
 | `posters.png` | The booklet's first and last page side by side, each filling one half of a square picture |
-| `guide.md` | The instructions in words |
+| `guide.md` | The instructions in words. Always needed. |
 
 Other files are ignored. A file can be up to 100 MB, a model up to 2 million triangles; well under 200,000 is better.
 
@@ -40,15 +42,51 @@ Other files are ignored. A file can be up to 100 MB, a model up to 2 million tri
 | `licence` | The licence of the design, for example `CC BY-SA 4.0` |
 | `source` | The https address of the original |
 | `stage` | `proven`, `trial` or `idea` |
+| `category` | Its sector: one of the twelve below |
 | `plan`, `model`, `shop` | Optional https links to the plans, a 3D page and a place that sells it |
-| `category` | Optional, but needed to show up in its sector: one of the twelve below |
+| `cad` | Optional https link to the original CAD files, for whoever wants to change the design |
+| `build` | What it takes to build, see below |
+| `needs`, `gives` | What it takes in and what it puts out: two lists of short texts, such as `"electricity"` and `"clean grain for the mill"` |
+| `locations` | Optional, places where one stands, see below |
 | `installations` | Optional, how many are known to be installed, a whole number. Leave it out when nobody has counted. |
 | `installations_source` | The https page the number comes from, needed with `installations` |
+| `orders`, `orders_source` | Optional, how many were ordered, and the https page that says so. An order is not an installation: the game ranks by it when there is no `installations`, and says "ordered". |
 | `version` | Optional, the version of the original plan |
 | `doubts` | Optional, what is not known or not tested |
-| `place` | Optional, for something that stands in the open: `r` metres from the centre of the city, `bearing` and `turn` in degrees. Without it, the project gets a free place in the toolshed. |
+| `place` | Optional, for something that stands in the open: `r` metres from the centre of the city, `bearing` and `turn` in degrees. Without it, the project stands in the spiral of its sector, outside the city. |
 
-The first seven are required.
+The first eight are required.
+
+### `build`
+
+Leave out what you do not know. A number that nobody measured is an estimate: say so.
+
+| Field | |
+|---|---|
+| `cost` | What the parts cost: `amount`, `currency` (`EUR`), `estimate` (`true` or `false`), `note` |
+| `hours` | Hours of work for one person: `amount`, `estimate`, `note` |
+| `skill` | `level`: `easy`, `medium` or `hard` |
+| `size` | `length`, `width` and `height` of the finished thing, in metres |
+| `weight` | `amount` in kg, `estimate`, `note` |
+| `tools` | A list of the tools and machines, one text each |
+| `parts` | A list of the parts and materials, one text each |
+
+`note` says where the number is from, and `source` can hold an https link to that place.
+
+```json
+"build": {
+ "cost": {"amount": 34, "currency": "EUR", "estimate": true, "note": "Raw material kit before VAT, from the maker's price list"},
+ "hours": {"amount": 3.5, "estimate": true, "note": "Half a day, as the makers' page says"},
+ "skill": {"level": "easy"},
+ "size": {"length": 0.62, "width": 0.52, "height": 0.98},
+ "tools": ["Metal saw", "Welder", "Drill press with 5 and 10 mm bits"],
+ "parts": ["2 × Long leg: square tube 25 x 2, 988 mm", "2 M10 x 70 bolts"]
+}
+```
+
+### `locations`
+
+Only places that agreed to be shown here. Each has a `name`, `lat`, `lng` and `"agreed": true`, and may have a `link`. Do not add someone's home or farm without asking them. A place that changes its mind is taken out.
 
 The categories are the [twelve sectors of THEOS](https://www.theos.io/sectors/): `community-and-resilience`, `governance-and-institutions`, `economy-and-wealth`, `habitat-and-infrastructure`, `water-availability`, `ecosystem-services`, `climate-change-intensity`, `energy-and-earth-resources`, `business-and-trade`, `food-and-agriculture`, `cultural-values-and-worldviews`, `health-and-wellbeing`.
 

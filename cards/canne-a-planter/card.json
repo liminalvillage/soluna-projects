@@ -9,5 +9,64 @@
  "source": "https://www.latelierpaysan.org/Canne_a_planter",
  "doubts": "its makers were still improving it, and the plan gives no sizes for some plates, so ours are measured off its drawing. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.4"
+ "version": "1.4",
+ "needs": [
+  "one person",
+  "seeds or seedling plugs",
+  "fertiliser"
+ ],
+ "gives": [
+  "planted rows through mulch"
+ ],
+ "build": {
+  "size": {
+   "length": 0.61,
+   "width": 0.22,
+   "height": 0.9,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 6,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Canne_a_planter"
+  },
+  "tools": [
+   "Metal band saw or chop saw, hacksaw, jigsaw for the wooden cam",
+   "Pillar drill with 3.5, 4, 5.5, 6, 8, 9 and 10.2 mm bits",
+   "Sheet bender, or a vice and two angle bars",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "A laser cutter for the four steel plates, or a shop that has one",
+   "Clamps, square, tape measure, file, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × A1, B1 Handle tube: round tube 25 x 2, S235, 471 mm, one end at 3°",
+   "2 × A2, B2 Lower tube: round tube 25 x 2, S235, 161 mm, one end at 3°",
+   "2 × C Grip stem: round tube 20 x 2, S235, 170 mm, one end at 45°",
+   "2 × C Grip: round tube 20 x 2, S235, 140 mm, one end at 45°",
+   "1 × D1 Footrest stem: round tube 20 x 2, S235, 234 mm, one end at 53.5°",
+   "1 × D2 Footrest: round tube 20 x 2, S235, 144 mm, one end at 53.5°",
+   "2 × A7, B6 Beak: sheet 1.4 mm, pattern on page 9 of the plan, about 350 x 300 mm",
+   "2 × A6, B5 Cam seat: sheet 2 mm, laser cut",
+   "2 × A3, B3 Chute: round tube 42 x 3, S235, 42 mm, one end at 30°",
+   "2 × A4, B4 Bearing: thick tube 20 across, bored to 10.2, 25 mm",
+   "2 × E1 Spindle: drawn round bar 10, 83 mm",
+   "2 × E2 Crank: flat 16 x 4, S235, 70 mm",
+   "2 × E3 Hole bar: flat 16 x 4, S235, 50 mm",
+   "2 × F1 Fertiliser plate: sheet 2 mm, laser cut",
+   "1 × F2 Dose tube: round tube 42 x 3, S235, 38 mm",
+   "2 × F3, F4 Spacer: flat 16 x 4, S235, 38 mm",
+   "1 for each kind of seed × G Seed cam: hard wood or plastic 10 mm, full-size drawing on page 14",
+   "2 × L Hinge lug: flat 20 x 3, S235, 35 mm",
+   "2 × H Push rod: round bar 5, about 320 mm",
+   "2 × V Hinge bolt: M8 x 25 with lock nut and two washers",
+   "2 × T1, T2 Tanks: PVC pipe 100 mm, 235 and 120 mm, with caps and 100 to 40 reducers",
+   "4 × K Pipe clip: 100 mm, open, with M6 x 50 stud and nut",
+   "2 × S Drop tube: tube 50 mm with hose clamp, about 200 mm",
+   "3 × P Clip pin: 3 x 70 mm",
+   "1 of each × Q Spring pin: 4 x 20 and 4 x 30 mm"
+  ]
+ }
 }

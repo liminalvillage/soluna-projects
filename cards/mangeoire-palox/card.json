@@ -9,5 +9,78 @@
  "source": "https://www.latelierpaysan.org/Mangeoire-Palox-PDG",
  "doubts": "take only a tank that held food, and put a lid on against rain. The steps are for hens, not for people. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1"
+ "version": "1",
+ "needs": [
+  "a used water tank",
+  "about 600 kg of feed a filling"
+ ],
+ "gives": [
+  "feed for 150 hens for about a month"
+ ],
+ "build": {
+  "cost": {
+   "amount": 129,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the used water tank comes on top",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "skill": {
+   "level": "hard",
+   "note": "Difficulty 3 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Mangeoire-Palox-PDG"
+  },
+  "size": {
+   "length": 1.4,
+   "width": 1.2,
+   "height": 1.27,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 16,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Mangeoire-Palox-PDG"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Jigsaw with a fine blade",
+   "Metal band saw or hacksaw",
+   "Tin snips, or have the sheets cut and bent in a workshop",
+   "Bending brake, or two angle irons, clamps and a mallet",
+   "Pillar drill or hand drill with 3 and 5 mm bits",
+   "Half-round file, or a grinder with a narrow disc",
+   "Cordless screwdriver",
+   "Tape measure and felt pen",
+   "A lid or a sheet against rain, with a strap: the plan has none",
+   "Gloves against cut edges, eye and ear protection, a dust mask",
+   "Fire extinguisher, and nothing that burns nearby. No welding near the plastic"
+  ],
+  "parts": [
+   "1 × Used 1000 litre tank for food, 1200 × 1000 mm, with cage and closed plastic pallet: the cage",
+   "1 × The pallet of the same tank",
+   "1 × The plastic tank itself, sawn in three: the top, 40 mm high",
+   "1 × The middle of the tank, about 850 mm high",
+   "1 × The bottom of the tank, for a round patch",
+   "2 × S235 steel sheet 1.5 mm, without zinc, 1100 × 324 mm",
+   "2 × The same sheet, 900 × 324 mm",
+   "2 × The same sheet, 980 × 70 mm",
+   "2 × The same sheet, 780 × 70 mm. All eight fit on one sheet of 2000 × 1000",
+   "S235 square tube 20 × 20 × 2 mm, 6 m. Eight of 490 mm, eight of 80 and sixteen of 25.",
+   "Shuttering board 200 × 27 mm, 3 m. Saw it into two strips of 80 mm. Two of 1400 mm and two of 1000.",
+   "6 × Block of stone or hardwood, 150 × 150 × 150 mm",
+   "16 × Self-drilling screw 4.2 × 25, zinc-plated",
+   "16 × Self-drilling screw 4.2 × 19, zinc-plated",
+   "16 × Wood screw 4.5 × 40, zinc-plated",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

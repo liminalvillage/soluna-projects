@@ -9,5 +9,69 @@
  "source": "https://www.latelierpaysan.org/Bascule",
  "doubts": "our limit is 350 kg, 80 cm behind the hitch. Nobody has built it yet: have the welds checked by someone qualified.",
  "category": "food-and-agriculture",
- "version": "4.1"
+ "version": "4.1",
+ "needs": [
+  "a tractor",
+  "a tool with a hitch triangle"
+ ],
+ "gives": [
+  "a tool that follows the ground"
+ ],
+ "build": {
+  "cost": {
+   "amount": 79,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 3.5,
+   "estimate": true,
+   "note": "0.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Bascule"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Bascule"
+  },
+  "size": {
+   "length": 0.19,
+   "width": 0.13,
+   "height": 0.47,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 7,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Bascule"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with a 26 mm core drill, or an 8 mm and a 26 mm bit",
+   "Two straight 25 mm bars, to line up the holes",
+   "Strong clamps",
+   "Number and letter stamps, or a weld pen",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 steel flat bar 60 × 15 mm, 1 m. Two of 250, two of 120 and two of 100 mm.",
+   "1 × S235 steel flat bar 50 × 20 mm, 60 mm",
+   "1 × Top link pin 25 mm, strength class 8.8 or rated for a hitch, at least 105 mm between head and linch pin",
+   "2 × Hitch pin 25 mm, strength class 8.8 or rated for a hitch, at least 80 mm between head and linch pin",
+   "3 × Linch pin 10 mm with a spring ring",
+   "1 × Your own bought quick-hitch triangle, tractor side, category 2",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

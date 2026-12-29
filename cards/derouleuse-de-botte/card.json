@@ -9,5 +9,96 @@
  "source": "https://www.latelierpaysan.org/Derouleuse-de-botte",
  "doubts": "our own limit is 200 kg. The three locking pins are our own addition. A rolling bale can kill. Not built yet.",
  "category": "food-and-agriculture",
- "version": "0.1"
+ "version": "0.1",
+ "needs": [
+  "a tractor with a three-point hitch",
+  "round straw bales"
+ ],
+ "gives": [
+  "a layer of straw mulch"
+ ],
+ "build": {
+  "cost": {
+   "amount": 595,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 35,
+   "estimate": true,
+   "note": "5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Derouleuse-de-botte"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Derouleuse-de-botte"
+  },
+  "size": {
+   "length": 2.13,
+   "width": 1.16,
+   "height": 1.04,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 140,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Derouleuse-de-botte"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with bits up to 22 mm",
+   "Hole saw 34 mm",
+   "Cobalt drill bit 10.5 mm and cutting oil, for the hard steel of the axle",
+   "Heavy vice",
+   "Strong clamps and a big square",
+   "A quick-hitch triangle, tractor side, to use as a jig",
+   "Metal lathe, or an angle grinder and patience, for the point of the axle",
+   "Gas torch and a heat crayon for 200 °C",
+   "Hoist or a strong helper: the frame weighs about 130 kg",
+   "Eye and ear protection, for grinding and sawing",
+   "Two spanners 17 mm",
+   "Hemp twine, 100 m",
+   "Two wheel chocks",
+   "A thick rubber cap with a cord, for the point of the axle",
+   "Front weights for your tractor, if it needs them",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 square tube 60 × 60 × 5 mm, two bars of 6 m. Two each of 1600, 938, 925.2, 630 and 350 mm. Cut the long ones first.",
+   "S235 square tube 45 × 45 × 4 mm, 5 m. Two each of 793, 700, 450, 307.9 and 115.7 mm.",
+   "S235 channel UPN 80 × 45 mm, 1.6 m. Two of 742 mm.",
+   "S235 channel UAC 60 × 30 × 6 mm, 1.4 m. Two each of 250, 174.4, 120 and 101.5 mm.",
+   "S235 flat bar 60 × 10 mm, 4.2 m. Lengths as in the parts list. Mark each piece with its name.",
+   "4 × S235 flat bar 40 × 10 mm, 60 mm",
+   "1 × S235 steel plate 8 mm, cut by laser",
+   "2 × S235 square tube 40 × 40 × 4 mm, 70 mm",
+   "1 × Bright round bar 30 mm, 42CrMo4 quenched and tempered, 2120 mm, with a mill certificate",
+   "2 × Round bar 20 mm, 80 mm",
+   "2 × Round bar 10 mm, 50 mm",
+   "6 × Bright round bar 14 mm, 175 mm: four for the props, two to lock the latches (Soluna)",
+   "8 × Plain steel chain 4 × 32 mm, not galvanised: half a link each",
+   "12 × Plain steel chain 4 × 32 mm, not galvanised: one link each",
+   "2 × Plain M16 nut, not galvanised",
+   "2 × Wing screw M16 × 40",
+   "2 × Bolt M10 × 70 with a short thread",
+   "2 × M10 spring washer",
+   "2 × M10 lock nut",
+   "6 × Spring clip 4 mm",
+   "1 × Washer M30, 56 mm across, 4 mm thick (Soluna)",
+   "1 × Linch pin 10 × 45 mm with a snap ring (Soluna)",
+   "Welding rods or wire for mild steel",
+   "Zinc-free metal primer and paint"
+  ]
+ }
 }

@@ -9,5 +9,55 @@
  "source": "https://www.latelierpaysan.org/Planteuse-traine-fesses-v-1-0",
  "doubts": "it carries people behind a tractor and the plan was never tested as drawn, so have it checked by someone qualified before anyone sits on it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a tractor with a three-point hitch",
+  "a driver and two people who plant",
+  "seedlings"
+ ],
+ "gives": [
+  "a marked and planted bed"
+ ],
+ "build": {
+  "size": {
+   "length": 1.93,
+   "width": 1.57,
+   "height": 1.05,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw for tube 80 x 40, UPN 80 channel and flat bar 60 x 15",
+   "Pillar drill with 6, 9, 10, 11, 13, 15 and 22 mm bits",
+   "A plate roller for the rings, or a metalworker who rolls them",
+   "Welder for 15 mm steel, angle grinder, long clamps, a flat floor, square, tape, spanners, a hoist or a second person",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 each × A2, A1 Sides, A4 uprights, A5 hitch bars, A6 rack posts: tube 80 x 40 x 2, 1250, 800, 750, 1040, 260 mm",
+   "2, 1, 2 × A3 Cross tubes, F1 roller axle, G2 seat posts: square tube 40 x 2, 1280, 1100, 400 mm",
+   "6, 2, 2 × A8 Rack bars, A15 rails, A9 braces: square tube 25 x 2, 1170, 1230, 900 mm",
+   "1, 2 × A7 Rack stop, G3 seat hooks: angle 40 x 40 x 4, 1280, 300 mm",
+   "1 each × B1, B2 Hitch legs: UPN 80, ends at 33 degrees, 740 mm",
+   "1, 1, 2 × B3, B4, B5 Hitch plates: flat bar 120 x 10, 80, 315, 80 mm",
+   "2 each × G4 Seat bars, H1 wheel arms, G1 seat ends: flat bar 60 x 15, 900, 350, 250 mm",
+   "2, 1, 1, 4 × E1 Roller arms, I3, I2, I1 foot rest: flat bar 50 x 15, 500, 300, 200, 150 mm",
+   "2, 4, 2 × A11 Hinge plates, A14 guides, stops: same, 100, 80, 45 mm",
+   "4, 16 × C1 Rings, C3 spokes: flat bar 60 x 4, about 1276, 170 mm",
+   "4 × C2 Roller hubs: square tube 45 x 2, 60 mm",
+   "20 × D1 Points: square tube 60 x 3, 100 mm",
+   "40 × D2 Point pins: round bar 10 mm, 70 mm",
+   "2 each × E2 Hinge pins, wheel axles, F3 axle ends: round bar 30, 25, 20 mm, 130, 130, 40 mm",
+   "2 × A12 Hinge tubes: round tube, 38 outside, 100 mm",
+   "2 each × F2, A13, A10 Small plates: flat bar 40 x 5, 40 x 3, 40, 80, 45 mm",
+   "1, 2 × Foot guard, ours: expanded metal 62 x 30, flat bar 30 x 5, 1185 x 380, 380 mm",
+   "two wheels 400 mm with a 25 mm bore",
+   "two washers and split pins for them",
+   "two M14 x 80 bolts and nuts",
+   "two M10 x 80 bolts and lock nuts",
+   "twenty M8 x 25 bolts with wing nuts",
+   "four black M12 nuts with M12 x 30 wing screws",
+   "two clip pins 10 mm",
+   "two seats"
+  ]
+ }
 }

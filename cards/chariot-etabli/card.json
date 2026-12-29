@@ -9,5 +9,69 @@
  "source": "https://www.latelierpaysan.org/Equipements-d-atelier",
  "doubts": "the bench wobbles lengthwise, and the plan does not say how to fix the castors or how much it carries: 70 kg as a cart and 150 kg as a bench are our estimates. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "2.1"
+ "version": "2.1",
+ "needs": [
+  "a workshop floor"
+ ],
+ "gives": [
+  "a cart for materials",
+  "a workbench"
+ ],
+ "build": {
+  "cost": {
+   "amount": 220,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "size": {
+   "length": 1.1,
+   "width": 0.6,
+   "height": 0.92,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 38,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw",
+   "Pillar drill with bits of 9, 11 and 12 mm",
+   "Angle grinder",
+   "File, also a flat one for inside the tube",
+   "Square, tape measure and scriber",
+   "Four clamps and a flat table",
+   "5 mm hex key for the M8 screws, and a 13 mm spanner",
+   "An old blanket and two wooden blocks",
+   "Gloves, but never at the drill",
+   "Eye and ear protection, and work boots",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 square tube 35 × 35 × 2 mm, 6 m. A1: two of 1010 mm. A2: two of 530 mm. B1: four of 470 mm. B2: four of 910 mm. All ends square. Take the sharp edges off, inside too. Same letter, same length: check them side by side.",
+   "S235 square tube 40 × 40 × 2 mm, 0.5 m. Four of 100 mm. Before you buy, try it on the 35 mm tube: it must slide without force. The seam inside may be in the way: file it down.",
+   "S235 flat bar 40 × 5 mm, 0.3 m. Four of 40 mm. Clamp the bar well: such short pieces jump. Round their corners a little: they stick out.",
+   "Drawn round steel 10 mm, 0.4 m. Four of 50 mm. File the ends round.",
+   "1 × S235 steel sheet 3 mm, cut to 1010 × 600 mm by the seller",
+   "2 × Swivel castor, rubber wheel 125 mm, 155 mm high, plate about 105 × 85 mm, for 70 kg or more each. Better with a wheel brake (our advice, not drawn)",
+   "2 × Straight castor of the same kind, that does not swivel",
+   "4 × M10 nut without coating, to weld",
+   "4 × Hex bolt M10 × 30, without coating",
+   "16 × Button head screw M8 × 16, zinc-plated (ours, not in the plan)",
+   "16 × Self-locking nut M8, zinc-plated (ours, not in the plan)",
+   "2 × Wooden wedges for the wheels, if your castors have no brake (ours, not in the plan)",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

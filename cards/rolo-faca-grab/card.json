@@ -9,5 +9,103 @@
  "source": "https://www.latelierpaysan.org/Rolo-FACA-GRAB",
  "doubts": "the joint at the hitch is too weak for bumps while the roller is lifted: it can bend and drop the roller. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a tractor with a three-point hitch",
+  "tall green manure"
+ ],
+ "gives": [
+  "a mulch of green manure"
+ ],
+ "build": {
+  "cost": {
+   "amount": 1852,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: without the legs we added",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 35,
+   "estimate": true,
+   "note": "5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rolo-FACA-GRAB"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rolo-FACA-GRAB"
+  },
+  "size": {
+   "length": 2.65,
+   "width": 1.41,
+   "height": 1.16,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 611,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Two warning signs: Keep away, roller turns",
+   "Hoist or bridge crane for 1 tonne, with tested slings",
+   "Metal band saw",
+   "Pillar drill with bits of 4, 13, 17, 19 and 25 mm",
+   "Laser cutting service for the six discs",
+   "A machine shop with a milling machine for the 75 bars, or many days with the grinder",
+   "Welder for thick steel, 250 A or more",
+   "Two trestles that carry 500 kg each and can't tip, with capped V-blocks for the shaft, and a third stand",
+   "Four solid stands 560 mm high, that carry 200 kg each",
+   "The triangle of your tractor, as a jig",
+   "Two wide slings with edge sleeves for the roller, four slings for the frame",
+   "Strong clamps, a big square, a 5 m tape and a straight bar 2.3 m long",
+   "Two spanners each of 21, 27 and 36 mm, and a torque wrench",
+   "Four wheel chocks and two straps",
+   "Gloves against cuts, but never at the drill",
+   "Welding helmet, face shield, safety glasses, ear protection, boots with steel toes",
+   "Welding fumes: extraction or a mask with air",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S355 square tube 80 × 80 × 6 mm, 5 m. Two of 2400 mm. Ask for S355, and for the paper that proves it. Our advice, not in the plan: buy the front one 10 mm thick instead of 6.",
+   "S235 square tube 80 × 80 × 6 mm, 3 m. Two of 1000 mm, two of 130, and four of 160 with both ends at 45 degrees.",
+   "S235 flat bar 80 × 20 mm, 0.45 m. Two of 200 mm.",
+   "S235 flat bar 50 × 20 mm, 2.7 m. B8: two of 140 mm. B9: 453. B10: 1080. B13: two of 350.",
+   "S235 flat bar 100 × 10 mm, 1 m. 975 mm.",
+   "1 × S235 flat bar 50 × 10 mm, 250 mm",
+   "S235 flat bar 60 × 15 mm, 0.6 m. Six of 80 mm.",
+   "S235 square tube 50 × 50 × 5 mm, 0.75 m. Two of 350 mm. Only if you want to pull a tool behind the roller.",
+   "S235 square tube 60 × 60 × 4 mm, 0.6 m. Four of 100 mm. The 50 mm tube must slide in it: a weld seam inside can stop it, so try first.",
+   "S235 square tube 50 × 50 × 4 mm, 2.9 m. Four of 700 mm.",
+   "S235 flat bar 100 × 8 mm, 0.6 m. Four of 100 mm.",
+   "75 × S355 flat bar 100 × 10 mm, 500 mm: ask the dealer to cut it, 295 kg in all",
+   "1 × Bright round bar 40 mm, S355, 2650 mm",
+   "6 × Laser-cut disc, steel 10 mm, 600 mm across, 30 slots of 10.6 × 30 mm, hole 40.3 mm",
+   "1 × Channel UPN 80, 740 mm, for the triangle",
+   "1 × Channel UPN 80, 740 mm, for the other leg",
+   "1 × Inner plate of the triangle, steel 8 mm: copy one that fits the latch on your tractor",
+   "1 × S235 flat bar 60 × 10 mm, 150 mm",
+   "4 × Round bar 12 mm, 160 mm",
+   "2 × Pillow block bearing for a 40 mm shaft (UCP208)",
+   "4 × Hex bolt M14 × 60, class 8.8",
+   "4 × Washer M14",
+   "4 × Lock nut M14",
+   "2 × Hex bolt M18 × 110, class 8.8",
+   "2 × Lock nut M18",
+   "1 × Hex bolt M24 × 90, class 8.8",
+   "1 × Lock nut M24",
+   "4 × Spring clip 3 mm for a 12 mm pin",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

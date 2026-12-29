@@ -9,5 +9,81 @@
  "source": "https://www.latelierpaysan.org/train-de-cueille",
  "doubts": "the original page allows 1 tonne on each wagon, but we estimate only 100 kg in a train with hard bumps, or 240 kg on one wagon alone. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a small tractor",
+  "a crate of fruit for each wagon"
+ ],
+ "gives": [
+  "picked fruit brought home"
+ ],
+ "build": {
+  "cost": {
+   "amount": 892,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: one wagon",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/train-de-cueille"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/train-de-cueille"
+  },
+  "size": {
+   "length": 2.49,
+   "width": 1.28,
+   "height": 0.46,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 135,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/train-de-cueille"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with 5 and 10 mm bits",
+   "Hole saws of 30 and 32 mm for steel, or a magnetic drill",
+   "Bolt cutters, for the mesh",
+   "Pliers",
+   "A straight bar or a string, about 1.3 m, to line up the axles",
+   "A hoist, or a second person: the frame weighs about 80 kg",
+   "Air pump with a gauge",
+   "Grease",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 steel square tube 80 × 80 × 3 mm, 6 m. One of 2190 mm, four of 560, two of 880, two of 360, two of 440. The two braces are 460 along their long side, with both ends at 45 degrees.",
+   "S235 steel flat bar 100 × 5 mm, 2 m. Fourteen of 105 mm.",
+   "S235 steel flat bar 80 × 15 mm, 1 m. Four of 200 mm. Three get a hole and one stays plain.",
+   "Drawn round steel bar 30 mm, 1 m. Two of 305 mm and one of 150.",
+   "S235 steel angle bar 25 × 25 × 3 mm, 1 m. One of 800 mm.",
+   "S235 steel round bar 12 mm, 1 m. One of 120 mm.",
+   "1 × Galvanised crimped mesh, wire 4 mm, openings 40 mm, 495 × 800 mm. A sheet of 2500 × 1250 is enough for six wagons",
+   "2 × Wheel with air tyre, 460 mm high and 160 wide, for an axle of 30 mm: the tyre. Ask for the load on its label: 300 kg or more for each wheel",
+   "2 × The same wheel: rim and hub, hub 190 mm long or a little less",
+   "2 × Linch pin with half-round clip, 10 × 50 mm",
+   "1 × Spring clip (R shape) 4 mm, for a bar of 30 mm. Ours",
+   "Steel binding wire 2 mm, 5 m, to tie the mesh",
+   "Two lashing straps for each crate",
+   "Two wheel chocks and one solid block of wood for each wagon",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

@@ -9,5 +9,58 @@
  "source": "https://www.latelierpaysan.org/Roue-de-jauge-a-manivelle",
  "doubts": "the clamp holds by friction and the crank has no end stop. About 60 kg a wheel. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a tool frame behind a tractor"
+ ],
+ "gives": [
+  "an exact working depth"
+ ],
+ "build": {
+  "size": {
+   "length": 0.84,
+   "width": 0.21,
+   "height": 0.81,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Band saw",
+   "Pillar drill with 3.5, 17 and 25 mm bits",
+   "Angle grinder",
+   "Vice, clamps and a square",
+   "Hammer and a 3.5 mm punch",
+   "Two 24 mm spanners",
+   "Grease",
+   "Gloves, eye and ear protection",
+   "Welding fumes: work outside or with extraction",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 square tube 60 × 60 × 6 mm, 0.5 m. One of 500 mm.",
+   "S235 square tube 45 × 45 × 4 mm, 0.5 m. One of 500 mm. It must slide in the outer tube: try a piece in the shop, with the weld seam inside.",
+   "S235 square tube 70 × 70 × 4 mm, 0.15 m. One of 150 mm.",
+   "S235 flat bar 160 × 10 mm, 0.14 m. One of 140 mm.",
+   "S235 flat bar 50 × 10 mm, 0.05 m. One of 50 mm.",
+   "Bright round bar 10 mm, 0.2 m. Two of 100 mm.",
+   "1 × Trapezoidal threaded rod Tr24 × 5, 330 mm. Steel that can be welded, not zinc-plated: ask for it, much of it is hard C45",
+   "1 × Square nut Tr24 × 5, 40 mm across. Steel that can be welded, without lead or zinc",
+   "1 × Hexagon nut Tr24 × 5, 36 mm across. Steel that can be welded, without lead or zinc",
+   "1 × Half a hexagon nut Tr24 × 5, the same steel: saw one in two",
+   "1 × Spring pin 3.5 × 40 mm",
+   "2 × M16 nut without coating, to weld",
+   "2 × M16 × 35 screw, class 8.8",
+   "2 × U-bolt M16 for an 80 mm square tube, 100 mm between its legs, class 8.8",
+   "4 × M16 lock nut, class 8",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

@@ -9,5 +9,73 @@
  "source": "https://www.latelierpaysan.org/Semoir-manuel",
  "doubts": "pushing the handle sideways can bend the small plate that holds it, by our estimate from about 13 kg, and the chain is open. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "0.4"
+ "version": "0.4",
+ "needs": [
+  "one person",
+  "seeds"
+ ],
+ "gives": [
+  "a sown row"
+ ],
+ "build": {
+  "cost": {
+   "amount": 213,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "skill": {
+   "level": "hard",
+   "note": "Difficulty 4 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Semoir-manuel"
+  },
+  "size": {
+   "length": 1.41,
+   "width": 0.7,
+   "height": 1.05,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw that cuts at an angle",
+   "Pillar drill with 5, 5.5, 6, 6.5, 8, 10, 11, 12, 12.5 and 16 mm bits, and a 30 mm hole saw",
+   "Laser cutting service for the wheel discs and the seed box: the plans have the outlines",
+   "Sheet metal brake, or a vice with two angle bars",
+   "Lathe for the nylon roller, or someone who has one",
+   "Welder, angle grinder, heavy vice, hammer, clamps, square, files",
+   "Two 17 mm and two 10 mm spanners, 3 mm hex key, water pump pliers, chain tool",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 each × A1 Rear rail, B1 front rail: flat bar 25 x 5, 695, 380 mm",
+   "2 each × SI1 Strap, K1 tensioner arm, B2 riser, I2 stand arm: same, 300, 275, 245, 220 mm",
+   "1 each × G1 Marker blade, G2 marker arm, A6 marker hook: same, 300, about 265, 100 mm",
+   "1 each × I1 Stand foot, K2 tensioner bar, B7 neck plate, B5 spring plate: same, 180, 125, 80, 40 mm",
+   "2 each × B3 Handle lug, B4 box lug, A3 cross piece: same, 95, 75, 69 mm",
+   "3 × L1 Drive plate: same, 50 mm",
+   "1 each × B6 Front tie, A9 stand stop: flat bar 20 x 5, 90, 30 mm",
+   "2 × A2 Rest: flat bar 20 x 4, 26 mm",
+   "2 × J3 Opener cheek: flat bar 60 x 3, 88 mm",
+   "1 each × C1 Pole, J1 opener tube: square tube 30 x 2, 800, 170 mm",
+   "1 each × D1 Handle sleeve, A4 opener socket: square tube 35 x 2, 400, 100 mm",
+   "1 × E1 Handlebar: round tube 30 x 2, 600 mm",
+   "1 each × A7 Marker angle, A8 flap angle: angle 25 x 25 x 3, 110, 80 mm",
+   "2 × H1 Wheel disc: steel sheet 4 mm, laser cut, 311 mm across",
+   "2 × H2 Wheel rim: tube 323.9 x 6, 60 mm",
+   "2 × H3 Wheel hub: drawn tube 20 x 5, 50 mm",
+   "1 × F1 Marker rod: round bar 12 mm, 428 mm",
+   "6, 1 × L2 Drive pin, J2 opener tip: round bar 8 mm, 5 mm, 12, 60 mm",
+   "14 × SA1 to SA7, SF1, SG1 Seed box and brush plates: steel sheet 1.5 mm, laser cut",
+   "1 × SB1 Lid: steel sheet 1 mm, laser cut",
+   "1 × M1 Roller: nylon bar 60 mm, 98.5 mm",
+   "4, 1 × M2, M3 Brushes: nylon strip brush 5 x 5 x 20, 23, 100 mm",
+   "1 × M4 Flap: rubber 15 mm, 80 x 132 mm",
+   "plate sprockets 08B-1 with 20, 16 (two), 15, 14 (two) and 13 teeth",
+   "about 1 m of 08B-1 chain with a quick link",
+   "eight bronze flanged bushes 10 x 16 x 10",
+   "six shaft collars 10 x 20 x 10",
+   "one tension spring 3.43 x 25.4 x 127",
+   "The bolts are on page 10 of the booklet"
+  ]
+ }
 }

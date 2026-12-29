@@ -9,5 +9,60 @@
  "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues",
  "doubts": "the plan does not say which axle to use; ours would probably bend with 100 kg over a bump. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "moved hay and straw"
+ ],
+ "build": {
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues"
+  },
+  "size": {
+   "length": 1.71,
+   "width": 0.83,
+   "height": 1.02,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 25,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Brouettes-a-deux-roues"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 10 mm bits",
+   "Welder",
+   "Angle grinder with a cutting disc and a flap disc, and a round file",
+   "Heavy vice, hammer, clamps, tape measure, square, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × A1 Side tube: square tube 25 x 2, S235, 1025 mm",
+   "2 × A2 End tube: square tube 25 x 2, S235, 775 mm",
+   "3 × A3 Inner tube: square tube 25 x 2, S235, 975 mm",
+   "5 × A4 Guard bar: square tube 20 x 2, S235, 559 mm, one end cut at 25 degrees",
+   "1 × A5 Top bar: square tube 20 x 2, S235, 820 mm",
+   "2 × A6 Handle: round tube 25 x 2, S235, 450 mm",
+   "2 × A7 Leg: square tube 25 x 2, S235, 460 mm",
+   "2 × A8 Foot plate: flat 30 x 5, S235, 30 mm",
+   "4 × A9 Brace: flat 30 x 5, S235, 120 mm, both ends at 45 degrees",
+   "4 × A10 Wheel bracket: flat 30 x 5, S235, 600 mm, folded to 60 degrees",
+   "4 × A11 Axle plate: flat 30 x 5, S235, 100 mm",
+   "2 × B1 Axle (ours): smooth 10 mm rod with nuts, 225 mm",
+   "4 × C Spacer (ours): tube 16 x 2.8, 46.5 mm",
+   "2 × B2 Wheel: 400 mm, hub 100 mm wide"
+  ]
+ }
 }

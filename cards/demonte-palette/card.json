@@ -9,5 +9,57 @@
  "source": "https://www.latelierpaysan.org/Demonte-palette",
  "doubts": "pulling hard with only one of its two tines would probably bend it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "one person",
+  "old pallets"
+ ],
+ "gives": [
+  "boards to use again"
+ ],
+ "build": {
+  "cost": {
+   "amount": 34,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 5.2,
+   "estimate": true,
+   "note": "0.75 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Demonte-palette"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Demonte-palette"
+  },
+  "size": {
+   "length": 0.23,
+   "width": 0.19,
+   "height": 1.04,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 5,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Demonte-palette"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Stick welder that runs 3.2 mm rods",
+   "Angle grinder with a flap disc and a cutting disc, and a file",
+   "Three welding clamps, tape measure, square, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × Handle: square tube 30 x 3, 1000 mm",
+   "1 × Angle: angle 30 x 30 x 3, 230 mm",
+   "1 × Heel: round tube 40 x 4, 230 mm",
+   "2 × Tine: flat 40 x 12, 150 mm"
+  ]
+ }
 }

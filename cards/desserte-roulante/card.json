@@ -9,5 +9,62 @@
  "source": "https://www.latelierpaysan.org/Desserte-Roulante-PDG",
  "doubts": "the handles are thin: by our estimate one starts to bend at about 25 kg, and nothing in the plan keeps them from sliding out. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.2"
+ "version": "1.2",
+ "needs": [
+  "one person",
+  "fresh eggs"
+ ],
+ "gives": [
+  "ten trays of eggs brought home"
+ ],
+ "build": {
+  "cost": {
+   "amount": 81,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 10.5,
+   "estimate": true,
+   "note": "1.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Desserte-Roulante-PDG"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Desserte-Roulante-PDG"
+  },
+  "size": {
+   "length": 1.8,
+   "width": 0.65,
+   "height": 1.0,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw that cuts at an angle",
+   "Pillar drill with a 9.5 mm bit",
+   "Laser cutting service for the wheel plates, or saw and file them",
+   "Hand saw or jigsaw for the panels, cordless screwdriver",
+   "Welder, angle grinder, clamps, tape, files, 15 mm spanner",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 each × A3 Rear post, A1 front post, A2 top rail: square tube 20 x 2, 940, 790, 440 mm",
+   "9 × A4 Cross tube: same, 400 mm",
+   "2 each × A7 Upper fork tube, A6 lower fork tube: same, cut at an angle, 519, 488 mm",
+   "2 × M1 Handle: same, 600 mm",
+   "2 each × A10 Handle sleeve, A5 storage sleeve: square tube 25 x 2, 70, 50 mm",
+   "2 × A9 Fork plate: flat bar 30 x 3, 160 mm",
+   "2 × A8 Wheel plate: steel 5 mm, 62 x 50 mm",
+   "2 × PC Side panel: OSB 9 mm, 440 x 850 mm",
+   "1, 2 × PA Top, PB shelf with cut corners: OSB 9 mm, 440 x 440 mm",
+   "1 each × PD Lower front, PE upper front: OSB 9 mm, 400 x 420, 460 x 380 mm",
+   "a 700C front bicycle wheel with axle nuts, tyre and tube",
+   "30 self-drilling screws 4.2 x 25",
+   "eight 4.2 x 9.5",
+   "four flat plates 45 x 15 x 2"
+  ]
+ }
 }

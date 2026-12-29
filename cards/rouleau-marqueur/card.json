@@ -9,5 +9,81 @@
  "source": "https://www.latelierpaysan.org/Rouleau_perceur",
  "doubts": "the points that pierce plastic mulch are not included, because their plan has no sizes. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "4.1"
+ "version": "4.1",
+ "needs": [
+  "one person",
+  "a prepared bed"
+ ],
+ "gives": [
+  "an even planting grid"
+ ],
+ "build": {
+  "cost": {
+   "amount": 153,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1200 mm base roller; marker wheels are priced apart",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 5.2,
+   "estimate": true,
+   "note": "0.75 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau_perceur"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau_perceur"
+  },
+  "size": {
+   "length": 1.6,
+   "width": 0.69,
+   "height": 1.62,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 51,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 7, 11, 13 and 16 mm bits",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "A laser cutter for the four discs, or a shop that has one",
+   "Heavy vice, clamps, square, tape measure, two 18 mm spanners, wire brush, chipping hammer, three M10 nuts as spacers",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × A1 Cross tube: square tube 30 x 2, S235, 1305 mm",
+   "2 × A2 Lower post: square tube 30 x 2, S235, 335 mm",
+   "1 × A3 Handle: round tube 30 x 2, S235, 610 mm",
+   "1 × A4 Mast: square tube 30 x 2, S235, 970 mm",
+   "1 × A5 Slanted tube: square tube 30 x 2, S235, 1400 mm, both ends at 45°",
+   "2 × A6 Post end plate: flat 30 x 5, S235, 30 mm",
+   "4 × A7 Shaft plate: flat 30 x 5, S235, 30 mm",
+   "3 × A8 Wheel arm: flat 35 x 5, S235, 300 mm",
+   "2 × A9 Wheel bridge: square tube 30 x 2, S235, 75 mm",
+   "1 × A11 Long wheel arm: flat 35 x 5, S235, 425 mm",
+   "1 × A12 Foot plate: flat 30 x 5, S235, 100 mm",
+   "1 × B1 Roller tube: square tube 30 x 2, S235, 1200 mm",
+   "2 × B2 Shaft end plate: flat 30 x 5, S235, 30 mm",
+   "2 × B3 Shaft end: drawn round bar 16, 60 mm",
+   "4 × C1 Disc: plate 5 mm, S235, laser cut, 411 mm across",
+   "80 × C2 Long nut: M12 coupling nut, 36 mm",
+   "4 × C3 Square sleeve: square tube 40 x 4, S235, 105 mm",
+   "8 × C4 Nut: M12, plain",
+   "32 × C5 Corner: flat 35 x 5, S235, squares cut corner to corner, 35 mm",
+   "8 × V Wing bolt: M12 x 30",
+   "40 × E1 Marker block: flat 30 x 15, S235, 30 mm",
+   "40 × E2 Threaded rod: M12, 115 mm",
+   "40 × E3 Lock nut: M12, plain",
+   "40 × F Bolt for the free nuts: M12 x 20",
+   "2 × W Washer: 20 mm hole, 60 mm across",
+   "2 × P Clip pin: 6 x 60 mm",
+   "2 × H Bicycle wheel: 16 inch, with axle and nuts"
+  ]
+ }
 }

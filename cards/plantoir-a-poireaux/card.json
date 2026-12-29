@@ -9,5 +9,58 @@
  "source": "https://www.latelierpaysan.org/Plantoir-a-poireaux",
  "doubts": "its plan states no load limit. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "2.1"
+ "version": "2.1",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "four deep holes for leeks at each push"
+ ],
+ "build": {
+  "cost": {
+   "amount": 42,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 800 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 10.5,
+   "estimate": true,
+   "note": "1.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Plantoir-a-poireaux"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Plantoir-a-poireaux"
+  },
+  "size": {
+   "length": 0.7,
+   "width": 0.03,
+   "height": 1.22,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 7,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Plantoir-a-poireaux"
+  },
+  "tools": [
+   "Metal band saw or chop saw that cuts 45 degrees",
+   "Welder",
+   "Angle grinder with a flap disc, and a file",
+   "Heavy vice, hammer, clamps, tape measure, square, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "1 × A1 Crossbar: square tube 30 x 2, 700 mm",
+   "2 × A2 Side: round tube 30 x 2, one end at 45 degrees, by your height, see below",
+   "1 × A3 Top: round tube 30 x 2, both ends at 45 degrees, 680 mm",
+   "4 × A4 Spike: round tube 30 x 2, 225 mm",
+   "4 × A5 Tip: round bar 25, cut to a 60 degree point, 65 mm",
+   "1 × A6 Foot arch: flat 20 x 3, 380 mm"
+  ]
+ }
 }

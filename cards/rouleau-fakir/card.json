@@ -9,5 +9,89 @@
  "source": "https://www.latelierpaysan.org/Rouleau-Fakir",
  "doubts": "it hangs 125 kg of sharp steel behind a tractor: have the hitch checked by someone qualified. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "4.0"
+ "version": "4.0",
+ "needs": [
+  "a tractor with a three-point hitch"
+ ],
+ "gives": [
+  "broken clods",
+  "a firm bed"
+ ],
+ "build": {
+  "cost": {
+   "amount": 697,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1200 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 28,
+   "estimate": true,
+   "note": "4 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-Fakir"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-Fakir"
+  },
+  "size": {
+   "length": 1.52,
+   "width": 0.76,
+   "height": 1.16,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 125,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Rouleau-Fakir"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with 5, 13 and 17 mm bits",
+   "Laser cutting service for the discs and the inner plate",
+   "A bought tractor-side triangle, as the jig",
+   "Two chains with load binders, to pull the expanded metal round",
+   "A string and a felt pen, to mark the teeth",
+   "Two 24 mm and two 19 mm spanners",
+   "A hoist or front loader with slings: it weighs 125 kg",
+   "Four strong blocks and four wheel chocks",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 steel flat bar 80 × 15 mm, 3 m. 1390 mm, two of 400 and two of 365 mm, those with one end at 33 degrees.",
+   "S235 steel flat bar 60 × 10 mm, 0.8 m. Four of 75 mm, two of 150, and one of 150 with both ends at 33 degrees.",
+   "UPN 80 channel, 1.5 m. 740 mm each, both ends at 33 degrees.",
+   "S235 steel square tube 50 × 50 × 5 mm, 1.5 m. Two of 548 mm and two of 150.",
+   "Drawn flat bar 30 × 10 mm, weldable S235 or S355, not C45, 6.8 m. 150 mm on the long edge, one end at 45 degrees. Cut them head to tail.",
+   "1 × Inner plate, steel 8 mm. Not the drawn shape: copy one that fits your latch",
+   "1 × S235 steel round tube 114.3 × 3.6 mm, 1200 mm",
+   "2 × Drawn round bar 25 mm, 1410 mm, weldable S235 or S355, not C45",
+   "2 × Laser-cut disc, steel 6 mm, 106 mm across, hole 25.5",
+   "4 × Laser-cut disc, steel 6 mm, 300 mm across, hole 25.2",
+   "Expanded metal, uncoated, 115 × 40 mm, strand 5.6 × 4.5 mm: one sheet of 1200 × 1000 mm, the long side of the diamonds along the roller. The model draws it as 48 strands",
+   "2 × Drawn round bar 14 mm, steel S355, 169 mm",
+   "2 × R-shaped clip pin 4 × 70 mm",
+   "4 × Pillow block bearing for a 25 mm shaft, holes 105 mm apart (UCP205)",
+   "4 × Shaft collar 25 × 40 × 16 mm",
+   "2 × M16 × 100 bolt, class 8.8",
+   "2 × M16 lock nut",
+   "2 × Washer 16 mm, 30 mm across",
+   "8 × M12 × 90 bolt, class 8.8",
+   "8 × M12 lock nut",
+   "8 × Washer 12 mm, 30 mm across",
+   "2 × M16 nut, black, to weld",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

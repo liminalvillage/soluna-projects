@@ -9,5 +9,75 @@
  "source": "https://www.latelierpaysan.org/Houes-maraicheres",
  "doubts": "the plan gives no sizes for two small plates of the weeder, so ours are measured off its drawing. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "8.7"
+ "version": "8.7",
+ "needs": [
+  "one person"
+ ],
+ "gives": [
+  "weeded rows"
+ ],
+ "build": {
+  "cost": {
+   "amount": 122,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 14,
+   "estimate": true,
+   "note": "2 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Houes-maraicheres"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Houes-maraicheres"
+  },
+  "size": {
+   "length": 1.31,
+   "width": 0.55,
+   "height": 1.12,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 8,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Houes-maraicheres"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 6, 10 and 11 mm bits (and 9 mm for the second-wheel kit)",
+   "Welder",
+   "Angle grinder with a cutting disc and a flap disc",
+   "Vice, hammer, half-round file, clamps, tape measure, square, spanners, wire brush, chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × A1 Fork plate: flat 35 x 5, S235, 280 mm",
+   "1 × A2 Fork bridge: flat 35 x 5, S235, 115 mm",
+   "3 × A3 Nut: M10",
+   "1 × A4 Tie plate: flat 35 x 5, S235, 220 mm",
+   "1 × A5 Mast: square tube 35 x 2, S235, 711 mm, one end cut at 33°",
+   "1 × A6 Tool holder: rectangular tube 35 x 20 x 2, S235, 260 mm, one end cut at 45°",
+   "1, gives 2 × A7 Corner plate: flat 35 x 5, S235, 35 mm square, cut across",
+   "1 × B1 Handle tube: square tube 30 x 2, S235, 750 mm, one end hollowed 7 mm",
+   "1 × B2 Handlebar: round tube 30 x 2, S235, 500 mm, both ends hollowed 7 mm",
+   "2 × B3 Grip (optional): round tube 30 x 2, S235, 200 mm",
+   "3 × V Clamp screw: M10 x 30 bolt with 60 mm of 10 mm round bar",
+   "1 × R Wheel: 16 inch bicycle wheel, 406 mm, hub 105 mm wide",
+   "1 × S1 Weeder handle (SO-B3): flat 30 x 10, S235, 200 mm",
+   "2 × S2 Cheek (SO-B1): plate 4 mm, S235, about 60 x 81 mm",
+   "1 × S3 Stop (SO-B2): flat 30 x 5, S235, cut to 18 x 10 mm",
+   "1 × S4 Swinging bar (SO-A1): flat 30 x 10, S235, 68 mm",
+   "1 × S5 Blade holder (SO-A2): flat 30 x 5, S235, about 282 mm, bent",
+   "2 × S6 Blade stop (SO-A3): flat 30 x 5, S235, 10 mm",
+   "1 × S7 Blade: spring steel strip 0.8 x 25 (XC100, 1.1274), 300 mm, bent",
+   "1 × V1 Pivot: M10 x 30 bolt, lock nut",
+   "1 × V2 Swing limit: M6 x 30 bolt, lock nut",
+   "2 × V3 Blade bolt: M6 x 15 bolt, lock nut"
+  ]
+ }
 }

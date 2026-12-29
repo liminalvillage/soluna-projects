@@ -9,5 +9,76 @@
  "source": "https://www.latelierpaysan.org/Devidoir-Goutte-a-goutte",
  "doubts": "it needs a mulch layer to hang on, and it can't wind the hose up again. Lift the machine before you back up. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a mulch film layer behind a tractor",
+  "two coils of drip line"
+ ],
+ "gives": [
+  "two rows of drip line under the mulch"
+ ],
+ "build": {
+  "size": {
+   "length": 0.88,
+   "width": 0.53,
+   "height": 1.28,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Metal band saw",
+   "Pillar drill with 9, 11, 15 and 17 mm bits",
+   "Laser cutting service for discs and rings",
+   "Angle grinder",
+   "Vice, clamps and a square",
+   "Two 24, two 22, two 17 and two 36 mm spanners",
+   "Emery cloth and grease",
+   "Two struts for the arms, flat bar 40 × 15, about 60 cm each: not in our drawing, but you need them",
+   "Four more M24 and M14 nuts to lock against",
+   "Two solid stands",
+   "Gloves, eye and ear protection",
+   "Fire extinguisher, and nothing that burns nearby"
+  ],
+  "parts": [
+   "S235 flat bar 40 × 15 mm, 1.9 m. Two of 400 mm, two of 380, two of 75 and one of 130.",
+   "S235 round tube 35 × 5 mm, 0.25 m. One of 240 mm. Its outside must fit your bearings: polish it with emery cloth.",
+   "S235 square tube 35 × 35 × 3 mm, 1.2 m. Two of 500 mm and two of 50.",
+   "S235 square tube 45 × 45 × 4 mm, 0.2 m. Two of 80 mm. The 35 mm tube must slide in them.",
+   "S235 channel UPN 80, 0.4 m. Four of 80 mm.",
+   "S235 flat bar 30 × 10 mm, 0.3 m. Four of 60 mm.",
+   "S235 round tube 35 × 2 mm, 0.65 m. Two of 300 mm.",
+   "2 × Laser-cut steel disc 510 mm, hole 35, 4 mm thick",
+   "2 × Laser-cut steel disc 510 mm, hole 24, 4 mm thick",
+   "2 × Laser-cut steel ring 105 mm, hole 35, 15 mm thick",
+   "6 × Laser-cut steel ring 105 mm, hole 24, 15 mm thick",
+   "1 × Threaded rod M24, 880 mm, class 8.8. Needed: a plain rod is far weaker, and the plan names no class",
+   "4 × M24 nut",
+   "2 × Wing nut M24, or a nut with a bar welded across",
+   "2 × Bearing block for a 35 mm shaft, with grub screws",
+   "4 × M16 × 50 bolt, class 8.8. Take × 60 if the foot of your bearing is thicker than 15 mm",
+   "4 × M16 lock nut",
+   "8 × M14 × 40 bolt, thread to the head",
+   "8 × M14 nut without coating, to weld",
+   "2 × M10 × 80 bolt",
+   "2 × M10 lock nut",
+   "4 × M10 nut without coating, to weld",
+   "4 × Weld-on elbow 33.7, 90 degrees: saw it in two. You need two",
+   "2 × Weld-on reducer 60.3 to 33.7, without zinc. Ours: drawn in the plan, not listed",
+   "2 × Tension spring, wire 3.4, 25 mm across, about 90 mm from hook to hook",
+   "1 × Tension spring 3.43 × 25.4 × 127 mm",
+   "1 × Lashing strap 40 mm wide, 210 mm, with a riveted eyelet of 9 mm in its two ends",
+   "1 × Eye bolt M8 × 80. Ours",
+   "1 × Wing nut M8. Ours",
+   "2 × Coil of new, thin drip line, hole of 107 mm or more",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

@@ -9,5 +9,98 @@
  "source": "https://www.latelierpaysan.org/Barre-porte-outils-pour-micro-tracteur",
  "doubts": "without its tine supports it tips over: put trestles under it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a small tractor",
+  "hoeing tines or discs"
+ ],
+ "gives": [
+  "weeded rows"
+ ],
+ "build": {
+  "cost": {
+   "amount": 281,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 7,
+   "estimate": true,
+   "note": "1 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Barre-porte-outils-pour-micro-tracteur"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Barre-porte-outils-pour-micro-tracteur"
+  },
+  "size": {
+   "length": 1.6,
+   "width": 0.88,
+   "height": 0.99,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 125,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Laser cutting service with a press brake: the plan has the outlines of the beam",
+   "Pillar drill with bits of 5, 6 and 15 mm, and a 25.5 mm hole saw or step drill",
+   "Heavy vice, to bend the pins",
+   "Gas torch, if the 14 mm bar doesn't bend cold",
+   "Strong clamps and a big square",
+   "A tractor-side triangle of the same size, as the jig",
+   "Two strong trestles",
+   "Spanners of 19 mm, and a torque wrench",
+   "A strong helper or a hoist: the whole tool weighs about 125 kg",
+   "Thick gloves and safety shoes",
+   "Eye and ear protection",
+   "Two wheel chocks",
+   "Two strong trestles about 49 cm high, to park it on",
+   "Front weights for your tractor, if it needs them",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "UPN 80 × 45 channel, S235 steel, 1.2 m. Two of 560 mm from tip to tip, both ends at 33 degrees, the two slanted cuts parallel.",
+   "S235 flat bar 40 × 10 mm, 4.1 m. Four of 480, four of 470 and two of 80 mm.",
+   "S235 flat bar 50 × 15 mm, 1.2 m. Two of 350 and two of 220 mm.",
+   "S235 flat bar 100 × 10 mm, 0.7 m. Two of 120 and six of 60 mm.",
+   "S235 square tube 60 × 60 × 4 mm, 0.55 m. Two of 250 mm.",
+   "S235 square tube 45 × 45 × 4 mm, 0.65 m. Two of 300 mm.",
+   "S235 square tube 35 × 35 × 3 mm, 1.25 m. Two of 600 mm.",
+   "1 × S235 flat bar 60 × 10 mm, 150 mm",
+   "1 × S235 steel plate 8 mm, cut by laser: inner plate",
+   "2 × Beam plate, cut by laser from 8 mm S235 steel",
+   "1 × Beam web, cut by laser from 8 mm S235 steel",
+   "4 × Bracket, cut by laser from 8 mm S235 steel and bent",
+   "2 × Bright round bar 25 mm, 175 mm",
+   "8 × Bright round bar 14 mm, 270 mm",
+   "2 × Bright round bar 14 mm, 130 mm",
+   "8 × Large M14 washer, plain steel, not galvanised",
+   "10 × Spring clip 4 mm: eight for the beam pins (Soluna), two for the wheel pins",
+   "6 × S-shaped spring tine 32 × 10 mm",
+   "6 × Duck-foot hoe share 105 mm, with its bolt",
+   "6 × Tine clamp for a 50 × 15 mm bar",
+   "6 × M12 × 55 bolt, class 8.8",
+   "6 × M12 lock nut",
+   "2 × Wheel 318 × 113 mm for a 25 mm axle: tyre",
+   "2 × The rim and hub of that wheel",
+   "4 × Large M24 washer, opened to 25.5 mm",
+   "2 × Split pin 5 × 80 mm",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

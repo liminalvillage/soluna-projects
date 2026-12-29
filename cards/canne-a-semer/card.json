@@ -9,5 +9,56 @@
  "source": "https://www.latelierpaysan.org/Canne-a-semer",
  "doubts": "hard soil bends the plate of the beak, by our estimate, and each seed size needs its own cylinder. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "0.3"
+ "version": "0.3",
+ "needs": [
+  "one person",
+  "seeds"
+ ],
+ "gives": [
+  "seeds in holes, a few at a time"
+ ],
+ "build": {
+  "size": {
+   "length": 0.18,
+   "width": 0.17,
+   "height": 1.15,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Pillar drill with 5, 6, 6.5 and 8 mm bits, a 5.5 mm end mill or flat bit for the seed holes, and a 32 mm bore cutter",
+   "M6 tap",
+   "Laser cutting service for the 1.5 and 3 mm sheet parts, and a sheet bender (or a vice and two angle bars)",
+   "Lathe or 3D printer for the seed cylinder",
+   "Welder, bench grinder, angle grinder",
+   "Hacksaw, file, pliers, Allen key 5 mm, two 10 mm spanners, gel glue",
+   "Welding helmet, gloves, safety glasses, ear protection"
+  ],
+  "parts": [
+   "2 × A, B Arm: aluminium square tube 30 x 2, 950 mm",
+   "1 × C Spacer: aluminium square tube 30 x 2, 110 mm",
+   "2 × D Half beak: steel square tube 35 x 2, 200 mm, cut on a slant",
+   "6 × E Clamp: aluminium flat 60 x 10, 55 mm",
+   "1 × F Shaft: drawn round bar 12 mm, 125 mm",
+   "4 × G, K, I Plates and L5 depth gauge: steel sheet 3 mm, laser cut and bent",
+   "1 × J Stop bar: flat 15 x 3, 50 mm",
+   "4 × L Hopper: steel sheet 1.5 mm, laser cut",
+   "2 + 1 × M Brush holder, H guard: steel sheet 1.5 mm, laser cut and bent",
+   "2 × P Grip, with disc: round tube 30 x 1.5, sheet 1.5 mm, 120 mm",
+   "1 × S Seed cylinder: nylon 60 mm, 30 mm",
+   "5 × U Ball bearing: 12 x 32 x 10 mm",
+   "1 × U One-way bearing: 12 x 32 x 10 mm, with keyway",
+   "1 × T Shaft collar: 12 x 22 x 12 mm",
+   "1 × R Compression spring: 1.8 x 15 x 60 mm",
+   "5 × Shim: 12 x 18 x 0.2 mm",
+   "2 × Brush, 20 mm bristles: 5 mm wide, 28 mm",
+   "6 + 6 × Socket screws: M6 x 90, M6 x 60",
+   "11, 2, 1, 1, 2 × Bolts: M6 x 15, x 16 (to weld), x 35, x 40, x 70",
+   "11, 1, 5 × Nuts: M6 lock, plain, wing",
+   "1 × Set screw: M6 x 20",
+   "5 + 2 × Washers: M6, M12 wide",
+   "2 × Grip bolt and lock nut: M8 x 50",
+   "Foam strip, 28 mm wide, goes inside the guard"
+  ]
+ }
 }

@@ -9,5 +9,80 @@
  "source": "https://www.latelierpaysan.org/Table-de-tri-de-laine-3802",
  "doubts": "nothing to sit or lean on: by our estimate 25 kg can break a slat, and 80 kg at the end tips it. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "one person",
+  "raw fleeces"
+ ],
+ "gives": [
+  "sorted wool",
+  "dirt and waste wool"
+ ],
+ "build": {
+  "cost": {
+   "amount": 136,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the wood comes on top",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 21,
+   "estimate": true,
+   "note": "3 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Table-de-tri-de-laine-3802"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Table-de-tri-de-laine-3802"
+  },
+  "size": {
+   "length": 2.2,
+   "width": 1.33,
+   "height": 1.05,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 28,
+   "estimate": false,
+   "note": "As the makers say, without extras",
+   "source": "https://www.latelierpaysan.org/Table-de-tri-de-laine-3802"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with a 13 mm bit",
+   "Cordless drill with a 3 mm wood bit",
+   "Two clamps longer than 1.3 m",
+   "Spacers of 27 mm wood",
+   "Sandpaper and linseed oil",
+   "Lighter, to melt the ends of the strap",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 steel square tube 35 × 35 × 2 mm, 6 m. Two of 1351, four of 500, four of 150 and four of 130 mm. It just fits in 6 m.",
+   "S235 steel square tube 40 × 40 × 2 mm, 3.1 m. Four of 650 and four of 100 mm. The 35 mm tube must slide in it, so file off the seam inside if it is in the way.",
+   "S235 steel rectangular tube 40 × 20 × 2 mm, 2.7 m. 1300 mm each.",
+   "S235 steel flat bar 40 × 3 mm, 1.05 m. Two of 100, four of 90, four of 60 and eight of 20 mm.",
+   "2 × The same flat bar, 1322 mm",
+   "Round bar 10 mm, 0.8 m. Four of 100 and four of 80 mm.",
+   "25 × Douglas fir slat 27 × 27 mm, 2200 mm, dry, with few knots",
+   "4 × M12 plain nut, not zinc-plated",
+   "4 × M12 × 20 bolt, plain steel, threaded to the head",
+   "4 × Plastic foot plug for a 35 × 35 × 2 tube",
+   "50 × Wood screw 4 × 20 mm with a washer, 5 mm hole and 18 mm across",
+   "2 × Webbing strap 25 mm wide, about 1.75 m with its loops",
+   "2 × Flat hook for the strap",
+   "2 × Elastic cord with two hooks, about 0.5 m",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

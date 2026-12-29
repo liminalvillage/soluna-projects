@@ -9,5 +9,42 @@
  "source": "https://www.latelierpaysan.org/Mireuse-a-oeufs-PDG",
  "doubts": "it runs on mains voltage under open egg holes and the plan shows no wiring, so have an electrician do it or use a low-voltage panel. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.1"
+ "version": "1.1",
+ "needs": [
+  "eggs",
+  "electricity for the lamp"
+ ],
+ "gives": [
+  "eggs checked, thirty at a time"
+ ],
+ "build": {
+  "cost": {
+   "amount": 147,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "size": {
+   "length": 0.36,
+   "width": 0.36,
+   "height": 0.21,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Circular saw or panel saw",
+   "Drill with a 3 mm bit, 40 and 70 mm hole saws",
+   "Clamps, screwdriver, sandpaper, brush",
+   "Gloves, safety glasses, ear protection. No welding."
+  ],
+  "parts": [
+   "4 × PB Side: pine plywood 12 mm, 348 x 190 mm",
+   "1 × PA Lamp board: same, 336 x 336 mm",
+   "2 × PC Egg board: same, 360 x 360 mm",
+   "16 wood screws 4 x 40",
+   "nine recessed rings for a 70 mm hole",
+   "nine white GU10 LED lamps (500 lumen or more, 100 degree beam)",
+   "The electrician brings the sockets, cable, closed connection box, cable clamp and plug"
+  ]
+ }
 }

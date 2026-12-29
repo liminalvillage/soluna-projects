@@ -9,5 +9,73 @@
  "source": "https://www.latelierpaysan.org/Decoupeur-thermique-de-bache-tissee",
  "doubts": "heat, welds and the grip of the three screws on the nozzle are not tested, and the thin ring wears away as it glows. Not built from this model yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a gas weed burner",
+  "woven ground cover"
+ ],
+ "gives": [
+  "planting holes that do not fray"
+ ],
+ "build": {
+  "cost": {
+   "amount": 57,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the four sizes together",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 14,
+   "estimate": true,
+   "note": "2 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Decoupeur-thermique-de-bache-tissee"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Decoupeur-thermique-de-bache-tissee"
+  },
+  "size": {
+   "length": 0.72,
+   "width": 0.14,
+   "height": 0.15,
+   "note": "Measured in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with 3 and 6.8 mm bits",
+   "M8 tap with its wrench, and cutting oil",
+   "Deburring tool or half-round file",
+   "Protractor",
+   "Three bits of steel 15 mm thick, as spacers under the discs",
+   "A bar about 20 mm thick, 104 mm long, and a strip of flat bar 20 × 3, 90 mm long: they hold up the clamp ring",
+   "For use: a gas weed burner with its own hose and regulator",
+   "For use: gas bottle upright, soapy water to look for leaks",
+   "For use: a full bucket or sprayer of water, and a fire extinguisher",
+   "For use: leather gloves, leather boots, cotton clothes, safety glasses",
+   "For use: a flat stone or a paving slab, and an empty metal bucket",
+   "We advise: three plain M8 lock nuts without zinc, and a short steel chain"
+  ],
+  "parts": [
+   "S235 round tube 77 × 3 mm, bare steel without zinc, 0.3 m. Four of 20 mm and one of 25. Clamp the long end of the tube, never the short ring.",
+   "S235 round tube 48 × 3 mm, bare, 0.2 m. One of 25 mm.",
+   "S235 round tube 114.3 × 3.6 mm, bare, 0.2 m. One of 25 mm.",
+   "S235 round tube 127 × 3 mm, bare, 0.2 m. One of 25 mm. A shop may cut you a short piece of these big tubes.",
+   "S235 flat bar 20 × 3 mm, bare, 2 m. Mark each leg with its size: they differ by a few millimetres only. Up to 0.8 mm is added here for the slanted ends.",
+   "1 × Laser-cut disc 40 mm, S235 steel sheet 3 mm, bare",
+   "1 × The same sheet: disc 69 mm",
+   "1 × The same sheet: disc 105 mm",
+   "1 × The same sheet: disc 119 mm",
+   "12 × Hexagon screw M8 × 35, threaded to the head, plain or stainless steel, no zinc",
+   "Welding rods or wire for mild steel"
+  ]
+ }
 }

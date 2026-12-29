@@ -9,5 +9,89 @@
  "source": "https://www.latelierpaysan.org/Rouleau-pneu",
  "doubts": "our limit is 125 kg of push from the seeder. The squeezed tyres push like a spring: fit the three rods before you open it. Nobody has built it yet.",
  "category": "food-and-agriculture",
- "version": "1.0"
+ "version": "1.0",
+ "needs": [
+  "a seeder behind a tractor",
+  "worn wheelbarrow tyres"
+ ],
+ "gives": [
+  "seed pressed into the soil"
+ ],
+ "build": {
+  "cost": {
+   "amount": 720,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1100 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 17.5,
+   "estimate": true,
+   "note": "2.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-pneu"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Rouleau-pneu"
+  },
+  "size": {
+   "length": 1.16,
+   "width": 0.72,
+   "height": 1.24,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 95,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Two strong trestles",
+   "Strong clamps and a big square",
+   "Three threaded rods M12, class 8.8, 2 m long, with six nuts, to squeeze and to open the roller",
+   "Six pieces of flat bar 30 × 15 mm, 62 mm long, with a 13 mm hole in the middle, for those rods",
+   "Strap or chain to tie the roller to a post",
+   "Hand pump",
+   "Wire brush",
+   "Grease gun",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "S235 square tube 60 × 60 × 5 mm, 2.2 m. One of 1100 mm and two of 530 mm, measured on the long side. One end of each arm is cut at 45 degrees.",
+   "S235 steel flat bar 60 × 15 mm, 1 m. Two of 270 and two of 175 mm.",
+   "2 × S235 steel flat bar 40 × 15 mm, two pieces of 145 mm",
+   "1 × S235 steel flat bar 50 × 15 mm, 110 mm",
+   "1 × Round steel bar 25 mm, bright drawn, 1150 mm",
+   "10 × S235 round bar 16 mm, ten pieces of 1000 mm",
+   "2 × End disc, cut by laser from 6 mm steel",
+   "2 × Inner disc, cut by laser from 6 mm steel",
+   "2 × Pressing plate, cut by laser from 6 mm steel",
+   "2 × Clevis, cut by laser from 6 mm steel and bent",
+   "16 × Worn wheelbarrow tyre 4.00-8 with its tube, all the same size",
+   "10 × Plain M12 nut, not galvanised",
+   "10 × M12 × 80 bolt, class 8.8, threaded all the way",
+   "2 × Pillow block bearing for a 25 mm shaft (UCP205)",
+   "4 × M12 × 55 bolt, class 8.8",
+   "4 × M12 lock nut",
+   "2 × U-bolt M16 for an 80 mm square tube",
+   "4 × M16 nut",
+   "2 × Hitch pin 16 × 100 mm",
+   "2 × Hitch pin 20 mm, at least 55 mm between head and clip",
+   "4 × Spring clip 4 mm",
+   "1 × Screw link (turnbuckle), flat eyes at most 19 mm wide, about 55 to 80 cm long, rated for a push of 1 tonne or more, or a tractor top link",
+   "1 × Your own seeder, with a frame of 80 mm square tube and a strong lug above it",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ }
 }

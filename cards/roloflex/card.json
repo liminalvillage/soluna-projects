@@ -1,0 +1,118 @@
+{
+ "id": "roloflex",
+ "name": "Flexible crimping roller for beds",
+ "what": "A chain of eight discs that hugs a round bed and crushes the green manure on it.",
+ "by": "L'Atelier Paysan, Eplefpa Haute Alsace",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Roloflex-4039",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Roloflex-4039",
+ "doubts": "lifted fully, the chain leaves no margin at the spring lugs, by our estimate. Set the lift stop at 10 cm, use two steel chains on the road. Not built from this model yet.",
+ "version": "3.5",
+ "category": "food-and-agriculture",
+ "needs": [
+  "a tractor whose hitch lifts 1000 kg",
+  "tall green manure on a raised bed"
+ ],
+ "gives": [
+  "a mulch of green manure that follows the bed"
+ ],
+ "build": {
+  "cost": {
+   "amount": 3699,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1200 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 52,
+   "estimate": true,
+   "note": "7.5 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Roloflex-4039"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 3 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Roloflex-4039"
+  },
+  "size": {
+   "length": 1.9,
+   "width": 1.16,
+   "height": 1.49,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 630,
+   "estimate": true,
+   "note": "As the makers' page says; our 3D model gives 629",
+   "source": "https://www.latelierpaysan.org/Roloflex-4039"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Hoist or crane for 500 kg, four slings of 2 m for the cold frame, shackles, all with a readable tag. Not enough for the finished tool of 630 kg: that takes the tractor's hitch or a hoist for 1000 kg",
+   "Pillar drill with bits of 5, 6, 8, 10, 14, 14.5, 15, 16, 17 and 25 mm",
+   "A welder of 200 A or more, for steel of 15 mm",
+   "Four stands of 75 cm for 300 kg each, two timbers 10 × 10 cm of 1.2 m, and trestles",
+   "A drawn bar of 40 mm, 40 cm long, to line up tubes",
+   "Your own quick-hitch triangle, tractor side, as a jig",
+   "Ratchet strap of 25 mm for stretching the springs",
+   "Torque wrench up to 150 Nm, spanners of 24 mm",
+   "Tractor with a hitch that lifts 1000 kg at its ball ends, or more"
+  ],
+  "parts": [
+   "S235 channel UPN 140 × 60, 6 m. Two of 1580, two of 647, two of 485 (one end at 30 degrees, measured on the tips of the legs) and two of 150 mm. It all comes out of one bar of 6 m, with 25 cm to spare. A bar of 6 m weighs 96 kg: two people, or the hoist.",
+   "S235 channel UPN 80 × 45, 3.3 m. Two of 740 mm from tip to tip, both ends at 33 degrees. Three of 400 and one of 500 mm, square.",
+   "S235 flat bar 100 × 15 mm, 15 m. All 200 mm long. 54 stay as they are, 18 lose one corner. 2.4 kg each. Grinding an edge down to 8 mm is a choice in the plan, not a must. Ours stay blunt: they crush, they must not cut.",
+   "S235 flat bar 60 × 15 mm, 6.5 m, from two bars. One of 645, two of 879.3 (one end at 71 degrees, the other upright), four of 250, three of 80, one of 100, four of 230, two of 100 for C4, two of 130, two of 140, two of 100 for C9 (we grind them to 91), two of 100 for C11, two of 99 mm. Write the letter on each one.",
+   "S235 flat bar 60 × 10 mm, 0.2 m. 150 mm, both ends at 33 degrees.",
+   "S235 square tube 80 × 80 × 4 mm, 0.7 m. Two of 300 mm. Grind the seam inside: the 70 mm tube must slide.",
+   "S235 square tube 70 × 70 × 4 mm, bare steel, 1.7 m. Two of 800 mm. The plan says zinc-plated. We ask for bare steel, because the axle gets welded in.",
+   "S235 drawn round bar 40 mm, 6 m. 28 of 100, 14 of 126, two of 198 and two of 331 mm.",
+   "S235 drawn round bar 25 mm, 0.9 m. Two of 258 and four of 80 mm.",
+   "S235 drawn round bar 14 mm, 0.85 m. Two of 140, two of 169 and two of 80 mm. Page 12 of the plan draws the height pin 16 mm thick. That does not go in its own hole of 15. Page 26 lists 14, and so do we.",
+   "S235 round tube 57 × 8 mm, 0.65 m. Two of 80, four of 59 and two of 80 mm. A 40 mm bar must slide in each: try it.",
+   "Round tube 30 × 2 mm, 0.2 m. Two of 50 mm.",
+   "8 × S235 plate 15 mm, laser cut: disc D3, 500 across, nine slots of 22 × 50, five holes of 40.5",
+   "1 × S235 plate 8 mm, laser cut: hitch plate A2, 317 × 244 mm",
+   "2 × Turned hub E1, 106 outside, 130 long, from page 30 of the plan",
+   "2 × Turned cover ring F1, 100 outside, 15 thick, from page 31. Two of them: the list on page 26 says one",
+   "4 × Weld-on ball end, bore 25.7 mm, 51 wide, bare steel: housing",
+   "4 × The same: its ball",
+   "4 × Ball bearing 6208-2RS, 40 × 80 × 18. The list on page 26 says 6304, that one does not fit the hub or the shaft",
+   "2 × Thrust ball bearing 51208, 40 × 68 × 19",
+   "2 × Weld-on collar 40 × 63 × 18, bare steel",
+   "2 × Pull spring, 40 outside, wire 10, 450 mm between the hooks. Hooks with 14 mm of opening or more. Ask the seller for its stiffness and greatest pull: we need 5000 N or more",
+   "2 × Threaded rod M16, 300 mm, bare steel",
+   "2 × Threaded rod M16, 50 mm, bare steel",
+   "2 × Nut M16, bare steel, for the end of the rod",
+   "2 × Nut M16, bare steel, drilled out to 14.5 as an eye",
+   "4 × Lock nut M16, class 8. Buy four spare ones",
+   "4 × Washer M16, 32 outside",
+   "2 × Wheel with an air tyre, 409 across, 164 wide, bore 25: tyre. It must carry 100 kg or more",
+   "2 × The same: rim and hub",
+   "2 × Washer for a 25 mm axle, 52 outside, 4 thick",
+   "2 × Spring clip 5 mm, 25 × 115",
+   "2 × Spring clip 4 mm, 15 × 70",
+   "2 × Holding chain for the road: steel lifting chain 8 mm, 2 m, with a hook at one end and a shortening hook, working load 1000 kg or more, with a readable tag (ours)",
+   "1 × Steel chain sling, one leg of 1 m, working load 500 kg or more, for the discs (ours)",
+   "1 × Bow shackle, working load 500 kg or more, that goes through the 40 mm middle hole of a disc of 15 mm (ours)",
+   "4 × Edge protector for the frame slings (ours)",
+   "1 × Soft steel wire 2 mm, 2 m, to close the spring hooks (ours)",
+   "8 × Wheel wedges of hard wood, 15 cm high (ours)",
+   "1 × Red paint for the marks on nuts and springs (ours)",
+   "1 × Bearing grease, one small tin",
+   "1 × Plate for the frame: 630 kg. Lift 10 cm. Holding chains on the road. Nobody within 20 m. (ours)",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ },
+ "in_use": {"scene": "Lower it, and the chain takes the shape of the bed", "where": "field", "area": [-150, -360, 150, 700], "floor": -11, "hide": [53, 57, 58, 59, 60, 61, 62, 63, 64, 65], "blocks": [{"box": [-150, 420, -17, 150, 700, -11], "mat": "soil"}], "tractor": {"at": [0, 54, -11], "yaw": 90, "with": 0}, "things": 660}
+}

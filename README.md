@@ -8,11 +8,11 @@ The repository holds the cards only, not the code of the game.
 
 ## What is here
 
-72 farm tools and workshop aids, rebuilt in 3D with building steps and a booklet from the plans of [L'Atelier Paysan](https://www.latelierpaysan.org/) and the groups named on each card.
+78 farm tools and workshop aids, rebuilt in 3D with building steps and a booklet from the plans of [L'Atelier Paysan](https://www.latelierpaysan.org/) and the groups named on each card.
 
 - These are **adaptations**. The original makers have not made, checked or approved them. Each card links the original plan; if the two differ, follow the original.
 - **Nobody has built any of them from these models yet.** They were tested only on a computer. Read the `doubts` on each card, and have someone qualified check a design and its welds before use.
-- The licence of these 72 is [CC BY-NC-SA 3.0 FR](https://creativecommons.org/licenses/by-nc-sa/3.0/fr/): name the makers, no commercial use, and share changes under the same licence.
+- The licence of these 78 is [CC BY-NC-SA 3.0 FR](https://creativecommons.org/licenses/by-nc-sa/3.0/fr/): name the makers, no commercial use, and share changes under the same licence.
 
 And [FarmBot Genesis v1.8](cards/farmbot/), a machine that sows, waters and weeds a raised bed, with 48 building steps made from FarmBot's own open CAD files (CC0). It is an independent adaptation too: FarmBot has not made, checked or approved it, and nobody has built one from this guide yet.
 
@@ -24,7 +24,7 @@ A card is a folder `cards/<id>/`. The id uses only small letters, digits and `-`
 |---|---|
 | `card.json` | The facts: name, maker, licence, links, what it takes to build. Always needed. |
 | `scene.json` | The 3D model with animated build steps, or |
-| `model.glb` | a plain 3D model: glTF binary, in metres, uncompressed, with its textures inside. One of the two is needed. |
+| `model.glb` | a plain 3D model: glTF binary, in metres, uncompressed, with its textures inside. One of the two is needed. With both, the game shows `model.glb` as the finished object and takes the build steps from `scene.json`. |
 | `booklet.pdf` | The building instructions |
 | `posters.png` | The booklet's first and last page side by side, each filling one half of a square picture |
 | `guide.md` | The instructions in words. Always needed. |
@@ -111,7 +111,7 @@ The categories are the [twelve sectors of THEOS](https://www.theos.io/sectors/):
 2. Add the model and the instructions. For a method, copy `template-method/` instead, and add the poster and the instructions.
 3. Open a pull request.
 
-Only add work you may share. Name the designer, link the original, and keep its licence. A project under a non-commercial licence is shown as free to build, and is never offered for purchase or investment.
+Only add work you may share. Name the designer, link the original, and keep its licence. A project under a non-commercial licence is shown as free to build, and is never offered for purchase or investment. The same goes for a design whose makers state no licence: write `no licence` in `licence`, and say what you found.
 
 ## Licence
 

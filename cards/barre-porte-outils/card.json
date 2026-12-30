@@ -1,0 +1,119 @@
+{
+ "id": "barre-porte-outils",
+ "name": "BPO tractor tool bar",
+ "what": "Carries tools behind a tractor on pins. Here it loosens the paths beside a bed.",
+ "by": "L'Atelier Paysan and volunteer farmers",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/BPO-Barre-Porte-Outils",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/BPO-Barre-Porte-Outils",
+ "doubts": "by our estimate a stone can bend the makers' tine holder: 57 kg on one outer tine is the limit. Welds were not tested. Not built from this model yet.",
+ "version": "3.4",
+ "category": "food-and-agriculture",
+ "needs": [
+  "a tractor whose hitch lifts 400 kg",
+  "tools that hang on the bar by pins"
+ ],
+ "gives": [
+  "one bar for many tools",
+  "loosened paths beside a bed"
+ ],
+ "build": {
+  "cost": {
+   "amount": 1129,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kits before VAT, L’Atelier Paysan price list, December 2026: the 2 m bar (470), two holders with three tines (286), two gauge wheels (313) and the stand (60). Pins may cost extra",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 23,
+   "estimate": true,
+   "note": "1.5 days of 7 hours for the bar, as the makers’ page says; holders, wheels and stand add about 1.75 days by their price list",
+   "source": "https://www.latelierpaysan.org/BPO-Barre-Porte-Outils"
+  },
+  "skill": {
+   "level": "easy",
+   "note": "Difficulty 1.5 of 5, as the makers’ page says",
+   "source": "https://www.latelierpaysan.org/BPO-Barre-Porte-Outils"
+  },
+  "size": {
+   "length": 2.06,
+   "width": 1.02,
+   "height": 1.21,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 205,
+   "estimate": true,
+   "note": "By our 3D model, with two tine holders and two wheels; the bare 2 m bar weighs 105 by the plan",
+   "source": "https://www.latelierpaysan.org/BPO-Barre-Porte-Outils"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Laser cutting service with a press brake",
+   "Metal saw that cuts at 33, 45 and 60 degrees",
+   "Pillar drill with bits of 5, 6, 15 and 17 mm, and a 25.2 mm hole saw",
+   "Welder for thick steel, 200 A",
+   "Angle grinder and files",
+   "Heavy vice, to bend the pins",
+   "Gas torch, if the 16 mm bar doesn't bend cold",
+   "Strong clamps and a big square",
+   "A tractor-side quick-hitch triangle, as the jig",
+   "Hoist or crane for 300 kg, with a sling",
+   "Two strong trestles 600 mm high, for 150 kg each or more, with a top about 80 mm wide, and boards and wedges to fill up to 40 mm",
+   "Two planks 30 mm thick, about 300 x 500 mm, to go under the shares",
+   "Four boards 300 x 300 x 20 mm, for parking on soft ground",
+   "Six share covers: 1.2 m of thick hose of about 25 mm, cut in six pieces of 200 mm and slit along one side, and six rubber straps",
+   "Spanners of 17, 19 and 22 mm, and a torque wrench",
+   "A second person for the lifting",
+   "Thick gloves and safety shoes",
+   "Eye and ear protection, and a welding mask",
+   "Front weights for your tractor, if it needs them",
+   "Fire extinguisher"
+  ],
+  "parts": [
+   "2 × Beam plate, cut by laser from 12 mm S235 steel, 2000 × 146.5 mm (A5)",
+   "1 × Beam web, cut by laser from 10 mm S235 steel, 1960 mm (A6)",
+   "9 × Side plate, cut by laser from 10 mm S235 steel, 118 × 118 mm (A7)",
+   "1 × Inner plate of the hitch, cut by laser from 8 mm S235 steel (A3)",
+   "5 × Beam holder (cavalier BPO), cut by laser from 10 mm S235 steel, 134 mm wide, then bent",
+   "UPN 80 × 45 channel, S235 steel, 1.5 m. One of 740 and one of 723.3 mm from tip to tip, all ends at 33 degrees.",
+   "S235 square tube 80 × 80 × 6 mm, 0.7 m. Two of 340 mm.",
+   "S235 square tube 60 × 60 × 6 mm, 0.8 m. Two of 300 and one of 160 mm.",
+   "S235 square tube 60 × 60 × 5 mm, 0.65 m. Two of 300 mm.",
+   "S235 square tube 45 × 45 × 4 mm, 2.9 m. Two of 600, one of 450 and two of 596 mm on the long side, both their ends at 45 degrees.",
+   "S235 flat bar 50 × 15 mm, 5.3 m. Four of 500 with one end at 60 degrees, four of 470, two of 350, two of 220 and two of 90 mm.",
+   "S235 flat bar 50 × 10 mm, 0.3 m. Two of 145 mm.",
+   "S235 flat bar 60 × 10 mm, 150 mm. One of 150 mm on the long side, both ends at 33 degrees.",
+   "10 × Bright round bar 16 mm, 321.5 mm",
+   "3 × Bright round bar 14 mm, 170 mm",
+   "2 × Bright round bar 25 mm, 175 mm (H2)",
+   "10 × Large M16 washer, plain steel, not galvanised",
+   "13 × Spring clip 4 mm, 15 × 70 mm: 3 from the plans, 10 ours",
+   "6 × S-shaped spring tine 32 × 10 mm, holes of 11 and 13 mm",
+   "6 × L-shaped tine clamp for a flat bar 50 × 15 mm",
+   "6 × M12 × 55 bolt, class 8.8",
+   "6 × M12 lock nut",
+   "6 × Duck-foot hoe share 105 mm",
+   "6 × M10 × 35 bolt, class 8.8, threaded all the way",
+   "6 × M10 lock nut",
+   "2 × Wheel 320 mm high, about 100 mm wide, bearings for a 25 mm axle, for 150 kg or more",
+   "2 × The rim and hub of that wheel",
+   "4 × Extra wide M24 washer, 25.5 mm hole, plain steel",
+   "2 × Split pin 5 × 80 mm",
+   "2 × M14 × 40 screw, threaded all the way",
+   "2 × Plain M14 nut, not galvanised",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ },
+ "in_use": {"scene": "Loosening the paths beside a bed", "where": "field", "area": [-125, -197, 125, 700], "blocks": [{"box": [-125, 225, -11, 125, 700, 0], "mat": "soil"}], "tractor": {"at": [0, 62, 0], "yaw": 90, "with": 0}, "things": 427}
+}

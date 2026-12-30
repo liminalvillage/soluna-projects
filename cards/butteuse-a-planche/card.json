@@ -8,7 +8,6 @@
  "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
  "source": "https://www.latelierpaysan.org/Butteuse-a-planche",
  "doubts": "nothing gives way at a stump, only friction holds the arms, and welds and screws are not tested. Weigh your tractor's front axle. Not built from this model yet.",
- "category": "food-and-agriculture",
  "version": "5.5",
  "needs": [
   "a tractor with a three-point hitch",
@@ -18,6 +17,7 @@
   "a raised bed 1.2 m wide",
   "weeded wheel paths"
  ],
+ "category": "food-and-agriculture",
  "build": {
   "cost": {
    "amount": 3264,
@@ -137,5 +137,5 @@
    "Metal primer and paint"
   ]
  },
- "in_use": {"scene": "First pass: open the ground", "where": "field", "area": [-150, -620, 150, 310], "part": 0.88, "hide": [291, 292, 295], "blocks": [{"box": [-150, -620, -8.7, 150, 310, -0.7], "mat": "soil"}], "tractor": {"at": [0, 14, 0], "yaw": -90, "with": 231}, "things": 296}
+ "in_use": {"scene": "First pass: open the ground", "where": "field", "area": [-150, -620, 150, 310], "part": 0.88, "hide": [1, 2, 291, 292, 295], "blocks": [{"box": [-150, -620, -8.7, 150, 310, -0.7], "mat": "soil"}], "tractor": {"at": [0, 14, 0], "yaw": -90, "with": 231}, "things": 296}
 }

@@ -70,5 +70,5 @@
    "two black M8 x 20 bolts"
   ]
  },
- "in_use": {"scene": "Pick with both hands", "where": "garden", "area": [-456, -96, 410, 269], "part": 0.71, "people": [{"does": "walk", "at": [-192, 0, 0], "yaw": 0, "with": 0, "hands": [[-168, -14, 91], [-168, 14, 91]]}], "things": 150, "bed": [-222, -115, 123, 115], "round": {"about": [-90.0, 16.5], "yaw": 0.0, "turn": 70.0, "run": [-141, 275]}}
+ "in_use": {"scene": "Pick with both hands", "where": "garden", "area": [-456, -96, 410, 269], "hide": [23], "part": 0.71, "people": [{"does": "walk", "at": [-192, 0, 0], "yaw": 0, "with": 0, "hands": [[-168, -14, 91], [-168, 14, 91]]}], "things": 150, "bed": [-222, -115, 123, 115], "round": {"about": [-90.0, 16.5], "yaw": 0.0, "turn": 70.0, "run": [-141, 275]}}
 }

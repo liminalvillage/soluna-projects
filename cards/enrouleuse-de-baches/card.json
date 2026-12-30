@@ -84,5 +84,5 @@
    "four clip pins 10 x 50"
   ]
  },
- "in_use": {"scene": "Wind up a ground tarp", "where": "garden", "area": [-262, -90, 125, 250], "blocks": [{"box": [-262, -90, -14.5, 125, 250, -6.5], "mat": "soil"}, {"box": [48, -90, -9, 125, 250, -0.5], "mat": "soil"}], "people": [{"does": "stand", "at": [82, -10, 0], "yaw": 180, "holds": 98, "hands": [[44, -10, 113]]}], "things": 141}
+ "in_use": {"scene": "Wind up a ground tarp", "where": "garden", "area": [-262, -90, 125, 250], "hide": [140], "blocks": [{"box": [-262, -90, -14.5, 125, 250, -6.5], "mat": "soil"}, {"box": [48, -90, -9, 125, 250, -0.5], "mat": "soil"}], "people": [{"does": "stand", "at": [82, -10, 0], "yaw": 180, "holds": 98, "hands": [[44, -10, 113]]}], "things": 141}
 }

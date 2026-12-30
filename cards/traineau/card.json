@@ -86,5 +86,5 @@
    "Zinc-free metal primer and paint"
   ]
  },
- "in_use": {"scene": "Bring the harvest in", "where": "garden", "area": [-308, -237, 575, 377], "people": [{"does": "walk", "at": [136, 0, 0], "yaw": 0, "with": 918, "hands": [[119, -33, 75], [119, 33, 75]]}], "things": 1043, "bed": [-245, -170, 395, 170], "round": {"about": [38.2, -0.0], "yaw": 0.0, "turn": 70.0, "run": [0, 190]}}
+ "in_use": {"scene": "Bring the harvest in", "where": "field", "area": [-240, -105, 240, 105], "hide": [1040, 1041, 1042], "blocks": [{"box": [-240, -105, -8.7, 240, 105, -0.7], "mat": "soil"}], "tractor": {"at": [20, 0, 0], "yaw": 0, "with": 918}, "pulled_by": "horse", "things": 1043}
 }

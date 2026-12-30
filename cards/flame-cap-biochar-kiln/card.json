@@ -1,0 +1,52 @@
+{
+ "id": "flame-cap-biochar-kiln",
+ "name": "Flame-cap biochar kiln",
+ "what": "An open steel tray that turns branches into biochar, which keeps carbon in the soil.",
+ "by": "Wilson Biochar and South Umpqua Rural Community Partnership (Oregon Kiln)",
+ "stage": "proven",
+ "licence": "Drawings free to share with attribution; no licence for selling is stated",
+ "source": "https://nfs.unl.edu/sites/unl.edu.ianr.nebraska-forest-service/files/media/file/UBET%20Biochar%20Kiln%20Drawingsv2.pdf",
+ "plan": "https://nfs.unl.edu/sites/unl.edu.ianr.nebraska-forest-service/files/media/file/UBET%20Biochar%20Kiln%20Drawingsv2.pdf",
+ "needs": [
+  "dry branches",
+  "plenty of water to quench",
+  "a permit to burn"
+ ],
+ "gives": [
+  "biochar for soil and compost",
+  "less fuel for wildfires"
+ ],
+ "build": {
+  "cost": {
+   "amount": 700,
+   "currency": "USD",
+   "estimate": true,
+   "note": "Price of 2017"
+  },
+  "size": {
+   "length": 1.88,
+   "width": 1.63,
+   "height": 0.6,
+   "note": "Measured in our 3D model with handles. Top 5 × 5 ft, bottom 4 × 4 ft, sides 2 ft; we worked out the slope from the sheet sizes"
+  },
+  "skill": {
+   "level": "medium"
+  },
+  "tools": [
+   "Welder",
+   "Plasma cutter or grinder",
+   "Press brake, or a shop that bends the sheet",
+   "Drill",
+   "Welding helmet and gloves"
+  ],
+  "parts": [
+   "1 × steel sheet 14 gauge (about 1.9 mm), 5 × 8 ft, for the floor and two sides",
+   "2 × steel sheet 14 gauge, 5 × 2 ft, for the other sides",
+   "4 × angle iron 2 × 2 × ¼ inch, 5 ft 6 in long, for the rim",
+   "4 × round bar ⅝ inch, 24 inch long, for the handles",
+   "1 × pipe coupling 1½ inch with plug, for the drain"
+  ]
+ },
+ "doubts": "Nobody has built it from our guide yet.",
+ "category": "climate-change-intensity"
+}

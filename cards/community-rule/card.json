@@ -1,0 +1,22 @@
+{
+ "id": "community-rule",
+ "kind": "method",
+ "name": "CommunityRule",
+ "what": "Templates that help a group write down, in one page, how it governs itself.",
+ "by": "Media Economies Design Lab, University of Colorado Boulder",
+ "stage": "proven",
+ "licence": "CC BY-SA 4.0",
+ "source": "https://communityrule.info/",
+ "plan": "https://communityrule.info/",
+ "needs": [
+  "one meeting",
+  "someone to write"
+ ],
+ "gives": [
+  "a one-page rule everyone can read"
+ ],
+ "category": "governance-and-institutions",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/community-rule"
+}

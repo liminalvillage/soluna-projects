@@ -1,0 +1,27 @@
+{
+ "id": "miyawaki-forest",
+ "kind": "method",
+ "name": "Miyawaki mini forest",
+ "what": "A dense forest of local species on a small plot, planted in a day by many hands.",
+ "by": "Akira Miyawaki",
+ "stage": "proven",
+ "licence": "The method is free to use; the IVN handbook is © IVN, with no licence to reuse it. Our guide and poster: CC BY-SA 4.0",
+ "source": "https://www.sugiproject.com/blog/the-miyawaki-method-step-by-step",
+ "plan": "https://www.sugiproject.com/blog/the-miyawaki-method-step-by-step",
+ "needs": [
+  "about 200 m² of land",
+  "about 600 young native trees",
+  "compost and straw",
+  "water in the first years"
+ ],
+ "gives": [
+  "habitat",
+  "shade and cooler air",
+  "soil that holds water"
+ ],
+ "doubts": "Use native species only, and get the landowner’s permission. Check for pipes and cables before loosening the soil. “Tiny Forest” is a trademark of IVN, so call it a mini forest.",
+ "category": "ecosystem-services",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/miyawaki-forest"
+}

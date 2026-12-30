@@ -1,0 +1,27 @@
+{
+ "id": "beaver-dam-analogue",
+ "kind": "method",
+ "name": "Beaver dam analogue",
+ "what": "Small hand-built dams of posts and branches that bring a cut-down stream back to its wetland.",
+ "by": "Low-tech, process-based stream restoration practitioners",
+ "stage": "proven",
+ "licence": "CC BY 4.0",
+ "source": "https://modelwatershed.idaho.gov/wp-content/uploads/2024/04/BDA_PAL_Utah.pdf",
+ "plan": "https://modelwatershed.idaho.gov/wp-content/uploads/2024/04/BDA_PAL_Utah.pdf",
+ "needs": [
+  "a small stream",
+  "a permit",
+  "untreated posts and willow branches",
+  "a group of hands"
+ ],
+ "gives": [
+  "ponds and wetland",
+  "higher groundwater",
+  "habitat for fish, birds and beavers"
+ ],
+ "doubts": "Working in a stream almost always needs a permit. A dam can flood land or block fish if it is badly placed: plan it with a local river specialist.",
+ "category": "ecosystem-services",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/beaver-dam-analogue"
+}

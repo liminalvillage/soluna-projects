@@ -1,0 +1,58 @@
+{
+ "id": "biosand-filter",
+ "name": "Biosand water filter",
+ "what": "A concrete box of sand that cleans drinking water, with no electricity.",
+ "by": "CAWST",
+ "stage": "proven",
+ "licence": "CC BY 3.0",
+ "source": "https://washresources.cawst.org/en/resources/b6be2637/biosand-filter-construction-manual",
+ "plan": "https://washresources.cawst.org/en/resources/b6be2637/biosand-filter-construction-manual",
+ "needs": [
+  "a steel mould",
+  "cement, sand and gravel",
+  "water every day"
+ ],
+ "gives": [
+  "up to 24 litres of filtered water per hour of flow"
+ ],
+ "doubts": "Always disinfect the filtered water before drinking: the filter does not catch every germ, and it does not remove salt, arsenic or chemicals. Nobody has built it from our guide yet, and the proportions of our model are partly estimated, so build from the original manual.",
+ "build": {
+  "size": {
+   "height": 0.98,
+   "length": 0.41,
+   "width": 0.32,
+   "note": "Measured in our 3D model, with lid and spout. The box is 94 cm high as in the manual; its length and width are our estimate"
+  },
+  "weight": {
+   "amount": 140,
+   "estimate": true,
+   "note": "About 95 kg of concrete and 45 kg of sand"
+  },
+  "skill": {
+   "level": "medium"
+  },
+  "hours": {
+   "amount": 8,
+   "estimate": true,
+   "note": "Our estimate, plus 5 to 7 days of curing"
+  },
+  "tools": [
+   "Steel mould",
+   "Sieves of 12, 6 and 0.7 mm",
+   "Shovels and buckets",
+   "Spanners",
+   "Level",
+   "Mallet"
+  ],
+  "parts": [
+   "Cement, sand, 6 mm gravel and 12 mm gravel in parts 1 : 2 : 1 : 1",
+   "1 × outlet tube",
+   "1 × diffuser plate",
+   "1 × lid",
+   "Washed drainage gravel up to 12 mm, a 5 cm layer",
+   "Washed separating gravel up to 6 mm, a 5 cm layer",
+   "Washed sand up to 0.7 mm, about 45 kg"
+  ]
+ },
+ "category": "water-availability"
+}

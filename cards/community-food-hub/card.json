@@ -1,0 +1,27 @@
+{
+ "id": "community-food-hub",
+ "kind": "method",
+ "name": "Community food hub",
+ "what": "Many small growers sell through one shared shop with one pick-up day.",
+ "by": "Open Food Network",
+ "stage": "proven",
+ "licence": "Software AGPL-3.0; the user guide states no licence. Our guide and poster: CC BY-SA 4.0",
+ "source": "https://guide.openfoodnetwork.org/quick-start-guides/multi-producers-shop-hub-quick-setup-guide",
+ "plan": "https://guide.openfoodnetwork.org/quick-start-guides/multi-producers-shop-hub-quick-setup-guide",
+ "needs": [
+  "3 or more growers",
+  "a pick-up place",
+  "one coordinator",
+  "an internet connection"
+ ],
+ "gives": [
+  "fresh local food",
+  "a fair price for growers",
+  "harvest without waste"
+ ],
+ "doubts": "Food safety, tax and trading rules apply. Ask your local authority before the first sale.",
+ "category": "business-and-trade",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/community-food-hub"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "corsi-rosenthal-box",
+ "name": "Corsi-Rosenthal air cleaner",
+ "what": "Four filters and a box fan that take smoke, dust and viruses out of the air of a room.",
+ "by": "Richard Corsi and Jim Rosenthal",
+ "stage": "proven",
+ "licence": "The design is shared freely but states no licence. Our guide: CC BY-SA 4.0",
+ "source": "https://engineering.ucdavis.edu/news/science-action-how-build-corsi-rosenthal-box",
+ "plan": "https://engineering.ucdavis.edu/news/science-action-how-build-corsi-rosenthal-box",
+ "needs": [
+  "electricity",
+  "new filters about every 6 months"
+ ],
+ "gives": [
+  "cleaner air in a classroom or home"
+ ],
+ "build": {
+  "cost": {
+   "amount": 100,
+   "currency": "USD",
+   "estimate": true,
+   "note": "Sources give 50 to 150 dollars"
+  },
+  "hours": {
+   "amount": 0.5,
+   "estimate": true,
+   "note": "Sources give 15 minutes to 1 hour"
+  },
+  "size": {
+   "length": 0.56,
+   "width": 0.56,
+   "height": 0.62,
+   "note": "Measured in our 3D model"
+  },
+  "skill": {
+   "level": "easy"
+  },
+  "tools": [
+   "Box cutter",
+   "Marker",
+   "Ruler"
+  ],
+  "parts": [
+   "4 × MERV 13 filter, 20 × 20 × 2 inch (Europe: ePM1 50% or better, about 50 × 50 cm)",
+   "1 × box fan, 20 inch",
+   "1 × cardboard square, 20 × 20 inch, for the base",
+   "1 × cardboard ring for the fan",
+   "1 × roll of duct tape"
+  ]
+ },
+ "doubts": "Nobody has built it from our guide yet.",
+ "category": "health-and-wellbeing"
+}

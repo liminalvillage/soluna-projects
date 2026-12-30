@@ -1,0 +1,59 @@
+{
+ "id": "precious-plastic-shredder",
+ "name": "Precious Plastic shredder",
+ "what": "A machine that cuts waste plastic into flakes for new products.",
+ "by": "Precious Plastic",
+ "stage": "proven",
+ "licence": "Precious Plastic states CC BY-SA 4.0, the Open Hardware Observatory a non-commercial licence, so no licence for selling is confirmed",
+ "source": "https://preciousplastic.com/solutions/machines/basic",
+ "plan": "https://preciousplastic.com/solutions/machines/basic",
+ "needs": [
+  "clean, sorted plastic",
+  "electricity",
+  "a metal workshop"
+ ],
+ "gives": [
+  "plastic flakes, ready to press or extrude"
+ ],
+ "build": {
+  "cost": {
+   "amount": 1100,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Material, figure from Precious Plastic",
+   "source": "https://preciousplastic.com/solutions/machines/basic"
+  },
+  "size": {
+   "length": 0.62,
+   "width": 0.45,
+   "height": 1.2,
+   "note": "Measured in our 3D model with the switch box. Precious Plastic gives 60 × 30 × 120 cm for the machine"
+  },
+  "weight": {
+   "amount": 150,
+   "estimate": true,
+   "note": "From Precious Plastic"
+  },
+  "skill": {
+   "level": "hard"
+  },
+  "tools": [
+   "Welder",
+   "Laser cutter, or a shop that cuts the blades",
+   "Drill press",
+   "Angle grinder",
+   "Spanners"
+  ],
+  "parts": [
+   "Laser-cut blades, spacers and side plates. Our model has 14 moving blades, 13 spacers and 13 large fixed blades",
+   "1 × six-sided shaft 27 mm, and 2 × flange bearing",
+   "1 × geared motor 2.2 kW, about 70 turns a minute",
+   "1 × coupling",
+   "Square steel tube 30 × 30 × 3 mm for the frame",
+   "1 × hopper and 1 × sieve",
+   "1 × switch box with motor protection and emergency stop"
+  ]
+ },
+ "doubts": "Nobody has built it from our guide yet.",
+ "category": "energy-and-earth-resources"
+}

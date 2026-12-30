@@ -1,0 +1,25 @@
+{
+ "id": "world-cafe",
+ "kind": "method",
+ "name": "World Café",
+ "what": "A large group thinks together in small, rotating table conversations.",
+ "by": "The World Café Community Foundation",
+ "stage": "proven",
+ "licence": "CC BY 4.0",
+ "source": "https://theworldcafe.com/key-concepts-resources/world-cafe-method/",
+ "plan": "https://theworldcafe.com/key-concepts-resources/world-cafe-method/",
+ "needs": [
+  "round tables for four",
+  "paper and pens",
+  "a question that matters",
+  "about 2 hours"
+ ],
+ "gives": [
+  "ideas from everyone in the room",
+  "a shared picture"
+ ],
+ "category": "cultural-values-and-worldviews",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/world-cafe"
+}

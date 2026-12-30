@@ -1,0 +1,44 @@
+{
+ "id": "hexayurt",
+ "name": "Hexayurt",
+ "what": "A quick shelter from 12 standard boards, with no waste.",
+ "by": "Vinay Gupta and the Hexayurt Project",
+ "stage": "proven",
+ "licence": "Public domain",
+ "source": "https://hexayurt.com/index.old.html",
+ "plan": "https://hexayurt.com/index.old.html",
+ "needs": [
+  "12 boards of 1.22 × 2.44 m",
+  "flat ground of 6 × 6 m",
+  "4 people"
+ ],
+ "gives": [
+  "a shelter of about 15 m²"
+ ],
+ "doubts": "The original page gives a price under 100 dollars, which is old. Boards, wind and fire risk differ everywhere: check them before anyone sleeps in it. Nobody has built it from our guide yet.",
+ "build": {
+  "size": {
+   "length": 4.88,
+   "width": 4.23,
+   "height": 2.44,
+   "note": "Our calculation from 8 ft boards: 4 ft walls and a roof that rises about 4 ft"
+  },
+  "skill": {
+   "level": "easy"
+  },
+  "tools": [
+   "Saw or knife for the board",
+   "Straight edge and pencil",
+   "Tape measure",
+   "Ladder",
+   "Gloves and dust mask"
+  ],
+  "parts": [
+   "12 × board 1.22 × 2.44 m (4 × 8 ft): 6 for the walls, 6 for the roof",
+   "Strong tape or screwed joints for all seams",
+   "Rope and ground anchors",
+   "1 × groundsheet"
+  ]
+ },
+ "category": "habitat-and-infrastructure"
+}

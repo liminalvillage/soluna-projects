@@ -1,0 +1,58 @@
+{
+ "id": "hydraulic-ram-pump",
+ "name": "Hydraulic ram pump",
+ "what": "A pump that lifts stream water uphill with only the force of falling water.",
+ "doubts": "The exact places of the gauge and the small fittings are our own reading. Follow the figures of the original plan. Nobody has built it from our guide yet.",
+ "by": "Clemson University Cooperative Extension",
+ "stage": "proven",
+ "licence": "The plan is © Clemson University, with no licence to reuse it, so we only link to it. Our guide: CC BY-SA 4.0",
+ "source": "https://lgpress.clemson.edu/publication/homemade-hydraulic-ram-pump-for-livestock-water/",
+ "plan": "https://lgpress.clemson.edu/publication/homemade-hydraulic-ram-pump-for-livestock-water/",
+ "needs": [
+  "a stream or spring with a fall",
+  "permission to take water"
+ ],
+ "gives": [
+  "water uphill, day and night, with no fuel"
+ ],
+ "build": {
+  "cost": {
+   "amount": 175,
+   "currency": "USD",
+   "estimate": true,
+   "note": "The source gives 150 to 200 dollars",
+   "source": "https://lgpress.clemson.edu/publication/homemade-hydraulic-ram-pump-for-livestock-water/"
+  },
+  "size": {
+   "length": 0.82,
+   "width": 0.26,
+   "height": 0.98,
+   "note": "Measured in our 3D model, the pump on its base without the long pipes"
+  },
+  "skill": {
+   "level": "medium"
+  },
+  "hours": {
+   "amount": 6,
+   "estimate": true,
+   "note": "Our estimate, without laying the pipes"
+  },
+  "tools": [
+   "Pipe wrenches",
+   "PVC saw",
+   "Thread tape",
+   "PVC primer and cement",
+   "Bicycle pump"
+  ],
+  "parts": [
+   "1 × swing check valve 1¼ inch, the waste valve",
+   "1 × spring check valve 1¼ inch",
+   "1 × PVC pipe 4 × 24 inch with caps, the air chamber",
+   "1 × bicycle inner tube, partly inflated, inside the chamber",
+   "Tees, elbows, unions and ball valves",
+   "1 × pressure gauge",
+   "Rigid drive pipe and delivery hose"
+  ]
+ },
+ "category": "water-availability"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "solar-box-cooker",
+ "name": "Solar box cooker",
+ "what": "An oven of two cardboard boxes and foil that cooks with sunlight.",
+ "by": "Tom Sponheim and Mark Aalfs, 1990",
+ "stage": "proven",
+ "licence": "The plan states no licence. Our guide: CC BY-SA 4.0",
+ "source": "https://solarcooking.fandom.com/wiki/Minimum_Solar_Box_Cooker",
+ "plan": "https://solarcooking.fandom.com/wiki/Minimum_Solar_Box_Cooker",
+ "needs": [
+  "two cardboard boxes",
+  "aluminium foil",
+  "sunshine"
+ ],
+ "gives": [
+  "hot food without fuel or smoke"
+ ],
+ "build": {
+  "size": {
+   "length": 0.51,
+   "width": 0.49,
+   "height": 0.64,
+   "note": "Measured in our 3D model with the reflector open. Inner box 38 × 38 cm, the smallest size. The height depends on your pot"
+  },
+  "skill": {
+   "level": "easy"
+  },
+  "hours": {
+   "amount": 2,
+   "estimate": true,
+   "note": "Our estimate"
+  },
+  "tools": [
+   "Knife or scissors",
+   "Ruler and pencil",
+   "Brush"
+  ],
+  "parts": [
+   "1 × inner cardboard box, at least 38 × 38 cm",
+   "1 × outer cardboard box, at least 1.5 cm larger on each side",
+   "1 × cardboard sheet for the lid",
+   "Aluminium foil",
+   "Water-based glue",
+   "Flat black, non-toxic paint",
+   "1 × large oven bag, about 47.5 × 58.5 cm",
+   "30 cm of stiff wire",
+   "Newspaper"
+  ]
+ },
+ "doubts": "Nobody has built it from our guide yet.",
+ "category": "energy-and-earth-resources"
+}

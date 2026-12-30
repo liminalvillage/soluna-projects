@@ -1,0 +1,51 @@
+{
+ "id": "long-andre-cargo-bike",
+ "name": "Long André cargo bike",
+ "what": "A long steel bike with a load bed in front, built from open drawings.",
+ "by": "Long André project, documented on Open Hardware Observatory",
+ "stage": "proven",
+ "licence": "The Open Hardware Observatory states CC BY-SA 4.0, the author’s own page a non-commercial licence, so no licence for selling is confirmed",
+ "source": "https://en.oho.wiki/wiki/Long_Andre_cargo_bike",
+ "plan": "https://en.oho.wiki/wiki/Long_Andre_cargo_bike",
+ "needs": [
+  "steel tube",
+  "bike parts",
+  "a frame welder"
+ ],
+ "gives": [
+  "deliveries without a van"
+ ],
+ "doubts": "The plans give no maximum load, and the tube positions in our model are simplified. Have an experienced frame builder check the welds before anyone rides it. Nobody has built it from our guide yet.",
+ "build": {
+  "size": {
+   "length": 2.8,
+   "width": 0.69,
+   "height": 1.06,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 45,
+   "estimate": true,
+   "note": "The source gives 40 to 50 kg"
+  },
+  "skill": {
+   "level": "hard"
+  },
+  "tools": [
+   "Welder",
+   "Tube notcher or files",
+   "Chop saw",
+   "Frame jig",
+   "Bike tools"
+  ],
+  "parts": [
+   "Steel tube, cut to the drawing. The main tube is 40 × 40 mm",
+   "1 × wheel 26 inch, rear",
+   "1 × wheel 20 inch, front",
+   "Fork, steering rod and joints",
+   "Brakes, drivetrain, saddle and handlebar",
+   "Board for the load bed"
+  ]
+ },
+ "category": "business-and-trade"
+}

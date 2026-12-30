@@ -1,0 +1,49 @@
+{
+ "id": "glia-stethoscope",
+ "name": "Glia stethoscope",
+ "what": "A 3D-printed stethoscope, tested against a leading brand.",
+ "by": "Glia",
+ "stage": "proven",
+ "licence": "TAPR Open Hardware License",
+ "source": "https://github.com/GliaX/Stethoscope",
+ "plan": "https://github.com/GliaX/Stethoscope",
+ "needs": [
+  "a 3D printer",
+  "silicone tube"
+ ],
+ "gives": [
+  "a working stethoscope for a few dollars"
+ ],
+ "doubts": "It is a medical device. The rules for using or selling it differ from country to country, and a health worker should check each one. Nobody has built it from our guide yet.",
+ "build": {
+  "size": {
+   "length": 0.53,
+   "width": 0.22,
+   "height": 0.02,
+   "note": "Measured in our 3D model, lying flat"
+  },
+  "cost": {
+   "amount": 5,
+   "currency": "USD",
+   "estimate": true,
+   "note": "Parts cost of about 2 to 5 dollars"
+  },
+  "skill": {
+   "level": "easy"
+  },
+  "tools": [
+   "3D printer",
+   "Knife",
+   "Scissors"
+  ],
+  "parts": [
+   "PETG or ABS filament",
+   "Printed parts: head, 2 ear tubes, Y-piece, spring and ring",
+   "50 cm of silicone tube, 8 mm inside and 13 mm outside",
+   "2 × 10 cm of silicone tube, 4 mm inside and 8 mm outside",
+   "1 × diaphragm, 40 mm, cut from plastic sheet of about 0.35 mm",
+   "1 pair of ear tips"
+  ]
+ },
+ "category": "health-and-wellbeing"
+}

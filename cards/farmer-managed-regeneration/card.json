@@ -1,0 +1,25 @@
+{
+ "id": "farmer-managed-regeneration",
+ "kind": "method",
+ "name": "Farmer managed natural regeneration",
+ "what": "Regrow trees on farmland from living stumps and roots, by choosing and pruning shoots.",
+ "by": "Farmers in Niger with Tony Rinaudo; manual by World Vision Australia",
+ "stage": "proven",
+ "licence": "The method is free to use; the manual is © World Vision Australia, with no licence to change it. Our guide and poster: CC BY-SA 4.0",
+ "source": "https://fmnrhub.com.au/wp-content/uploads/2025/09/FMNR-Manual-2025.pdf",
+ "plan": "https://fmnrhub.com.au/wp-content/uploads/2025/09/FMNR-Manual-2025.pdf",
+ "needs": [
+  "land with living stumps or roots",
+  "a sharp knife or saw",
+  "agreement with neighbours and herders"
+ ],
+ "gives": [
+  "trees without planting",
+  "firewood and fodder",
+  "shade and better soil"
+ ],
+ "category": "climate-change-intensity",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/farmer-managed-regeneration"
+}

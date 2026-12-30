@@ -1,0 +1,23 @@
+{
+ "id": "consent-decision-making",
+ "kind": "method",
+ "name": "Consent decision-making",
+ "what": "A nine-step way for a group to decide: go ahead when nobody has a reasoned objection.",
+ "by": "Bernhard Bockelbrink, James Priest and Liliana David (Sociocracy 3.0)",
+ "stage": "proven",
+ "licence": "CC BY-SA 4.0",
+ "source": "https://patterns.sociocracy30.org/consent-decision-making.html",
+ "plan": "https://patterns.sociocracy30.org/consent-decision-making.html",
+ "needs": [
+  "a written proposal",
+  "someone to guide the round"
+ ],
+ "gives": [
+  "decisions people stand behind",
+  "proposals improved by objections"
+ ],
+ "category": "governance-and-institutions",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/consent-decision-making"
+}

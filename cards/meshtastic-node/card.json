@@ -1,0 +1,47 @@
+{
+ "id": "meshtastic-node",
+ "name": "Meshtastic radio node",
+ "what": "A pocket radio that sends text messages from node to node, with no phone network.",
+ "by": "Meshtastic community",
+ "stage": "proven",
+ "licence": "Firmware GPL-3.0",
+ "source": "https://meshtastic.org",
+ "plan": "https://meshtastic.org/docs/getting-started/",
+ "needs": [
+  "a LoRa board for your region",
+  "a battery or USB power",
+  "a phone or computer"
+ ],
+ "gives": [
+  "text messages without internet",
+  "a network that works in a blackout"
+ ],
+ "build": {
+  "size": {
+   "length": 0.037,
+   "width": 0.023,
+   "height": 0.176,
+   "note": "Measured in our 3D model with antenna. The case is our own drawing"
+  },
+  "hours": {
+   "amount": 1,
+   "estimate": true,
+   "note": "For a first node, our estimate"
+  },
+  "skill": {
+   "level": "easy"
+  },
+  "tools": [
+   "Computer with Chrome or Edge",
+   "USB data cable"
+  ],
+  "parts": [
+   "1 × Heltec V3 or another supported LoRa board, for the frequency of your region",
+   "1 × matching antenna",
+   "1 × battery that fits the board, optional",
+   "1 × case, bought or 3D printed"
+  ]
+ },
+ "doubts": "Nobody has built it from our guide yet.",
+ "category": "community-and-resilience"
+}

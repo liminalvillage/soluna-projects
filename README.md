@@ -16,6 +16,12 @@ The repository holds the cards only, not the code of the game.
 
 And [FarmBot Genesis v1.8](cards/farmbot/), a machine that sows, waters and weeds a raised bed, with 48 building steps made from FarmBot's own open CAD files (CC0). It is an independent adaptation too: FarmBot has not made, checked or approved it, and nobody has built one from this guide yet.
 
+And 23 open solutions for the twelve sectors of THEOS: 12 things to build, from a solar cooker to a timber block house, and 11 methods, such as consent decision-making or a mini forest, each with its poster.
+
+- Our models, building steps and most of the posters are our own work after the sources on each card. The makers have not checked or approved them, and nobody has built any of them from these guides yet. Read the `doubts` first.
+- The posters are CC BY-SA 4.0, by whoever `poster_by` names.
+- Where a maker states no clear licence for selling, the card says so, and the thing is shown as free to build only.
+
 ## A card
 
 A card is a folder `cards/<id>/`. The id uses only small letters, digits and `-`.

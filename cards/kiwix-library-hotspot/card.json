@@ -1,0 +1,45 @@
+{
+ "id": "kiwix-library-hotspot",
+ "name": "Offline library hotspot",
+ "what": "A small box that gives Wikipedia, books and lessons over Wi-Fi, with no internet.",
+ "by": "Kiwix",
+ "stage": "proven",
+ "licence": "Software GPL-3.0; each library has its own licence",
+ "source": "https://github.com/offspot/imager-service",
+ "plan": "https://hub.kiwix.org/weblog/2024/08/hotspot-imager-3-0-is-out/",
+ "needs": [
+  "a Raspberry Pi 3B+, 4, 5 or 400",
+  "a microSD card",
+  "internet once, to load the library"
+ ],
+ "gives": [
+  "a free library for a school, village or ship"
+ ],
+ "build": {
+  "size": {
+   "length": 0.096,
+   "width": 0.066,
+   "height": 0.03,
+   "note": "Measured in our 3D model. The case is our own drawing"
+  },
+  "skill": {
+   "level": "easy"
+  },
+  "hours": {
+   "amount": 2,
+   "estimate": true,
+   "note": "Our estimate, plus the download"
+  },
+  "tools": [
+   "Computer with a card reader"
+  ],
+  "parts": [
+   "1 × Raspberry Pi 3B+, 4, 5 or 400",
+   "1 × power supply for that model",
+   "1 × microSD card, large enough for the library you choose",
+   "1 × case"
+  ]
+ },
+ "doubts": "Nobody has built it from our guide yet.",
+ "category": "cultural-values-and-worldviews"
+}

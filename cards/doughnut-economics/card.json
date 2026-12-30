@@ -1,0 +1,22 @@
+{
+ "id": "doughnut-economics",
+ "kind": "method",
+ "name": "Doughnut Economics",
+ "what": "A compass for a place: meet everyone’s needs within the limits of the living planet.",
+ "by": "Kate Raworth and Doughnut Economics Action Lab",
+ "stage": "proven",
+ "licence": "CC BY-SA 4.0",
+ "source": "https://doughnuteconomics.org/tools/deal-posters",
+ "plan": "https://doughnuteconomics.org/tools/deal-posters",
+ "category": "economy-and-wealth",
+ "needs": [
+  "a workshop of a few hours",
+  "facts about your place"
+ ],
+ "gives": [
+  "a shared picture of what a place needs"
+ ],
+ "poster_by": "Doughnut Economics Action Lab (diagrams: Kate Raworth and Christian Guthier)",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://doughnuteconomics.org/tools/deal-posters"
+}

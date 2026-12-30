@@ -1,0 +1,24 @@
+{
+ "id": "commitment-pooling",
+ "kind": "method",
+ "name": "Commitment pooling",
+ "what": "Neighbours put promises of work or goods in one pool and exchange them without cash.",
+ "by": "Grassroots Economics, from the Mweria and other rotating labour traditions",
+ "stage": "proven",
+ "licence": "Documentation CC BY-SA 4.0, software AGPL-3.0",
+ "source": "https://grassrootseconomics.org/commitment-pooling",
+ "plan": "https://grassrootseconomics.org/commitment-pooling",
+ "needs": [
+  "a group that trusts each other",
+  "a shared notebook, or their open software"
+ ],
+ "gives": [
+  "work and goods exchanged without cash",
+  "stronger ties"
+ ],
+ "doubts": "A pool only works if promises are kept. Tax rules for exchanges like this differ from country to country, so check yours.",
+ "category": "economy-and-wealth",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/commitment-pooling"
+}

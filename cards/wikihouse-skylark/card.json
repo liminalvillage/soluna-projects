@@ -1,0 +1,47 @@
+{
+ "id": "wikihouse-skylark",
+ "name": "Skylark timber block house",
+ "what": "A house of plywood blocks that you cut by computer and put together like a kit.",
+ "by": "Open Systems Lab (Skylark blocks)",
+ "stage": "proven",
+ "licence": "Block files: CC BY-SA 4.0. The name and logo WikiHouse are protected and not part of the licence",
+ "source": "https://github.com/wikihouseproject/Skylark",
+ "plan": "https://www.wikihouse.cc",
+ "needs": [
+  "a CNC workshop",
+  "structural plywood",
+  "a structural engineer",
+  "a building permit"
+ ],
+ "gives": [
+  "a house or studio of 1 to 3 storeys",
+  "a structure that can be taken apart"
+ ],
+ "doubts": "A structural engineer has to check each building, and local building rules apply. This card is ours and is not endorsed by Open Systems Lab. Nobody has built it from our guide yet.",
+ "build": {
+  "size": {
+   "length": 6.51,
+   "width": 5.17,
+   "height": 5.41,
+   "note": "Measured in our 3D model, with steps, roof edge and foundation. Our example is one room of about 23 m² outside, built from Skylark150 blocks"
+  },
+  "skill": {
+   "level": "hard"
+  },
+  "tools": [
+   "CNC router for full plywood sheets, or a fab lab that has one",
+   "Mallets",
+   "Drill driver",
+   "Ladder or scaffold",
+   "Lifting help for large blocks"
+  ],
+  "parts": [
+   "Structural plywood sheets, the number comes from your design",
+   "Insulation",
+   "Bow-tie pieces that lock the blocks, cut from the same plywood",
+   "Wooden sole plates and a ridge beam of glued timber",
+   "Membrane, cladding, roof covering, windows and doors"
+  ]
+ },
+ "category": "habitat-and-infrastructure"
+}

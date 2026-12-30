@@ -1,0 +1,27 @@
+{
+ "id": "community-repair-event",
+ "kind": "method",
+ "name": "Community repair event",
+ "what": "An afternoon where neighbours mend broken things together, with skilled volunteers.",
+ "by": "The Restart Project and the wider community repair movement",
+ "stage": "proven",
+ "licence": "The original kit states no licence. Our guide and poster: CC BY-SA 4.0",
+ "source": "https://talk.restarters.net/t/the-restart-party-kit/324",
+ "plan": "https://talk.restarters.net/t/the-restart-party-kit/324",
+ "needs": [
+  "a room with tables and sockets",
+  "3 or 4 people who can repair",
+  "2 hosts",
+  "insurance"
+ ],
+ "gives": [
+  "mended things",
+  "repair skills",
+  "less waste"
+ ],
+ "doubts": "The Repair Café and Restart Party names and logos have their own conditions. Ask them before you use either name.",
+ "category": "community-and-resilience",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/community-repair-event"
+}

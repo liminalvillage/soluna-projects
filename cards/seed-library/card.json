@@ -1,0 +1,25 @@
+{
+ "id": "seed-library",
+ "kind": "method",
+ "name": "Seed library",
+ "what": "A drawer of seeds to borrow in spring and refill after the harvest.",
+ "by": "Richmond Grows Seed Lending Library",
+ "stage": "proven",
+ "licence": "Original guide free for non-commercial use. Our guide and poster: CC BY-SA 4.0",
+ "source": "https://www.shareable.net/how-to-create-your-own-seed-lending-library",
+ "plan": "https://www.shareable.net/how-to-create-your-own-seed-lending-library",
+ "needs": [
+  "a cabinet in a public place",
+  "envelopes and labels",
+  "a first gift of seeds"
+ ],
+ "gives": [
+  "free seeds",
+  "varieties adapted to the place"
+ ],
+ "doubts": "Some countries have rules on sharing seeds. Check yours, and do not lend invasive plants.",
+ "category": "food-and-agriculture",
+ "poster_by": "Soluna",
+ "poster_licence": "CC BY-SA 4.0",
+ "poster_source": "https://github.com/liminalvillage/soluna-projects/tree/main/cards/seed-library"
+}

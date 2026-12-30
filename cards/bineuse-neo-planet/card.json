@@ -1,0 +1,115 @@
+{
+ "id": "bineuse-neo-planet",
+ "name": "Néo-Planet horse hoe",
+ "what": "Weeds between two rows behind one horse. Two levers set depth and width.",
+ "by": "L'Atelier Paysan, Hippotese",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Bineuse-Neo-Planet",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Bineuse-Neo-Planet",
+ "doubts": "by our estimate a pull of about 55 kg on one outer share bends its arm, and a horse can jerk with far more. The plan is a first prototype. Not built from this model yet.",
+ "version": "prototype",
+ "category": "food-and-agriculture",
+ "needs": [
+  "a calm horse used to field work, with collar and swingletree",
+  "two people: one leads the horse, one steers"
+ ],
+ "gives": [
+  "weeded strips between two rows"
+ ],
+ "build": {
+  "cost": {
+   "amount": 250,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Our own guess for 45 kg of steel, wheel, shares, ash handles and laser cutting: the makers give no price",
+   "source": "https://www.latelierpaysan.org/Bineuse-Neo-Planet"
+  },
+  "hours": {
+   "amount": 35,
+   "estimate": true,
+   "note": "Our own guess: the makers give no time",
+   "source": "https://www.latelierpaysan.org/Bineuse-Neo-Planet"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Our own judgement: many small parts that must slide and turn after welding",
+   "source": "https://www.latelierpaysan.org/Bineuse-Neo-Planet"
+  },
+  "size": {
+   "length": 1.77,
+   "width": 0.68,
+   "height": 1.07,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 45,
+   "estimate": true,
+   "note": "By our 3D model; the plan says 25 kg",
+   "source": "https://www.latelierpaysan.org/Bineuse-Neo-Planet"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with bits of 5, 6, 8, 10.5, 12, 14, 14.5, 16.5 and 20 mm",
+   "M6 tap",
+   "Press brake or a heavy vise and a sledge hammer, for the three bent bars",
+   "Bench grinder",
+   "Wood rasp and sandpaper",
+   "Two spanners 17, two spanners 10",
+   "Pliers",
+   "Angle gauge"
+  ],
+  "parts": [
+   "S235 flat bar 35 × 10 mm, 7.3 m, from two bars. Two of 670, two of 70, one each of 130, 90, 320, 82, 165, 150 and 162. Two of 740, 240 and 35. Six each of 45, 80, 110, 120 and 40 for the tines. Four of 10 for the guides. G1 is cut 55 degrees at one end, L3, L4 and L6 on the slant as the sheet of the tine shows.",
+   "S235 drawn flat bar 30 × 10 mm, 4.1 m. Two each of 150, 100, 100 and 35, four of 50, one each of 245, 135, 60, 110 and 30, two of 230, 160, 305, 50, 195, 200 and 36.",
+   "S235 flat bar 30 × 5 mm, 2.6 m. Two of 150, one end cut 15 degrees. One of 772 (the list says 750, that is too short). Two of 230, 25, 270, 36, 25 and 14, one of 150, five of 10.",
+   "S235 round tube 20 × 5 mm, 1.2 m. Six of 34, two of 300, two of 20, six of 38.",
+   "Bright round bar 14 mm, 0.45 m. Two of 45, one each of 75, 125, 45, 30 and 35. Round off both ends, so that they don't cut you.",
+   "1 × Bright round bar 16 mm, 100 mm: the axle",
+   "2 × Bright round bar 10 mm, 45 mm: the latch pins",
+   "2 × S235 square bar 10 × 10 mm, 55 mm: the teeth",
+   "1 × Bare round bar 10 mm, 1 m, and bare round bar 14 mm, 0.4 m: only to line up holes while you weld. No zinc",
+   "2 × Round bar 5 mm, about 355 mm: lever triggers",
+   "1 × Round bar 5 mm, about 485 mm: handle trigger",
+   "2 × Toothed sector, 10 mm steel, cut out at a workshop with a laser or water jet. Take the outline from this model",
+   "6 × Cultivator share (vibroculteur) 210 × 36 × 6 mm, one hole",
+   "6 × Countersunk bolt with a square neck, M10 × 55, for the shares",
+   "1 × Rubber wheel 250 mm, about 45 wide, for an axle of 16 mm: tyre",
+   "1 × The same: rim and hub, about 58 long",
+   "2 × Bent wooden handle, ash, 1250 mm along the bend, about 50 × 30 mm",
+   "4 × Bolt M10 × 80, part thread, class 8.8",
+   "2 × Bolt M10 × 100, part thread, class 8.8",
+   "4 × Bolt M10 × 50, class 8.8",
+   "2 × Bolt M10 × 45, class 8.8 (ours: the list has M10 × 30, that ends inside the nut)",
+   "10 × Bolt M10 × 30, full thread, class 8.8",
+   "6 × Lock nut M10",
+   "22 × Nut M10",
+   "6 × Washer M10, 27 outside",
+   "2 × Washer M14, 28 outside",
+   "2 × Bolt M6 × 50, full thread, plain steel, no zinc: it gets welded",
+   "2 × Screw M6 × 30",
+   "7 × Nut M6, plain steel, no zinc: three get welded",
+   "8 × Split pin 5 × 30. Buy ten spare ones",
+   "2 × Push spring, wire 1, 8 across, 30 long",
+   "2 × Push spring, wire 1, 12 across, 40 long (the plan writes 10 across, that slips through the washer)",
+   "1 × Steel rope 2 mm, 1.5 m, with two rope clamps (ours: the plan forgets it)",
+   "2 × Wire 2 mm, bent (ours)",
+   "1 × D shackle 8 mm (ours): bow",
+   "1 × The same shackle: its pin",
+   "6 × Shim of 1 mm sheet, a few strips",
+   "1 × Linseed oil for the handles",
+   "1 × Grease, only for the slider bars and the pins",
+   "6 × Six short pieces of thick hose, or corks, to cover the shares",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ },
+ "in_use": {"scene": "At work between two rows", "where": "field", "area": [-130, -310, 130, 260], "people": [{"does": "walk", "at": [0, -172, 0], "yaw": 90, "with": 0, "hands": [[-26, -127, 99], [26, -127, 99]]}], "pulled_by": "horse", "tractor": {"at": [0, -14, 0], "yaw": 90, "with": 0, "cart": false}, "things": 211}
+}

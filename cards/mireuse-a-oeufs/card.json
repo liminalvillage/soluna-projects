@@ -46,5 +46,6 @@
    "nine white GU10 LED lamps (500 lumen or more, 100 degree beam)",
    "The electrician brings the sockets, cable, closed connection box, cable clamp and plug"
   ]
- }
+ },
+ "in_use": {"scene": "Look inside the eggs", "where": "yard", "area": [-55, -105, 90, 55], "floor": -90, "blocks": [{"box": [-40, -40, -90, -35, -35, -3], "mat": "wood"}, {"box": [-40, 35, -90, -35, 40, -3], "mat": "wood"}, {"box": [69, -40, -90, 74, -35, -3], "mat": "wood"}, {"box": [69, 35, -90, 74, 40, -3], "mat": "wood"}], "people": [{"does": "stand", "at": [0, -52, -90], "yaw": 90, "hands": [[-12, -14, 12], [12, -14, 12]]}], "things": 111}
 }

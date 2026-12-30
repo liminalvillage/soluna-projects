@@ -62,5 +62,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "A pair carries the work", "where": "yard", "area": [-75, -172, 75, 172], "people": [{"does": "stand", "at": [0, -138, 0], "yaw": 90, "holds": 4, "hands": [[-30, -100, 128], [30, -100, 128]]}, {"does": "stand", "at": [0, 138, 0], "yaw": -90, "holds": 4, "hands": [[-30, 100, 128], [30, 100, 128]]}], "things": 8}
 }

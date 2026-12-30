@@ -166,5 +166,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Work between two rows", "where": "vines", "area": [-165, -300, 165, 360], "part": 0.19, "hide": [66, 71, 72, 73, 74, 75, 76, 77, 78, 260, 264], "blocks": [{"box": [-165, -300, -17, 165, 360, -9], "mat": "soil"}], "tractor": {"at": [-10, 48, 4], "yaw": 90, "with": 0, "roll": 10.9}, "things": 265}
 }

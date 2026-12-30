@@ -85,5 +85,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Unroll the wire", "where": "vines", "area": [-60, -90, 285, 90], "hide": [87], "lines": [[[34, -34, 14], [212, -8, 96]], [[212, -8, 96], [228, 8, 100]]], "people": [{"does": "stand", "at": [250, 0, 0], "yaw": 180, "hands": [[212, -8, 96], [228, 8, 100]]}], "things": 88}
 }

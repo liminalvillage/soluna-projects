@@ -53,5 +53,6 @@
    "1 × A2 Handle: round tube 30 x 3, 300 mm",
    "1 × A3 Foot bar: round tube 30 x 3, 165 mm"
   ]
- }
+ },
+ "in_use": {"scene": "Take a sample of the soil", "where": "garden", "area": [-60, -90, 60, 50], "blocks": [{"box": [-50, -85, -9, 50, -1, 42.5], "mat": "soil"}], "people": [{"does": "stand", "at": [0, -34, 43], "yaw": 90, "holds": 0, "hands": [[-12, 0, 127], [12, 0, 127]]}], "things": 9, "floor": 43}
 }

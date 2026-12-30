@@ -87,5 +87,6 @@
    "two grease nipples, spring pins, clip pins",
    "a lashing strap of 1.1 m, coated fabric, and the screws on pages 11 and 12 of the booklet"
   ]
- }
+ },
+ "in_use": {"scene": "Weed lying down, and roll on with your feet", "where": "garden", "area": [-199, -418, 339, 448], "part": 0.67, "people": [{"does": "lie", "at": [0, 82, 95], "yaw": -90, "with": 0, "hands": [[-20, -66, 34], [20, -70, 34]]}], "things": 287, "bed": [-110, -250, 110, 95], "round": {"about": [0.0, 54.5], "yaw": 270.0, "turn": 70.0, "run": [-82, 161]}}
 }

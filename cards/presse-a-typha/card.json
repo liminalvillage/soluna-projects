@@ -80,5 +80,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Press the block", "where": "yard", "area": [-200, -45, 175, 190], "people": [{"does": "stand", "at": [0, 150, 0], "yaw": -90, "holds": 19, "hands": [[-9, 130, 205], [9, 130, 205]]}], "things": 27}
 }

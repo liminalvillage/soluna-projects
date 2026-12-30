@@ -1,0 +1,123 @@
+{
+ "id": "porte-tout",
+ "name": "Four-wheel garden trolley",
+ "what": "A pulled cart whose wheels straddle the bed. The drawbar steers it and is the brake.",
+ "by": "L'Atelier Paysan, Belêtre farm co-op, Nicolas L.",
+ "stage": "trial",
+ "plan": "https://www.latelierpaysan.org/Porte-tout",
+ "licence": "CC BY-NC-SA 3.0 FR: credit, not for profit, same licence",
+ "source": "https://www.latelierpaysan.org/Porte-tout",
+ "doubts": "our careful limit is 30 kg on beds; the page gives 150 to 200 from use. Two parts are longer than in the plan. No parking brake: use wedges. Not built from this model yet.",
+ "version": "3.3",
+ "category": "food-and-agriculture",
+ "needs": [
+  "one person to pull it, two to lift it"
+ ],
+ "gives": [
+  "moved crates, 30 kg at most on a bed"
+ ],
+ "build": {
+  "cost": {
+   "amount": 682,
+   "currency": "EUR",
+   "estimate": true,
+   "note": "Raw material kit before VAT, L'Atelier Paysan price list, December 2026: the 1200 mm version",
+   "source": "https://latelierpaysan.org/catalogue_outils.php"
+  },
+  "hours": {
+   "amount": 28,
+   "estimate": true,
+   "note": "4 days of 7 hours, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Porte-tout"
+  },
+  "skill": {
+   "level": "medium",
+   "note": "Difficulty 2.5 of 5, as the makers' page says",
+   "source": "https://www.latelierpaysan.org/Porte-tout"
+  },
+  "size": {
+   "length": 2.24,
+   "width": 1.53,
+   "height": 0.98,
+   "note": "Measured in our 3D model"
+  },
+  "weight": {
+   "amount": 93,
+   "estimate": true,
+   "note": "Weighed in our 3D model"
+  },
+  "tools": [
+   "Metal band saw or chop saw",
+   "Welder",
+   "Angle grinder with a flap disc and a cutting disc",
+   "File",
+   "Tape measure, square and scriber",
+   "Welding clamps",
+   "Wire brush and chipping hammer",
+   "Welding helmet, gloves, safety glasses, ear protection",
+   "Pillar drill with bits of 5, 6, 6.5, 8, 11, 12 and 14 mm",
+   "Step drill or hole cutter for 20 and 25 mm",
+   "A welder that goes down to 2 mm steel: wire of 0.8 mm",
+   "Lathe, or a workshop that has one, for the ring A12",
+   "Two trestles, 55 and 49 cm high, 1 m wide, 150 kg each",
+   "Breathing mask P3 for zinc and paint",
+   "Spanners 17 and 21 mm (many M14 are 22), pliers"
+  ],
+  "parts": [
+   "S235 square tube 30 × 30 × 3 mm, 14.2 m, from three bars. Two of 1250, four of 1240, two of 603.3, two of 342.5, two of 265, two of 140, one of 75 and two of 170 mm, square cuts. Slanting: two of 511 (60 and 30 degrees; ours, the plan has 463.3 with 57 and 33), two of 257.5 (60 and 30), two of 326.9 (both 45), measured on the long side.",
+   "S235 square tube 30 × 30 × 2 mm, 6.3 m. One of 1500, two of 880, two of 380, one of 430, twelve of 50, eight of 30, two of 70 and two of 35 mm. Don't mix it up with the 3 mm tube: paint a mark on it.",
+   "S235 tube 35 × 20 × 2 mm, 3.2 m. Two of 1300, two of 140 and two of 70 mm.",
+   "S235 square tube 25 × 25 × 2 mm, 0.9 m. One of 470, two of 146.9 mm with both ends at 45 degrees. It must slide in the 30 × 2 tube.",
+   "S235 square tube 20 × 20 × 2 mm, 17 m, from three bars. Twelve of 478, four of 1240 and four of 1292.5 mm.",
+   "S235 angle 20 × 20 × 3 mm, 5.4 m. Two of 1240 and two of 1340 mm.",
+   "S235 flat bar 60 × 4 mm, 2.1 m. Two of 1000 mm (ours, the plan has two of 650). The lower one gets a slot 33 mm wide and 84 mm deep in the middle of each end.",
+   "S235 flat bar 40 × 8 mm, 0.25 m. One of 85 and two of 73 mm.",
+   "S235 flat bar 30 × 5 mm, 0.65 m. Four of 40 mm, two of 212.1 mm with both ends at 45 degrees.",
+   "2 × S235 flat bar 25 × 3 mm, 71.6 mm, both ends 45 degrees",
+   "1 × S235 channel 40 × 20 × 4 mm, 85 mm",
+   "2 × S235 channel 40 × 20 × 4 mm, 40 mm",
+   "2 × S235 channel 30 × 15 × 4 mm, 70 mm",
+   "2 × S235 channel 30 × 15 × 4 mm, 50 mm",
+   "1 × Bearing ring, turned: 40 outside, 28 inside, 50 mm long",
+   "2 × S235 round bar 25 mm, 154 mm. We would take E355 as for the front axle",
+   "2 × E355 round bar 25 mm, 149 mm",
+   "1 × E355 round bar 25 mm, 100 mm",
+   "1 × E355 round tube 20 × 3 mm, 80 mm",
+   "1 × S235 round tube 30 × 2 mm, 1000 mm",
+   "1 × Crimped galvanised mesh, openings 40, wire 4 mm, cut 1290 × 1240 mm (the cut is ours)",
+   "1 × Chain link 8 × 52, bare steel, no zinc, cut in half. One link gives both",
+   "1 × The other half of it",
+   "1 × Nut M10, plain steel, to weld on",
+   "4 × Puncture-proof wheel 400 mm, 100 wide, for an axle of 25 mm: tyre",
+   "4 × The same: rim and hub, about 75 long",
+   "9 × Washer M24, wide, 50 outside. Four of them get welded on: buy those four bare, without zinc",
+   "1 × Washer M24, 45 outside",
+   "5 × Split pin 5 × 80. Buy five spare ones",
+   "2 × Igus flanged bush, 25 inside, 28 outside, 13.5 long",
+   "1 × Bolt M14 × 140, part thread, class 8.8",
+   "2 × Bolt M14 × 80, class 8.8 (ours: the plan says M16 × 80, that does not go through its 14 mm holes)",
+   "3 × Lock nut M14",
+   "6 × Washer M14, 30 outside",
+   "2 × Bolt M10 × 90, part thread, class 8.8",
+   "2 × Washer M10, 22 outside",
+   "2 × Lock nut M10",
+   "1 × Screw M10 × 20 with a bar of 8 mm, 60 long, welded on its head. Both bare steel, no zinc (ours: the plan says M8 × 15, but its nut is M10)",
+   "1 × Square clip pin 10 × 80",
+   "1 × Pull spring 14 × 1.8 × 80",
+   "1 × Quick link 5 mm",
+   "4 × Clevis pin 6 mm, 42 mm under the head, for the fences (ours)",
+   "4 × Spring clip for a 6 mm pin (ours)",
+   "2 × Wheel wedge, hard rubber, about 13 × 9 × 10 cm (ours)",
+   "2 × Ratchet strap, 25 mm wide, 5 m, for the crates (ours)",
+   "1 × Cord, 3 m, to tie the wedges and the pins to the cart (ours)",
+   "1 × Red paint for two marks (ours)",
+   "1 × Zinc paint, only if you weld the mesh (ours)",
+   "1 × Steel wire 2 mm, 6 m, or 20 clamps, to tie the mesh (ours)",
+   "1 × Label for the handle: 30 kg. 60 kg on a smooth level floor. Nobody rides. Wedge it. (ours)",
+   "1 × Advised, not in the model: clevis pin 8 mm, 45 mm under the head, with a clip, through D2 and E4 (ours)",
+   "Welding rods or wire for mild steel",
+   "Metal primer and paint"
+  ]
+ },
+ "in_use": {"scene": "Pull it along the bed", "where": "garden", "area": [-178, -542, 318, 402], "part": 0.83, "hide": [43, 44, 45, 46], "people": [{"does": "walk", "at": [0, -52, 0], "yaw": -90, "with": 0, "hands": [[-16, -24, 86], [16, -24, 86]]}], "things": 51, "bed": [-115, -440, 115, 220], "round": {"about": [0.0, 111.8], "yaw": 270.0, "turn": 70.0, "run": [0, 363]}}
+}

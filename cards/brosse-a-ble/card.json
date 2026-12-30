@@ -165,5 +165,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Brush the grain", "where": "yard", "area": [-120, -62, 110, 115], "floor": -4, "hide": [63, 64, 65], "people": [{"does": "stand", "at": [-66, -25, -4], "yaw": 0, "hands": [[-29, -41, 122], [-29, -9, 122]]}], "things": 82}
 }

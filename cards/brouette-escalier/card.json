@@ -75,5 +75,6 @@
    "2 × C2 Spacer: round tube 16 x 2.8, 20 mm, or what your hub needs",
    "1 × C3 Wheel: 370 mm, hub 100 mm wide"
   ]
- }
+ },
+ "in_use": {"scene": "Let the wheel carry the heavy crate", "where": "street", "area": [-429, -299, 437, 159], "part": 0.62, "people": [{"does": "walk", "at": [232, 0, 0], "yaw": 180, "with": 1, "hands": [[222, -29.5, 65], [222, 29.5, 65]]}], "things": 150, "bed": [-75, -90, 270, 90], "round": {"about": [63.6, 0.0], "yaw": 180.0, "turn": 70.0, "run": [-104, 222]}}
 }

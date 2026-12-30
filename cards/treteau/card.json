@@ -62,5 +62,6 @@
    "2 self-locking M10 nuts",
    "6 M10 washers"
   ]
- }
+ },
+ "in_use": {"scene": "Put a board on two of them", "where": "yard", "area": [-60, -252, 60, 92], "people": [{"does": "stand", "at": [0, -228, 0], "yaw": 90, "holds": 50, "hands": [[-7, -188, 141], [7, -188, 141]]}, {"does": "stand", "at": [0, 68, 0], "yaw": -90, "holds": 50, "hands": [[-7, 28, 141], [7, 28, 141]]}], "things": 51}
 }

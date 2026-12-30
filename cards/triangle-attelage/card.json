@@ -63,5 +63,6 @@
    "1 × A4 Front cap: flat 60 x 10, S235, 150 mm, both ends at 33°",
    "1 × J Tractor's triangle: bought, 60 mm square tube, with latch"
   ]
- }
+ },
+ "in_use": {"scene": "Pick up a tool without leaving the seat", "where": "field", "area": [-115, -40, 115, 425], "hide": [12, 13, 14, 15, 16, 17], "blocks": [{"box": [-115, -40, -8.7, 115, 425, -0.7], "mat": "soil"}], "tractor": {"at": [0, 180, 0], "yaw": 90, "with": 12}, "things": 29}
 }

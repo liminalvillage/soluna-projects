@@ -63,5 +63,6 @@
    "2 × A5 Handle: beech, 40 mm round, about 1210 mm, worked out from the total height",
    "2 × Screw: wood screw 3 x 25"
   ]
- }
+ },
+ "in_use": {"scene": "Loosen a bed without turning it", "where": "garden", "area": [-70, -125, 70, 60], "blocks": [{"box": [-65, -120, -9, 65, -41, 29.5], "mat": "soil"}, {"box": [21, -42, -9, 65, 46, 29.5], "mat": "soil"}], "people": [{"does": "stand", "at": [0, -62, 30], "yaw": 90, "holds": 0, "hands": [[-29.5, -23, 160], [29.5, -23, 160]]}], "things": 16, "floor": 30}
 }

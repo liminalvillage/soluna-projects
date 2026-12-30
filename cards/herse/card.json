@@ -76,5 +76,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Level a raised bed", "where": "field", "area": [-150, -205, 150, 435], "part": 0.65, "hide": [468, 469, 470], "blocks": [{"box": [-150, -205, -8.7, 150, 435, -0.7], "mat": "soil"}], "tractor": {"at": [0, -12, 0], "yaw": 90, "with": 468}, "things": 477}
 }

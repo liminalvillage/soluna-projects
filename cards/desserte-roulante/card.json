@@ -66,5 +66,6 @@
    "eight 4.2 x 9.5",
    "four flat plates 45 x 15 x 2"
   ]
- }
+ },
+ "in_use": {"scene": "Bring the eggs home", "where": "street", "area": [-372, -225, 494, 83], "part": 0.6, "people": [{"does": "walk", "at": [200, 0, 0], "yaw": 180, "with": 0, "hands": [[190, -31, 76], [190, 31, 76]]}], "things": 26, "bed": [-107, -90, 238, 90], "round": {"about": [122.0, -0.9], "yaw": 180.0, "turn": 70.0, "run": [-175, 297]}}
 }

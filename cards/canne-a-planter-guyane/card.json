@@ -75,5 +75,6 @@
    "1 × V4 Bolt and lock nut: M8 x 35",
    "1 × W Tension spring: 14 x 1.8 mm, 80 mm"
   ]
- }
+ },
+ "in_use": {"scene": "Plant a seedling without bending down", "where": "garden", "area": [-85, -60, 60, 45], "blocks": [{"box": [-85, -60, -9, -10, 30, 29.5], "mat": "soil"}], "people": [{"does": "stand", "at": [-34, 0, 30], "yaw": 0, "holds": 0, "hands": [[0, -15, 139], [0, 15, 139]]}], "things": 27, "floor": 30}
 }

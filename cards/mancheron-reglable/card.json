@@ -83,5 +83,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Steer the plough", "where": "field", "area": [-523, -302, 343, 185], "part": 0.74, "floor": -42, "people": [{"does": "walk", "at": [126, 52, -42], "yaw": 180, "with": 71, "hands": [[116, 34, 48]]}], "bed": [-160, -90, 185, 90], "round": {"about": [-35.0, 11.5], "yaw": 180.0, "turn": 70.0, "run": [-91, 202]}, "pulled_by": "horse", "tractor": {"at": [-20, 0, -42], "yaw": 180, "with": 71, "cart": false}, "things": 82}
 }

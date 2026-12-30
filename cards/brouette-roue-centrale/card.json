@@ -64,5 +64,6 @@
    "1 × B3 Wheel: used 17 inch motocross front wheel, about 570 mm",
    "1 × Pin: 4 x 70"
   ]
- }
+ },
+ "in_use": {"scene": "Carry the load over the wheel", "where": "street", "area": [-345, -272, 521, 131], "part": 0.62, "people": [{"does": "walk", "at": [274, 0, 0], "yaw": 180, "with": 1, "hands": [[264, -33, 60], [264, 33, 60]]}], "things": 147, "bed": [-33, -90, 312, 90], "round": {"about": [148.0, -0.5], "yaw": 180.0, "turn": 70.0, "run": [-129, 249]}}
 }

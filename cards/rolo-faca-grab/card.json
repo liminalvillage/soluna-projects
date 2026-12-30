@@ -107,5 +107,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Lay the green manure flat", "where": "field", "area": [-165, -268, 165, 672], "hide": [428, 429, 430], "blocks": [{"box": [-165, -268, -8.7, 165, 672, -0.7], "mat": "soil"}], "tractor": {"at": [0, -5, 0], "yaw": 90, "with": 428}, "things": 438}
 }

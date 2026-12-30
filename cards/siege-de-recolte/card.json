@@ -78,5 +78,6 @@
    "two tension springs 14 x 1.8 x 80 with quick links",
    "a steel bowl seat and its M12 x 30 screw"
   ]
- }
+ },
+ "in_use": {"scene": "Sit down and pick", "where": "garden", "area": [-448, -49, 418, 189], "people": [{"does": "sit", "at": [-70, 0, 49], "yaw": 0, "with": 0, "hands": [[-40, -34, 36], [-40, 34, 36]], "feet": [[-26, -13, 1], [-26, 13, 1]]}], "things": 76, "bed": [-125, -105, 190, 105], "round": {"about": [-90.0, 0.0], "yaw": 0.0, "turn": 70.0, "run": [-198, 348]}}
 }

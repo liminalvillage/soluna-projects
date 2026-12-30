@@ -121,5 +121,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Unfold at the row", "where": "field", "area": [-75, -65, 265, 430], "hide": [28, 29], "blocks": [{"box": [-75, -65, -8.7, 265, 430, -0.7], "mat": "soil"}], "tractor": {"at": [31, 183, 0], "yaw": 90}, "things": 31}
 }

@@ -79,5 +79,6 @@
    "1 × V2 Swing limit: M6 x 30 bolt, lock nut",
    "2 × V3 Blade bolt: M6 x 15 bolt, lock nut"
   ]
- }
+ },
+ "in_use": {"scene": "Weed between the rows", "where": "garden", "area": [-379, -247, 487, 107], "people": [{"does": "walk", "at": [222, 0, 0], "yaw": 180, "with": 1, "hands": [[193, -25.5, 103], [193, 25.5, 103]]}], "things": 179, "bed": [-90, -65, 250, 65], "round": {"about": [114.2, -0.3], "yaw": 180.0, "turn": 70.0, "run": [-154, 274]}}
 }

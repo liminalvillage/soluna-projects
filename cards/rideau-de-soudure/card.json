@@ -62,5 +62,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Weld behind it", "where": "yard", "area": [-130, -150, 130, 195], "hide": [48, 49, 50, 51, 52, 53, 54], "people": [{"does": "stand", "at": [0, 160, 0], "yaw": -90, "hands": [[-10, 122, 106], [10, 122, 106]]}, {"does": "stand", "at": [-25, -112, 0], "yaw": 90}], "things": 91}
 }

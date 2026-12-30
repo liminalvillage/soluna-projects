@@ -68,5 +68,6 @@
    "3 × P Clip pin: 3 x 70 mm",
    "1 of each × Q Spring pin: 4 x 20 and 4 x 30 mm"
   ]
- }
+ },
+ "in_use": {"scene": "Sow through the mulch without bending", "where": "garden", "area": [-75, -90, 75, 50], "blocks": [{"box": [-60, -85, -9, 60, -1, 29.5], "mat": "soil"}], "people": [{"does": "stand", "at": [0, -34, 30], "yaw": 90, "holds": 0, "hands": [[-21, 9, 145.5], [21, 9, 145.5]]}], "things": 30, "floor": 30}
 }

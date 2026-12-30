@@ -77,5 +77,6 @@
    "12 × Hexagon screw M8 × 35, threaded to the head, plain or stainless steel, no zinc",
    "Welding rods or wire for mild steel"
   ]
- }
+ },
+ "in_use": {"scene": "Melt the holes", "where": "garden", "area": [-95, -60, 175, 60], "blocks": [{"box": [-95, -60, -14, 175, 60, -6], "mat": "soil"}], "people": [{"does": "walk", "at": [4, 0, 0], "yaw": 180, "with": 18, "hands": [[-34, -2, 85], [-22, 2, 99]]}], "things": 23}
 }

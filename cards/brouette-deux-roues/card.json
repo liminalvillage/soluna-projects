@@ -75,5 +75,6 @@
    "2 × B1 Wheel: 400 mm, 20 mm bore",
    "2 each × Pins and washers: pins 4 x 70, washers with a 20 mm hole"
   ]
- }
+ },
+ "in_use": {"scene": "Move crates across the garden", "where": "street", "area": [-371, -294, 495, 154], "part": 0.62, "people": [{"does": "walk", "at": [272, 0, 0], "yaw": 180, "with": 1, "hands": [[262, -29.5, 72], [262, 29.5, 72]]}], "things": 130, "bed": [-35, -90, 310, 90], "round": {"about": [122.5, 0.0], "yaw": 180.0, "turn": 70.0, "run": [-107, 228]}}
 }

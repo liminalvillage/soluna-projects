@@ -213,5 +213,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "See what the air does", "where": "yard", "area": [-60, -52, 90, 52], "things": 126}
 }

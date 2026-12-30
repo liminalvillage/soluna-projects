@@ -77,5 +77,6 @@
    "one tension spring 3.43 x 25.4 x 127",
    "The bolts are on page 10 of the booklet"
   ]
- }
+ },
+ "in_use": {"scene": "Push it, and it sows a row", "where": "garden", "area": [-103, -392, 243, 474], "part": 0.74, "blocks": [{"box": [-65, 169, -8.5, 75, 250, -0.5], "mat": "soil"}], "people": [{"does": "walk", "at": [0, 220, 0], "yaw": -90, "with": 0, "hands": [[-24, 194, 100.5], [24, 194, 100.5]]}], "things": 197, "bed": [-65, -95, 75, 250], "round": {"about": [0.0, 116.8], "yaw": 270.0, "turn": 70.0, "run": [-142, 293]}}
 }

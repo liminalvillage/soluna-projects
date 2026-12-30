@@ -84,5 +84,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Sort a fleece", "where": "yard", "area": [-125, -85, 125, 150], "people": [{"does": "stand", "at": [0, 104, 0], "yaw": -90, "hands": [[-26, 66, 96], [26, 66, 96]]}], "things": 356}
 }

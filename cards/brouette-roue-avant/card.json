@@ -73,5 +73,6 @@
    "2 × C2 Spacer: round tube 16 x 2.8, 20 mm, or what your hub needs",
    "1 × C3 Wheel: 370 mm, hub 100 mm wide"
   ]
- }
+ },
+ "in_use": {"scene": "Bring in the harvest", "where": "street", "area": [-440, -284, 426, 144], "part": 0.67, "people": [{"does": "walk", "at": [213, 0, 0], "yaw": 180, "with": 1, "hands": [[203, -29.5, 65.5], [203, 29.5, 65.5]]}], "things": 126, "bed": [-94, -90, 251, 90], "round": {"about": [61.7, 0.0], "yaw": 180.0, "turn": 70.0, "run": [-109, 246]}}
 }

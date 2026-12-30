@@ -85,5 +85,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Round the bend", "where": "field", "area": [-425, -100, 835, 100], "part": 0.36, "hide": [99, 101, 119, 122, 123], "blocks": [{"box": [-425, -100, -8.7, 835, 100, -0.7], "mat": "soil"}], "tractor": {"at": [124, 0, 0], "yaw": 0, "with": 102}, "pulled_by": "horse", "things": 124}
 }

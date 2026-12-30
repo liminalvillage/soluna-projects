@@ -103,5 +103,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Sow a green manure in one pass", "where": "field", "area": [-150, -210, 150, 430], "part": 0.72, "blocks": [{"box": [-150, -210, -8.7, 150, 430, -0.7], "mat": "soil"}], "tractor": {"at": [0, 32, 0], "yaw": 90, "with": 248}, "things": 262}
 }

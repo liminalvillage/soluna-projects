@@ -73,5 +73,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "It turns beside the vines", "where": "vines", "area": [-165, -225, 130, 415], "part": 0.55, "hide": [2, 154, 155], "blocks": [{"box": [-165, -225, -8.7, 130, 415, -0.7], "mat": "soil"}], "tractor": {"at": [-71, -45, 0], "yaw": 90, "with": 154}, "pulled_by": "cow", "things": 163}
 }

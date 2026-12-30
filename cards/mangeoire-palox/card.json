@@ -82,5 +82,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "The hens come to eat", "where": "orchard", "area": [-125, -90, 125, 135], "things": 211}
 }

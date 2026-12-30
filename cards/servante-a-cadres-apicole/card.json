@@ -68,5 +68,6 @@
    "8 × W Washer: 10 mm, 22 mm across",
    "8 × P Clip pin: 4.5 mm"
   ]
- }
+ },
+ "in_use": {"scene": "Carry honey frames without lifting them", "where": "orchard", "area": [-110, -60, 160, 60], "people": [{"does": "walk", "at": [-54, 0, 0], "yaw": 0, "with": 0, "hands": [[-24, -14, 83], [-24, 14, 83]]}], "things": 126}
 }

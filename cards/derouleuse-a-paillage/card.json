@@ -152,5 +152,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Lay the film", "where": "field", "area": [-60, -230, 240, 410], "pace": 73, "hide": [107, 109, 110, 111, 112], "blocks": [{"box": [-60, -230, -8.7, 240, 410, -0.7], "mat": "soil"}], "tractor": {"at": [90, 155, 0], "yaw": 90}, "pulled_by": "horse", "leaves": {"mat": "plastic", "wide": 140}, "things": 113}
 }

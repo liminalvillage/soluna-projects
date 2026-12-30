@@ -63,5 +63,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Fold it", "where": "yard", "area": [-66, -85, 66, 115], "floor": -88, "people": [{"does": "stand", "at": [0, 86, -88], "yaw": -90, "holds": 24, "hands": [[-4, 64, -23], [4, 70, -24.5]]}], "things": 36}
 }

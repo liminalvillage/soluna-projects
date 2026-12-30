@@ -80,5 +80,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Lay two rows of drip line", "where": "field", "area": [-215, -90, 425, 90], "pace": 20, "floor": -53, "blocks": [{"box": [-215, -90, -61.7, 425, 90, -53.7], "mat": "soil"}], "tractor": {"at": [118, 0, -53], "yaw": 0}, "pulled_by": "cow", "things": 121}
 }

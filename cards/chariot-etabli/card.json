@@ -73,5 +73,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "As a cart", "where": "yard", "area": [-269, -229, 307, 89], "part": 0.69, "people": [{"does": "walk", "at": [186, 0, 0], "yaw": 180, "with": 32, "hands": [[153.5, -15, 85], [153.5, 15, 85]]}], "things": 45, "bed": [-115, -70, 230, 70], "round": {"about": [100.2, 0.0], "yaw": 180.0, "turn": 70.0, "run": [-5, 167]}}
 }

@@ -115,5 +115,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Lay the green manure down", "where": "vines", "area": [-150, -300, 150, 640], "part": 0.95, "hide": [53, 57, 58, 59, 60, 61, 62, 63, 64], "blocks": [{"box": [-150, -300, -8.7, 150, 640, -0.7], "mat": "soil"}], "tractor": {"at": [0, -6, 0], "yaw": 90, "with": 0}, "things": 440}
 }

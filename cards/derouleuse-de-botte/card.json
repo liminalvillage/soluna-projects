@@ -100,5 +100,6 @@
    "Welding rods or wire for mild steel",
    "Zinc-free metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Unroll it over the soil", "where": "field", "area": [-150, -150, 150, 780], "part": 0.91, "hide": [701, 702, 703], "blocks": [{"box": [-150, -150, -8.7, 150, 780, -0.7], "mat": "soil"}], "tractor": {"at": [0, 144, 0], "yaw": 90, "with": 704}, "pulled_by": "horse", "things": 758}
 }

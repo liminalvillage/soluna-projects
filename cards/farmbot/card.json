@@ -210,5 +210,6 @@
    "4 × Zip Tie - 200mm",
    "The raised bed: posts, boards, screws and soil, see the first steps of the guide"
   ]
- }
+ },
+ "in_use": {"scene": "It moves along, across, and up and down", "where": "garden", "area": [-80, -153, 79, 150], "floor": -30, "things": 179}
 }

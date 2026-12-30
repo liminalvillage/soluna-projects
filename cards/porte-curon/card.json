@@ -76,5 +76,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Fill the bag", "where": "orchard", "area": [-115, -90, 115, 150], "people": [{"does": "stand", "at": [0, 96, 0], "yaw": -90, "hands": [[-22, 50, 131], [22, 50, 131]]}], "things": 95}
 }

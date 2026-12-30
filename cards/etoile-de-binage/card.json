@@ -71,5 +71,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "Comb the row", "where": "field", "area": [-110, -420, 110, 90], "blocks": [{"box": [-110, -420, -8.7, 110, 90, -0.7], "mat": "soil"}], "tractor": {"at": [0, -40, 0], "yaw": -90, "with": 114}, "pulled_by": "cow", "things": 122}
 }

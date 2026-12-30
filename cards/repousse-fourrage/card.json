@@ -76,5 +76,6 @@
    "5 × E Nut: M14 lock nut (the plan lists 10)",
    "5 × R Washer: extra wide, M14"
   ]
- }
+ },
+ "in_use": {"scene": "Push the hay back to the animals", "where": "field", "area": [-130, -545, 170, 95], "part": 0.53, "hide": [225, 226, 227, 228, 229, 230, 231, 232, 233, 234], "blocks": [{"box": [-130, -545, -8.7, 170, 95, -0.7], "mat": "soil"}], "tractor": {"at": [85, -478, 0], "yaw": 90, "with": 217}, "things": 235}
 }

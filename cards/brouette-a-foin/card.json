@@ -64,5 +64,6 @@
    "4 × C Spacer (ours): tube 16 x 2.8, 46.5 mm",
    "2 × B2 Wheel: 400 mm, hub 100 mm wide"
   ]
- }
+ },
+ "in_use": {"scene": "Bring in the hay", "where": "field", "area": [-381, -274, 485, 134], "part": 0.66, "people": [{"does": "walk", "at": [252, 0, 0], "yaw": 180, "with": 1, "hands": [[226, -27.5, 48], [226, 27.5, 48]]}], "things": 51, "bed": [-71, -90, 274, 90], "round": {"about": [119.1, 0.0], "yaw": 180.0, "turn": 70.0, "run": [-119, 253]}}
 }

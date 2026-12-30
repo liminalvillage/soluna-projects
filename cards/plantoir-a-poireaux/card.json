@@ -62,5 +62,6 @@
    "4 × A5 Tip: round bar 25, cut to a 60 degree point, 65 mm",
    "1 × A6 Foot arch: flat 20 x 3, 380 mm"
   ]
- }
+ },
+ "in_use": {"scene": "Make four holes at once", "where": "garden", "area": [-75, -90, 75, 50], "blocks": [{"box": [-65, -85, -9, 65, -1, 29.5], "mat": "soil"}], "people": [{"does": "stand", "at": [0, -36, 30], "yaw": 90, "holds": 0, "hands": [[-20, 0, 159], [20, 0, 159]]}], "things": 32, "floor": 30}
 }

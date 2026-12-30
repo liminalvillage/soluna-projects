@@ -69,5 +69,6 @@
    "Welding rods or wire for mild steel",
    "Metal primer and paint"
   ]
- }
+ },
+ "in_use": {"scene": "The spring takes the bumps", "where": "field", "area": [-105, -90, 460, 90], "pace": 29, "blocks": [{"box": [-105, -90, -8.7, 460, 90, -0.7], "mat": "soil"}], "tractor": {"at": [218, 0, 0], "yaw": 0}, "pulled_by": "horse", "leaves": {"mat": "soil", "wide": 24}, "things": 165}
 }

@@ -8,11 +8,11 @@ The repository holds the cards only, not the code of the game.
 
 ## What is here
 
-80 farm tools and workshop aids, rebuilt in 3D with building steps and a booklet from the plans of [L'Atelier Paysan](https://www.latelierpaysan.org/) and the groups named on each card.
+87 farm tools and workshop aids, rebuilt in 3D with building steps and a booklet from the plans of [L'Atelier Paysan](https://www.latelierpaysan.org/) and the groups named on each card.
 
 - These are **adaptations**. The original makers have not made, checked or approved them. Each card links the original plan; if the two differ, follow the original.
 - **Nobody has built any of them from these models yet.** They were tested only on a computer. Read the `doubts` on each card, and have someone qualified check a design and its welds before use.
-- The licence of these 80 is [CC BY-NC-SA 3.0 FR](https://creativecommons.org/licenses/by-nc-sa/3.0/fr/): name the makers, no commercial use, and share changes under the same licence.
+- The licence of these 87 is [CC BY-NC-SA 3.0 FR](https://creativecommons.org/licenses/by-nc-sa/3.0/fr/): name the makers, no commercial use, and share changes under the same licence.
 
 And [FarmBot Genesis v1.8](cards/farmbot/), a machine that sows, waters and weeds a raised bed, with 48 building steps made from FarmBot's own open CAD files (CC0). It is an independent adaptation too: FarmBot has not made, checked or approved it, and nobody has built one from this guide yet.
 

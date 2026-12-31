@@ -134,5 +134,5 @@
    "Metal primer and paint"
   ]
  },
- "in_use": {"scene": "Wash: to the left", "where": "yard", "area": [-80, -60, 200, 110], "hide": [109], "people": [{"does": "stand", "at": [-10.5, 82, 0], "yaw": -90, "holds": 24, "hands": [[-10.5, 52, 75.5]]}], "things": 110}
+ "in_use": {"scene": "Wash: to the left", "where": "yard", "area": [-80, -60, 200, 110], "hide": [109], "people": [{"does": "stand", "at": [18, 76, 0], "yaw": -90, "holds": 24, "hands": [[-10.5, 52, 75.5]]}], "things": 110}
 }

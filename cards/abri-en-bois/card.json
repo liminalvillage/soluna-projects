@@ -111,5 +111,6 @@
    "Crawling board: a plank 40 × 300 mm, 4 m long, with strips screwed across it every 35 cm and a stop block under its upper end. Not drawn",
    "Foam edge strip, yellow and black, 12 m, for the low rafters, the head of the door, the stop post and the edge of the first hatch. Not drawn"
   ]
- }
+ },
+ "in_use": {"scene": "Hens go in and out", "where": "field", "area": [-75, -480, 575, 70], "floor": 0, "people": [{"does": "stand", "at": [-62, -440, 0], "yaw": 45}], "things": 103}
 }
